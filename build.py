@@ -240,9 +240,14 @@ def graph_data():
                     if l["to"] in idx:
                         edges.append([idx[o["id"]], idx[l["to"]]])
         clusters.append({"name": name, "slug": slug, "nodes": nodes, "edges": edges})
+    n_published = sum(len(c["nodes"]) for c in clusters)
+    # government and knowledge work: not a published design yet, so it links to the public sector section
+    g = GOV[:26]
+    clusters.append({"name": "Government and Public Finance", "slug": "", "href": "/#state", "nodes": g,
+                     "edges": [[i, i + 1] for i in range(len(g) - 1)] + [[i, (i * 5 + 3) % len(g)] for i in range(0, len(g), 3)]})
     with open(os.path.join(HERE, "graph-data.js"), "w") as f:
         f.write("window.PK_GRAPH=" + json.dumps({"clusters": clusters}, separators=(",", ":")) + ";\n")
-    return sum(len(c["nodes"]) for c in clusters)
+    return n_published
 
 
 HEAD = """<!doctype html>

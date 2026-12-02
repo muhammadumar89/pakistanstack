@@ -49,7 +49,7 @@
       <a class="btn line" href="#aineko">See Aineko work</a>
     </div>
   </div>
-  <p class="hint mono" id="cghint">Hover the graph · every point is a published ontology object</p>
+  <p class="hint mono" id="cghint">Hover the graph · every point is an ontology object</p>
   <a class="scroll mono" href="#idea">Scroll to explore<span>↓</span></a>
 </section>
 

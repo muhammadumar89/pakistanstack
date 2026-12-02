@@ -11,7 +11,7 @@ function make(cv){
  var x=cv.getContext('2d'),host=cv.parentElement,focus=cv.getAttribute('data-focus')||null,hint=document.getElementById('cghint');
  var r=rng(7),N=[],E=[],CL=[],K=D.clusters.length;function g(){return(r()+r()+r()-1.5)/1.5}
  D.clusters.forEach(function(c,i){
-  var yy=1-(i+.5)/K*2,rd=Math.sqrt(1-yy*yy),th=i*2.39996,o={x:Math.cos(th)*rd*1.05,y:yy*.62,z:Math.sin(th)*rd*1.05,n:[],name:c.name,slug:c.slug},base=N.length;
+  var yy=1-(i+.5)/K*2,rd=Math.sqrt(1-yy*yy),th=i*2.39996,o={x:Math.cos(th)*rd*1.05,y:yy*.62,z:Math.sin(th)*rd*1.05,n:[],name:c.name,slug:c.slug,href:c.href||('/ontology/'+c.slug+'/')},base=N.length;
   c.nodes.forEach(function(lab){N.push({x:o.x+g()*.3,y:o.y+g()*.22,z:o.z+g()*.3,c:i,s:1.9+r()*1.9,lab:lab});o.n.push(N.length-1)});
   c.edges.forEach(function(e){E.push([base+e[0],base+e[1],0])});CL.push(o)});
  function d2(a,b){return(a.x-b.x)*(a.x-b.x)+(a.y-b.y)*(a.y-b.y)+(a.z-b.z)*(a.z-b.z)}
@@ -31,7 +31,7 @@ function make(cv){
  host.addEventListener('pointerleave',function(){inside=false;px=py=-1;hov=-1;hovC=-1;host.style.cursor=''});
  host.addEventListener('pointerdown',function(e){if(e.target.closest&&e.target.closest('a,button'))return;if(e.pointerType==='mouse'){drag=e.clientX;moved=0}});
  window.addEventListener('pointerup',function(){drag=null});
- host.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a,button'))return;if(moved>6)return;var c=hov>=0?N[hov].c:hovC;if(c>=0)location.href='/ontology/'+CL[c].slug+'/'});
+ host.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a,button'))return;if(moved>6)return;var c=hov>=0?N[hov].c:hovC;if(c>=0)location.href=CL[c].href});
  var M=[];function spawn(){M.push({e:E[Math.floor(Math.random()*E.length)],t:0,v:.0002+Math.random()*.0004})}
  var t0=performance.now(),last=t0,on=true,ord=N.map(function(_,i){return i}),fi=-1,lab=[];
  if(focus)CL.forEach(function(c,i){if(c.slug===focus)fi=i});
@@ -68,7 +68,7 @@ function make(cv){
    if(on2){x.fillStyle='#2FBF71';x.fillRect(lx,ly+9,w-4,1)}});
   hovC=-1;if(inside&&hov<0&&drag===null&&!mob)for(i=0;i<lab.length;i++){var L=lab[i];if(px>=L[0]&&px<=L[0]+L[2]&&py>=L[1]&&py<=L[1]+L[3]){hovC=L[4];break}}
   /* the card for the point under the pointer */
-  if(hov>=0){var n2=N[hov],p2=P[hov],t1=n2.lab,t2='ONTOLOGY FOR '+CL[n2.c].name.toUpperCase(),t3='Open the ontology →';
+  if(hov>=0){var n2=N[hov],p2=P[hov],t1=n2.lab,t2='ONTOLOGY FOR '+CL[n2.c].name.toUpperCase(),t3=CL[n2.c].slug?'Open the ontology →':'See what changes →';
    x.font='400 17px '+FS;var w1=x.measureText(t1).width;x.font='400 10px '+FM;var w2=x.measureText(t2).width+10;x.font='400 12px '+FS;var w3=x.measureText(t3).width;
    var bw=Math.max(w1,w2,w3)+28,bh=84,bx=p2[0]+18,by=p2[1]-bh/2;if(bx+bw>W-12)bx=p2[0]-18-bw;by=Math.max(76,Math.min(H-bh-12,by));
    x.fillStyle='rgba(8,14,11,.94)';x.fillRect(bx,by,bw,bh);x.strokeStyle='rgba(120,240,170,.5)';x.lineWidth=1;x.strokeRect(bx+.5,by+.5,bw-1,bh-1);
