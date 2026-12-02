@@ -20,8 +20,8 @@ function make(cv){
   if(s[0])E.push([i,s[0][0],0]);if(r()<.16){var j=Math.floor(r()*N.length);if(N[j].c!==a.c)E.push([i,j,1])}if(r()<.14)E.push([i,-1,2])});
  var O={x:0,y:0,z:0},W,H,cx,cy,S,mob,dpr,FD=2.7;
  function size(){dpr=Math.min(2,window.devicePixelRatio||1);W=host.clientWidth;H=host.clientHeight;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);mob=W<1020;
-  if(mob){cx=W*.5;cy=H*.3;S=Math.min(W*.4,H*.22)}else{cx=W*(focus?.76:.68);cy=H*.53;S=Math.min(W*(focus?.24:.3),H*.46,560)}}
- size();window.addEventListener('resize',size);
+  if(mob){var h1=host.querySelector('h1'),top=h1?h1.getBoundingClientRect().top-host.getBoundingClientRect().top:H*.5;top=Math.max(230,Math.min(top,H*.6));cx=W*.5;cy=(84+top-18)/2;S=Math.max(70,Math.min(W*.42,(top-104)/1.45))}else{cx=W*(focus?.76:.68);cy=H*.53;S=Math.min(W*(focus?.24:.3),H*.46,560)}}
+ size();window.addEventListener('resize',size);window.addEventListener('load',size);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(size);
  var ya=0,cyaw,syaw,cp,sp,oy=0,op=0,mx=0,my=0,px=-1,py=-1,spin=0,vel=1,drag=null,moved=0,hov=-1,hovC=-1,inside=false;
  function prj(p){var X=p.x*cyaw+p.z*syaw,Z=-p.x*syaw+p.z*cyaw,Y=p.y*cp-Z*sp,Z2=p.y*sp+Z*cp,f=FD/(FD+Z2);return[cx+X*f*S,cy+Y*f*S,Z2,f]}
  function dep(z){var q=(z+1.25)/2.5;return q<0?0:q>1?1:q}
@@ -62,7 +62,7 @@ function make(cv){
   /* industry names ride their clusters */
   lab=[];x.textBaseline='middle';
   CL.forEach(function(o,ci){var c=prj(o),q=1-dep(c[2]),on2=ci===act,w;x.font='400 '+(mob?10:11)+'px '+FM;var t=o.name.toUpperCase();w=x.measureText(t).width+(mob?0:4);
-   var lx=c[0]-w/2,ly=Math.max(96,c[1]-(.3*S*c[3])-10);lab.push([lx-6,ly-10,w+12,20,ci]);
+   if(mob&&q<.42&&!on2)return;var lx=c[0]-w/2,ly=Math.max(96,c[1]-(.3*S*c[3])-10);if(mob)lx=Math.max(10,Math.min(W-w-10,lx));if(mob&&!on2&&lab.some(function(L){return lx-6<L[0]+L[2]&&lx+w+6>L[0]&&ly-12<L[1]+L[3]&&ly+12>L[1]}))return;lab.push([lx-6,ly-10,w+12,20,ci]);
    x.fillStyle=on2?'rgba(255,255,255,.98)':'rgba(200,230,212,'+(.25+.6*q)+')';x.textAlign='left';
    try{x.letterSpacing='1px'}catch(_){ }x.fillText(t,lx,ly);try{x.letterSpacing='0px'}catch(_){ }
    if(on2){x.fillStyle='#2FBF71';x.fillRect(lx,ly+9,w-4,1)}});

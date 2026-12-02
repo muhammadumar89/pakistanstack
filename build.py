@@ -68,7 +68,8 @@ def nav(active=""):
     return f'''<header class="nav" id="nav">
   <a class="logo" href="/" aria-label="Pakistan Stack">{MARK}<span>PAKISTAN <b>Stack</b></span></a>
   <nav class="links" id="links">
-{links}  </nav>
+{links}    <a class="m-only" href="{SITE}/contact/">Talk to us</a>
+  </nav>
   <a class="btn white" href="{SITE}/contact/">Talk to us</a>
   <button class="burger" type="button" aria-label="Menu" aria-controls="links"><i></i><i></i></button>
 </header>'''

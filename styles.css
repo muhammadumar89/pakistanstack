@@ -461,3 +461,25 @@ body.sub main>section.aineko:first-of-type{padding-top:40px}
 /* use the width of large screens */
 @media(min-width:1600px){:root{--max:1520px;--gutter:56px}}
 @media(min-width:2000px){:root{--max:1760px}}
+/* phone fixes */
+.swipe,.m-only{display:none}
+@media(max-width:1020px){
+  .links{max-height:calc(100vh - 132px);max-height:calc(100dvh - 132px)}
+  body.sub .links{max-height:calc(100dvh - 64px)}
+  .links a.m-only{display:block;margin-top:14px;padding:15px 0;text-align:center;background:#fff;color:#0B0C10;border-radius:3px;font-weight:500}
+  .stops{font-size:11px;letter-spacing:0}
+  #studio .panes{height:560px;min-height:0;overflow:auto}
+  .tabs button{min-height:40px}
+  .logo{min-height:44px}
+  .foot-in a:not(.logo){padding:11px 0}
+  .ind h3 a{display:inline-block;padding:5px 0}
+}
+@media(max-width:640px){
+  .win-bar>.tabs.mono{display:flex;width:100%;justify-content:space-between}
+  .win-bar{flex-wrap:wrap}
+  .grid-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .grid-svg{min-width:1150px;margin-left:0}
+  .swipe{display:block;color:#9fd9b8;padding:10px var(--gutter) 0;font-size:11px}
+  section.film.hero .scroll{display:none}
+}
+@media(max-width:640px){.win-bar>.tabs.mono{flex-wrap:nowrap;gap:2px}.win-bar>.tabs.mono button{flex:1;padding:6px 2px;font-size:10px;letter-spacing:.02em;text-align:center}}
