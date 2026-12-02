@@ -323,6 +323,14 @@ def cards(items):
         f'<a href="{u}"><span class="mono">{k}</span><h3>{t}</h3><i>→</i></a>' for u, k, t in items) + "</div></section>"
 
 
+GOV = ["Tender", "Bid Evaluation", "Contract Award", "Purchase Order", "Budget Release", "Payment Voucher",
+       "Audit Observation", "Sanction Order", "Licence Application", "Permit Renewal", "Tax Assessment",
+       "Refund Claim", "Land Record", "Pension Case", "Subsidy Disbursement", "Tariff Petition",
+       "Customs Declaration", "Citizen Complaint", "Board Resolution", "Policy Directive", "Vendor Registration",
+       "Inspection Notice", "Grant Application", "Payroll Run", "Recruitment Requisition", "Regulatory Filing",
+       "Development Scheme", "Receivable", "Court Notice", "Ministry Summary", "Approval Request", "Utility Bill"]
+
+
 def marquee(alt=False):
     """Two rows of published object names drifting past each other, edge to edge."""
     labs = []
@@ -332,8 +340,15 @@ def marquee(alt=False):
                 l = cap(o["label"])
                 if l not in labs and len(l) < 34:
                     labs.append(l)
-    if alt:
-        labs = labs[::-1]
+    # the work of government and the back office sits beside the physical operation
+    gov = GOV[::-1] if alt else GOV
+    phys = labs[::-1] if alt else labs
+    labs = []
+    for i in range(max(len(gov), 28)):
+        if i < len(gov):
+            labs.append(gov[i])
+        if i < len(phys):
+            labs.append(phys[i])
     half = len(labs) // 2
     rows = ""
     for r, part in enumerate((labs[:half][:28], labs[half:][:28])):
