@@ -49,39 +49,43 @@ def cap(s):
     return s[:1].upper() + s[1:] if s else s
 
 
-def nav(root="/"):
+NAV = [("aineko", "Aineko"), ("hyper-ontology", "Hyper Ontology"), ("agents", "Agents"), None,
+       ("developers", "Developers"), ("stack", "The Stack"), ("about", "About")]
+
+
+def nav(active=""):
     items = "".join(f'<a href="/ontology/{slug}/">{e(name)}</a>' for slug, name, _, _ in INDUSTRIES)
-    return f'''<header class="nav" id="nav">
-  <a class="logo" href="{root}" aria-label="Pakistan Stack">{MARK}<span>PAKISTAN <b>Stack</b></span></a>
-  <nav class="links" id="links">
-    <a href="{root}#aineko">Aineko</a>
-    <a href="{root}#hyper">Hyper Ontology</a>
-    <a href="{root}#agents">Agents</a>
-    <div class="drop">
+    links = ""
+    for it in NAV:
+        if it is None:
+            links += f'''    <div class="drop">
       <button type="button" aria-expanded="false">Industries <i>▾</i></button>
       <div class="menu"><p class="mono">Ontology for</p>{items}</div>
-    </div>
-    <a href="{root}#developers">Developers</a>
-    <a href="{root}#vision">The Stack</a>
-    <a href="{root}#about">About</a>
-  </nav>
+    </div>\n'''
+        else:
+            on = ' class="on" aria-current="page"' if it[0] == active else ""
+            links += f'    <a href="/{it[0]}/"{on}>{it[1]}</a>\n'
+    return f'''<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Pakistan Stack">{MARK}<span>PAKISTAN <b>Stack</b></span></a>
+  <nav class="links" id="links">
+{links}  </nav>
   <a class="btn white" href="{SITE}/contact/">Talk to us</a>
   <button class="burger" type="button" aria-label="Menu" aria-controls="links"><i></i><i></i></button>
 </header>'''
 
 
-def footer(root="/"):
+def footer(active=""):
     inds = "".join(f'<a href="/ontology/{slug}/">{e(name)}</a>' for slug, name, _, _ in INDUSTRIES)
     return f'''<footer class="foot">
   <div class="foot-in">
     <div class="brand">
-      <a class="logo" href="{root}">{MARK}<span>PAKISTAN <b>Stack</b></span></a>
+      <a class="logo" href="/">{MARK}<span>PAKISTAN <b>Stack</b></span></a>
       <p>AI coding agents for enterprise ontologies.</p>
     </div>
-    <div><p class="mono">Platform</p><a href="{root}#aineko">Aineko</a><a href="{root}#hyper">Hyper Ontology</a><a href="{root}#agents">Hyper Pragma</a><a href="{root}#agents">Hyper Engram</a><a href="{root}#developers">Developers</a><a href="{root}#sovereign">Sovereign by design</a></div>
+    <div><p class="mono">Platform</p><a href="/aineko/">Aineko</a><a href="/hyper-ontology/">Hyper Ontology</a><a href="/agents/#pragma">Hyper Pragma</a><a href="/agents/#engram">Hyper Engram</a><a href="/developers/">Developers</a><a href="/stack/#sovereign">Sovereign by design</a></div>
     <div><p class="mono">Ontology for</p>{inds}</div>
-    <div><p class="mono">The Stack</p><a href="{root}#idea">The idea</a><a href="{root}#pov">Point of view</a><a href="{root}#vision">The four layers</a></div>
-    <div><p class="mono">Company</p><a href="{root}#about">About</a><a href="{SITE}/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
+    <div><p class="mono">The Stack</p><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
+    <div><p class="mono">Company</p><a href="/about/">About</a><a href="{SITE}/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
   </div>
   <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
 </footer>'''
@@ -166,7 +170,7 @@ def page(slug, name, line, designs):
     <p class="filmlead" data-after>{e(line)}</p>
     <div class="cta" data-after>
       <a class="btn white" href="{SITE}/contact/">Request a trial</a>
-      <a class="btn line" href="/#aineko">See Aineko work</a>
+      <a class="btn line" href="/aineko/">See Aineko work</a>
     </div>
   </div>
 </section>
@@ -206,7 +210,7 @@ def page(slug, name, line, designs):
     <h2 data-type>Build your {e(name.lower())} ontology in house.</h2>
     <div class="cta" data-after>
       <a class="btn white" href="{SITE}/contact/">Request a trial</a>
-      <a class="btn line" href="/#aineko">See Aineko work</a>
+      <a class="btn line" href="/aineko/">See Aineko work</a>
     </div>
   </div>
 </section>
@@ -241,6 +245,160 @@ def graph_data():
     return sum(len(c["nodes"]) for c in clusters)
 
 
+HEAD = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="https://pakistanstack.com{path}">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Geist+Mono:wght@400&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+"""
+
+# where each old one page anchor now lives
+ANCHORS = {"top": "/", "aineko": "/aineko/", "hyper": "/hyper-ontology/", "agents": "/agents/",
+           "developers": "/developers/", "vision": "/stack/", "sovereign": "/stack/#sovereign", "about": "/about/",
+           "industries": "/#industries", "idea": "/#idea", "pov": "/#pov", "build": "/#build", "state": "/#state"}
+
+
+def blocks():
+    """The sections are written once, in src/sections.tpl, each under an <!-- NAME --> marker."""
+    import re
+    src = open(os.path.join(HERE, "src", "sections.tpl")).read()
+    body = src[src.index('<main id="top">') + len('<main id="top">'):src.index("</main>")]
+    parts = re.split(r"<!-- ([A-Z ]+) -->", body)
+    out = {parts[i].strip(): parts[i + 1].strip() for i in range(1, len(parts), 2)}
+    state, found = out["PUBLIC SECTOR"].split('<section class="found">')
+    out["PUBLIC SECTOR"], out["FOUNDATION"] = state.strip(), '<section class="found">' + found
+    for k in out:
+        for a, url in ANCHORS.items():
+            out[k] = out[k].replace(f'href="#{a}"', f'href="{url}"')
+    return out
+
+
+def renumber(htm):
+    import re
+    n = [0]
+
+    def sub(m):
+        n[0] += 1
+        return f"§{n[0]:02d}"
+    return re.sub(r"§\d\d", sub, htm)
+
+
+def hero(kicker, title, lead, cta=True):
+    btn = (f'<div class="cta" data-after><a class="btn white" href="{SITE}/contact/">Request a trial</a>'
+           f'<a class="btn line" href="/aineko/">See Aineko work</a></div>') if cta else ""
+    return f"""<section class="film short pagehero">
+  <div class="plate" aria-hidden="true"></div>
+  <div class="inner">
+    <p class="mono">{kicker}</p>
+    <h1 data-type>{title}</h1>
+    <p class="filmlead" data-after>{lead}</p>
+    {btn}
+  </div>
+</section>"""
+
+
+def sec(label, title, lead, extra="", cls="", sid=""):
+    i = f' id="{sid}"' if sid else ""
+    return f"""<section class="sec {cls}"{i}>
+  <div class="lab mono"><b>§00</b> {label} <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>{title}</h2>
+    <p class="lead" data-after>{lead}</p>
+    {extra}
+  </div>
+</section>"""
+
+
+def cards(items):
+    return '<section class="wide"><div class="designs five">' + "".join(
+        f'<a href="{u}"><span class="mono">{k}</span><h3>{t}</h3><i>→</i></a>' for u, k, t in items) + "</div></section>"
+
+
+def write(path, title, desc, body, active="", cls="sub", graph=False):
+    out = os.path.join(HERE, path.strip("/"))
+    os.makedirs(out, exist_ok=True)
+    scripts = ('<script src="/graph-data.js"></script>\n<script src="/graph.js"></script>\n' if graph else "") + '<script src="/site.js"></script>'
+    with open(os.path.join(out, "index.html"), "w") as f:
+        f.write(HEAD.format(title=e(title), desc=e(desc), path=path) + f'<body class="{cls}">\n'
+                + body[0] + nav(active) + '\n<main id="top">\n' + renumber(body[1]) + "\n</main>\n" + footer(active)
+                + "\n" + scripts + "\n</body>\n</html>\n")
+
+
+def site():
+    B = blocks()
+    cta = B["CTA FILM"]
+    announce = ('<a class="announce" href="/#industries">Eleven open reference designs for Pakistani industry. '
+                '<u>Explore the ontologies</u> <span>→</span></a>\n')
+    products = sec("The platform", "One agent, one ontology, <em>and everything built on it.</em>",
+                   "Each part has its own page. Start with Aineko to watch an ontology being built.") + cards([
+        ("/aineko/", "The coding agent", "Aineko"), ("/hyper-ontology/", "The ontology", "Hyper Ontology"),
+        ("/agents/", "Agents and memory", "Pragma and Engram"), ("/developers/", "For your engineers", "Developers"),
+        ("/stack/", "The four layers", "The Stack")])
+    home = "\n\n".join([B["HERO"].replace('href="/aineko/">See Aineko work', 'href="/aineko/">See Aineko work'),
+                        B["PUBLIC SECTOR"], B["STATEMENT"], B["FOUNDATION"], products, B["POINT OF VIEW"],
+                        B["BUILD NOT BUY"], B["INDUSTRIES"], cta])
+    write("/", "Pakistan Stack | Transforming Pakistan's State Owned Enterprises with AI",
+          "Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. "
+          "Our ambitious goal is to save $2 billion in automated decision making.", (announce, home), cls="", graph=True)
+
+    write("/aineko/", "Aineko | The AI Coding Agent for Enterprise Ontologies",
+          "Aineko turns a description of your operation into a governed ontology and a working application.",
+          ("", "\n\n".join([
+              hero("Aineko · The coding agent", "Describe your operation. Aineko builds the ontology.",
+                   "Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application."),
+              B["AINEKO"], B["FACTORY"], cta])), "aineko")
+
+    write("/hyper-ontology/", "Hyper Ontology | Ontology as Code for Pakistani Institutions",
+          "Hyper Ontology models your operation as semantics, kinetics, applications and agents. Ontology as Code.",
+          ("", "\n\n".join([B["HYPER ONTOLOGY BANNER"], B["PLUGS IN"], cards([
+              ("/aineko/", "Built by", "Aineko"), ("/agents/", "Put to work by", "Pragma and Engram"),
+              ("/#industries", "Start from", "An industry ontology")]), cta])), "hyper-ontology")
+
+    pragma = sec("Hyper Pragma", "Agents that run the operation, <em>on your rules.</em>",
+                 "Pragma puts agents on the ontology. They watch, triage, maintain and audit on a schedule. Every action routes to a rule, a model or a person, and a judge grades each run in plain words.",
+                 sid="pragma")
+    engram = sec("Hyper Engram", "Memory that makes the next run <em>better than the last.</em>",
+                 "Engram keeps what the agents learn. Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory.",
+                 cls="tint", sid="engram")
+    write("/agents/", "Agents | Hyper Pragma and Hyper Engram on Your Ontology",
+          "Hyper Pragma runs agents on your ontology. Hyper Engram remembers what they learn.",
+          ("", "\n\n".join([B["AGENTS FILM"].replace("<h2 data-type>", "<h1 data-type>").replace("</h2>", "</h1>", 1),
+                            pragma, engram, B["SOVEREIGN"].replace('id="sovereign"', ""), cta])), "agents")
+
+    write("/developers/", "Developers | Build Ontologies in House with Pakistan Stack",
+          "The studio, the repository and the gateway your engineers use to build ontologies in house.",
+          ("", "\n\n".join([
+              hero("Developers", "Your engineers build it. Your institution owns it.",
+                   "A studio to model in, a repository to review in and a gateway your agents call. Ontology as Code, end to end."),
+              B["DEVELOPERS"], B["PLUGS IN"], cards([
+                  ("/aineko/", "Watch", "Aineko at work"), ("/hyper-ontology/", "Read", "Ontology as Code"),
+                  ("/#industries", "Start from", "A reference design")]), cta])), "developers")
+
+    write("/stack/", "The Stack | Four Sovereign Layers for Pakistan",
+          "Models, Hyper Ontology, Hyper Pragma and Hyper Engram. Four sovereign layers deployed inside your walls.",
+          ("", "\n\n".join([
+              hero("The Stack", "Four layers. All of them yours.",
+                   "Sovereign models at the base, the ontology above them, agents on the ontology and memory that learns from every run.", cta=False),
+              B["VISION"], B["SOVEREIGN"], cta])), "stack")
+
+    write("/about/", "About | Pakistan Stack",
+          "Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI.",
+          ("", "\n\n".join([
+              hero("About", "Transforming Pakistan with AI.",
+                   "Our ambitious goal is to save $2 billion in automated decision making across Pakistan's state owned enterprises and government institutions.", cta=False),
+              B["ABOUT"], cta])), "about")
+    print("built home and 6 pages")
+
+
 def main():
     print(f"graph: {graph_data()} objects")
     total = 0
@@ -251,10 +409,8 @@ def main():
             f.write(page(slug, name, line, designs))
         total += 1
     print(f"built {total} industry pages")
+    site()
 
 
 if __name__ == "__main__":
-    if "--nav" in sys.argv:
-        print(nav("")); print("=====FOOT====="); print(footer(""))
-    else:
-        main()
+    main()
