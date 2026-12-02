@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ontology for Steel and Fertilizer in Pakistan | Pakistan Stack</title>
+<meta name="description" content="An ontology for steel and fertilizer in Pakistan. Heavy process plants, from the historian tag to the weighbridge. Built on Hyper Ontology from published reference designs.">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Geist+Mono:wght@400&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="sub">
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Pakistan Stack"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 17.5 12 22l9-4.5M3 12.5 12 17l9-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#2FBF71"/></svg><span>PAKISTAN <b>Stack</b></span></a>
+  <nav class="links" id="links">
+    <a href="/#aineko">Aineko</a>
+    <a href="/#hyper">Hyper Ontology</a>
+    <a href="/#agents">Agents</a>
+    <div class="drop">
+      <button type="button" aria-expanded="false">Industries <i>▾</i></button>
+      <div class="menu"><p class="mono">Ontology for</p><a href="/ontology/oil-and-gas/">Oil and Gas</a><a href="/ontology/power-and-utilities/">Power and Utilities</a><a href="/ontology/agriculture-and-water/">Agriculture and Water</a><a href="/ontology/mining/">Mining</a><a href="/ontology/steel-and-fertilizer/">Steel and Fertilizer</a><a href="/ontology/automotive-and-manufacturing/">Automotive and Manufacturing</a></div>
+    </div>
+    <a href="/#developers">Developers</a>
+    <a href="/#vision">The Stack</a>
+    <a href="/#about">About</a>
+  </nav>
+  <a class="btn white" href="https://codeatoms.ai/contact/">Talk to us</a>
+  <button class="burger" type="button" aria-label="Menu" aria-controls="links"><i></i><i></i></button>
+</header>
+<main>
+<section class="film short indhero graph">
+  <div class="plate" aria-hidden="true"></div>
+  <canvas class="cg" data-focus="steel-and-fertilizer" role="img" aria-label="A graph of the published ontology objects for Steel and Fertilizer in Pakistan"></canvas>
+  <div class="inner">
+    <p class="mono">Ontology for</p>
+    <h1 data-type>Steel and Fertilizer</h1>
+    <p class="filmlead" data-after>Heavy process plants, from the historian tag to the weighbridge.</p>
+    <div class="cta" data-after>
+      <a class="btn white" href="https://codeatoms.ai/contact/">Request a trial</a>
+      <a class="btn line" href="/#aineko">See Aineko work</a>
+    </div>
+  </div>
+</section>
+
+<section class="statement tight">
+  <p class="mono">Built from real operations in Pakistan</p>
+  <p class="big" data-type>Do not start from an empty page. <span class="soft">Start from an ontology your industry already uses.</span></p>
+  <div class="nums" data-after>
+    <div><b data-count="2">2</b><span class="mono">reference designs</span></div>
+    <div><b data-count="28">28</b><span class="mono">objects modelled</span></div>
+    <div><b data-count="22">22</b><span class="mono">typed links between them</span></div>
+    <div><b data-count="15">15</b><span class="mono">sources of record read</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="lab mono"><b>§01</b> Reference design <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>Fertilizer plant reliability</h2>
+    <p class="lead" data-after>Industrial AI Reference Architecture for Fertilizer Plant Reliability in Pakistan.</p>
+    <p class="mono meta" data-after>14 objects · Pakistan · DOI 10.5281/zenodo.24048577</p>
+    <div class="cta" data-after><a class="btn dark" href="https://codeatoms.ai/fertilizer-plant-reliability-pakistan/">Read the full design</a></div>
+  </div>
+</section>
+<section class="wide"><div class="objs"><article class="obj" data-rise><p class="mono">asset</p><h3>Process unit</h3><p class="src">Source: The maintenance management system (equipment hierarchy)</p><ul class="props"><li>Unit name</li><li>Unit class</li><li>Design capacity</li><li>Commissioning year</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Equipment</h3><p class="src">Source: The maintenance management system</p><ul class="props"><li>Tag number</li><li>Serial number</li><li>Equipment class</li></ul></article><article class="obj" data-rise><p class="mono">measure</p><h3>Historian tag</h3><p class="src">Source: The distributed control system and its historian</p><ul class="props"><li>Tag id</li><li>Engineering unit</li><li>Scan rate</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Trip</h3><p class="src">Source: The distributed control system and its historian</p><ul class="props"><li>Timestamp</li><li>Tag</li><li>Cause code</li></ul><ul class="lnks"><li><i>belongs to</i> → Restart</li><li><i>cited by</i> → Restart plan</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Restart</h3><p class="src">Source: The shift log</p><ul class="props"><li>Gas restoration time</li><li>Stable production time</li><li>Suspension duration</li><li>Trips count</li><li>Leaks observed</li></ul><div class="states"><span>Drafted</span><span>Confirmed by superintendent</span><span>In progress</span><span>Stable</span></div></article><article class="obj" data-rise><p class="mono">event</p><h3>Thermal cycle</h3><p class="src">Source: Derived from the distributed control system and its historian</p><ul class="props"><li>Equipment</li><li>Start timestamp</li><li>End timestamp</li></ul><ul class="lnks"><li><i>stresses</i> → Equipment</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Work order</h3><p class="src">Source: The maintenance management system</p><ul class="props"><li>Work order number</li><li>Equipment</li><li>Failure mode</li></ul><ul class="lnks"><li><i>concerns</i> → Equipment</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Inspection finding</h3><p class="src">Source: The inspection and corrosion monitoring records</p><ul class="props"><li>Finding id</li><li>Equipment</li><li>Method</li></ul><div class="states"><span>Open</span><span>Accepted</span><span>Closed</span><span>Brought forward</span></div><ul class="lnks"><li><i>concerns</i> → Equipment</li></ul></article><article class="obj" data-rise><p class="mono">measure</p><h3>Corrosion reading</h3><p class="src">Source: The inspection and corrosion monitoring records</p><ul class="props"><li>Point id</li><li>Thickness</li><li>Rate of loss</li></ul></article><article class="obj" data-rise><p class="mono">measure</p><h3>Vibration reading</h3><p class="src">Source: The vibration monitoring system on the large compressors</p><ul class="props"><li>Machine</li><li>Probe</li><li>Overall value</li></ul><ul class="lnks"><li><i>measures</i> → Equipment</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Lab result</h3><p class="src">Source: The laboratory system</p><ul class="props"><li>Sample id</li><li>Parameter</li><li>Value</li></ul></article><article class="obj" data-rise><p class="mono">document</p><h3>Shift log entry</h3><p class="src">Source: The shift log</p><ul class="props"><li>Shift date</li><li>Author</li><li>Free text entry</li></ul><ul class="lnks"><li><i>narrates</i> → Restart</li><li><i>supports</i> → Restart plan</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Turnaround task</h3><p class="src">Source: The turnaround planning system</p><ul class="props"><li>Task id</li><li>Equipment</li><li>Scope line</li></ul><ul class="lnks"><li><i>concerns</i> → Equipment</li></ul></article><article class="obj" data-rise><p class="mono">document</p><h3>Restart plan</h3><p class="src">Source: The restart agent&#x27;s draft, confirmed by the shift superintendent</p><ul class="props"><li>Draft id</li><li>Matched restarts cited</li><li>Checks listed</li></ul><div class="states"><span>Drafted</span><span>Confirmed</span><span>Superseded</span></div><ul class="lnks"><li><i>cites</i> → Trip</li></ul></article></div></section><section class="sec">
+  <div class="lab mono"><b>§02</b> Reference design <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>Steel Count Ledger</h2>
+    <p class="lead" data-after>Steel Count Ledger: Independently Counted Production for Every Steel Mill in Pakistan.</p>
+    <p class="mono meta" data-after>14 objects · Pakistan · DOI 10.5281/zenodo.23126563</p>
+    <div class="cta" data-after><a class="btn dark" href="https://codeatoms.ai/steel-production-count-pakistan/">Read the full design</a></div>
+  </div>
+</section>
+<section class="wide"><div class="objs"><article class="obj" data-rise><p class="mono">site</p><h3>Steel melting and re-rolling unit</h3><p class="src">Source: Mill register</p><ul class="props"><li>Mill registration number</li><li>Furnace count</li><li>Product types</li><li>District</li></ul><div class="states"><span>Onboarded</span><span>Installation pending</span><span>Live</span><span>Suspended</span></div><ul class="lnks"><li><i>hosts</i> → Installation point</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Installation point</h3><p class="src">Source: The operator&#x27;s central production record</p><ul class="props"><li>Strand or cooling bed</li><li>Product type</li><li>Camera positions</li><li>IPC serial</li><li>Commissioning date</li></ul><div class="states"><span>Surveyed</span><span>Installed</span><span>Calibrated</span><span>Operational</span><span>Fault</span><span>Tamper</span></div><ul class="lnks"><li><i>runs on</i> → Industrial PC</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Industrial PC</h3><p class="src">Source: The operator&#x27;s central production record</p><ul class="props"><li>Serial number</li><li>GPU model</li><li>NVMe capacity</li><li>Firmware version</li><li>UPS state</li></ul><div class="states"><span>Online</span><span>Offline</span><span>Degraded</span><span>Tamper alert</span></div><ul class="lnks"><li><i>emits</i> → Production count event</li><li><i></i> → Daily uptime record</li><li><i></i> → Tamper or offline alert</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Production count event</h3><p class="src">Source: The operator&#x27;s central production record</p><ul class="props"><li>Timestamp</li><li>Product type</li><li>Quantity</li><li>Line</li><li>Confidence</li><li>Dedup decision</li></ul><div class="states"><span>Counted</span><span>Rejected as noise</span><span>Reconciled</span><span>Disputed</span></div><ul class="lnks"><li><i>classifies as</i> → Product type (Billets, Ingots, Rebars, Girders)</li></ul></article><article class="obj" data-rise><p class="mono">material</p><h3>Product type (Billets, Ingots, Rebars, Girders)</h3><p class="src">Source: The operator&#x27;s central production record</p><ul class="props"><li>Section</li><li>Grade</li><li>Unit</li><li>Calibration profile</li></ul><ul class="lnks"><li><i></i> → Declared production</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Declared production</h3><p class="src">Source: The mill&#x27;s filings</p><ul class="props"><li>Period</li><li>Quantity</li><li>Product type</li><li>Source system</li><li>Declared by</li></ul><div class="states"><span>Declared</span><span>Under review</span><span>Reconciled</span><span>Discrepancy raised</span></div><ul class="lnks"><li><i>opens against</i> → Discrepancy case</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Discrepancy case</h3><p class="src">Source: The operator&#x27;s central production record</p><ul class="props"><li>Mill</li><li>Period</li><li>Counted vs declared</li><li>Officer</li><li>Findings</li><li>Resolution</li></ul><div class="states"><span>Open</span><span>Investigating</span><span>Escalated</span><span>Closed</span></div><ul class="lnks"><li><i>assigned to</i> → Revenue field officer</li></ul></article><article class="obj" data-rise><p class="mono">actor</p><h3>Revenue field officer</h3><p class="src">Source: The authority&#x27;s staff directory</p><ul class="props"><li>Station</li><li>Assigned mills</li><li>Clearances</li></ul><ul class="lnks"><li><i></i> → Audit team</li></ul></article><article class="obj" data-rise><p class="mono">actor</p><h3>Audit team</h3><p class="src">Source: The authority&#x27;s staff directory</p><ul class="props"><li>Team</li><li>Jurisdiction</li><li>Case load</li></ul></article><article class="obj" data-rise><p class="mono">person</p><h3>Steel mill staff</h3><p class="src">Source: Mill register</p><ul class="props"><li>Shift</li><li>Role</li><li>Training record</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Tamper or offline alert</h3><p class="src">Source: The operator&#x27;s central production record</p><ul class="props"><li>Type</li><li>Camera or IPC</li><li>Timestamp</li><li>Cleared by</li></ul><div class="states"><span>Raised</span><span>Acknowledged</span><span>Cleared</span></div></article><article class="obj" data-rise><p class="mono">measure</p><h3>Daily uptime record</h3><p class="src">Source: The operator&#x27;s central production record</p><ul class="props"><li>Date</li><li>Ipc</li><li>Availability percent</li><li>Latency to dashboard</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Product calibration record</h3><p class="src">Source: The operator&#x27;s central production record</p><ul class="props"><li>Product type</li><li>Installation point</li><li>Accuracy vs weighbridge</li><li>Model version</li></ul><div class="states"><span>Valid</span><span>Expired</span><span>In progress</span></div><ul class="lnks"><li><i>validates</i> → Production count event</li><li><i>measured against</i> → Weighbridge record</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Weighbridge record</h3><p class="src">Source: The mill&#x27;s weighbridge</p><ul class="props"><li>Batch</li><li>Tonnage</li><li>Timestamp</li><li>Mill</li></ul></article></div></section>
+
+<section class="sec tint">
+  <div class="lab mono"><b>§03</b> Systems of record <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>It reads the systems <em>you already run.</em></h2>
+    <p class="lead" data-after>The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from.</p>
+    <div class="syschips" data-after><span>The maintenance management system (equipment hierarchy)</span><span>The maintenance management system</span><span>The distributed control system and its historian</span><span>The shift log</span><span>Derived from the distributed control system and its historian</span><span>The inspection and corrosion monitoring records</span><span>The vibration monitoring system on the large compressors</span><span>The laboratory system</span><span>The turnaround planning system</span><span>The restart agent&#x27;s draft, confirmed by the shift superintendent</span><span>Mill register</span><span>The operator&#x27;s central production record</span><span>The mill&#x27;s filings</span><span>The authority&#x27;s staff directory</span><span>The mill&#x27;s weighbridge</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="lab mono"><b>§04</b> Other industries <i></i></div>
+  <div class="body"><h2 class="h" data-type>An ontology for every industry that runs Pakistan.</h2></div>
+</section>
+<section class="wide"><div class="designs five"><a href="/ontology/oil-and-gas/"><span class="mono">Ontology for</span><h3>Oil and Gas</h3><i>→</i></a><a href="/ontology/power-and-utilities/"><span class="mono">Ontology for</span><h3>Power and Utilities</h3><i>→</i></a><a href="/ontology/agriculture-and-water/"><span class="mono">Ontology for</span><h3>Agriculture and Water</h3><i>→</i></a><a href="/ontology/mining/"><span class="mono">Ontology for</span><h3>Mining</h3><i>→</i></a><a href="/ontology/automotive-and-manufacturing/"><span class="mono">Ontology for</span><h3>Automotive and Manufacturing</h3><i>→</i></a></div></section>
+
+<section class="film short end" id="start">
+  <div class="plate" aria-hidden="true"></div>
+  <div class="inner">
+    <p class="mono">Start here</p>
+    <h2 data-type>Build your steel and fertilizer ontology in house.</h2>
+    <div class="cta" data-after>
+      <a class="btn white" href="https://codeatoms.ai/contact/">Request a trial</a>
+      <a class="btn line" href="/#aineko">See Aineko work</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="brand">
+      <a class="logo" href="/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 17.5 12 22l9-4.5M3 12.5 12 17l9-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#2FBF71"/></svg><span>PAKISTAN <b>Stack</b></span></a>
+      <p>AI coding agents for enterprise ontologies.</p>
+    </div>
+    <div><p class="mono">Platform</p><a href="/#aineko">Aineko</a><a href="/#hyper">Hyper Ontology</a><a href="/#agents">Hyper Pragma</a><a href="/#agents">Hyper Engram</a><a href="/#developers">Developers</a><a href="/#sovereign">Sovereign by design</a></div>
+    <div><p class="mono">Ontology for</p><a href="/ontology/oil-and-gas/">Oil and Gas</a><a href="/ontology/power-and-utilities/">Power and Utilities</a><a href="/ontology/agriculture-and-water/">Agriculture and Water</a><a href="/ontology/mining/">Mining</a><a href="/ontology/steel-and-fertilizer/">Steel and Fertilizer</a><a href="/ontology/automotive-and-manufacturing/">Automotive and Manufacturing</a></div>
+    <div><p class="mono">The Stack</p><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/#vision">The four layers</a></div>
+    <div><p class="mono">Company</p><a href="/#about">About</a><a href="https://codeatoms.ai/contact/">Contact</a><a href="https://codeatoms.ai">CodeNinja Atoms</a></div>
+  </div>
+  <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
+</footer>
+<script src="/graph-data.js"></script>
+<script src="/graph.js"></script>
+<script src="/site.js"></script>
+</body>
+</html>

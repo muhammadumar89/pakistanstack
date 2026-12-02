@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ontology for Power and Utilities in Pakistan | Pakistan Stack</title>
+<meta name="description" content="An ontology for power and utilities in Pakistan. The network and the plant in one picture, from the grid station down to the meter. Built on Hyper Ontology from published reference designs.">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Geist+Mono:wght@400&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="sub">
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Pakistan Stack"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 17.5 12 22l9-4.5M3 12.5 12 17l9-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#2FBF71"/></svg><span>PAKISTAN <b>Stack</b></span></a>
+  <nav class="links" id="links">
+    <a href="/#aineko">Aineko</a>
+    <a href="/#hyper">Hyper Ontology</a>
+    <a href="/#agents">Agents</a>
+    <div class="drop">
+      <button type="button" aria-expanded="false">Industries <i>▾</i></button>
+      <div class="menu"><p class="mono">Ontology for</p><a href="/ontology/oil-and-gas/">Oil and Gas</a><a href="/ontology/power-and-utilities/">Power and Utilities</a><a href="/ontology/agriculture-and-water/">Agriculture and Water</a><a href="/ontology/mining/">Mining</a><a href="/ontology/steel-and-fertilizer/">Steel and Fertilizer</a><a href="/ontology/automotive-and-manufacturing/">Automotive and Manufacturing</a></div>
+    </div>
+    <a href="/#developers">Developers</a>
+    <a href="/#vision">The Stack</a>
+    <a href="/#about">About</a>
+  </nav>
+  <a class="btn white" href="https://codeatoms.ai/contact/">Talk to us</a>
+  <button class="burger" type="button" aria-label="Menu" aria-controls="links"><i></i><i></i></button>
+</header>
+<main>
+<section class="film short indhero graph">
+  <div class="plate" aria-hidden="true"></div>
+  <canvas class="cg" data-focus="power-and-utilities" role="img" aria-label="A graph of the published ontology objects for Power and Utilities in Pakistan"></canvas>
+  <div class="inner">
+    <p class="mono">Ontology for</p>
+    <h1 data-type>Power and Utilities</h1>
+    <p class="filmlead" data-after>The network and the plant in one picture, from the grid station down to the meter.</p>
+    <div class="cta" data-after>
+      <a class="btn white" href="https://codeatoms.ai/contact/">Request a trial</a>
+      <a class="btn line" href="/#aineko">See Aineko work</a>
+    </div>
+  </div>
+</section>
+
+<section class="statement tight">
+  <p class="mono">Built from real operations in Pakistan</p>
+  <p class="big" data-type>Do not start from an empty page. <span class="soft">Start from an ontology your industry already uses.</span></p>
+  <div class="nums" data-after>
+    <div><b data-count="2">2</b><span class="mono">reference designs</span></div>
+    <div><b data-count="25">25</b><span class="mono">objects modelled</span></div>
+    <div><b data-count="24">24</b><span class="mono">typed links between them</span></div>
+    <div><b data-count="9">9</b><span class="mono">sources of record read</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="lab mono"><b>§01</b> Reference design <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>Distribution loss and theft reduction</h2>
+    <p class="lead" data-after>Sovereign AI Architecture for Distribution Loss and Theft Reduction in Pakistan.</p>
+    <p class="mono meta" data-after>15 objects · Pakistan · DOI 10.5281/zenodo.24048559</p>
+    <div class="cta" data-after><a class="btn dark" href="https://codeatoms.ai/distribution-loss-theft-pakistan/">Read the full design</a></div>
+  </div>
+</section>
+<section class="wide"><div class="objs"><article class="obj" data-rise><p class="mono">site</p><h3>Grid station</h3><p class="src">Source: The geographic information system of the network</p><ul class="props"><li>Grid station code</li><li>Voltage level</li><li>Feeders supplied</li><li>Circle</li><li>Subdivision</li></ul><ul class="lnks"><li><i>supplies</i> → Feeder</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Feeder</h3><p class="src">Source: The geographic information system of the network</p><ul class="props"><li>Feeder ID</li><li>Voltage (11 kV or 33 kV)</li></ul><ul class="lnks"><li><i>carries</i> → Transformer</li><li><i>metered by</i> → Meter</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Transformer</h3><p class="src">Source: The energy audit records per feeder and transformer</p><ul class="props"><li>Transformer number</li><li>Capacity kVA</li><li>Feeder</li></ul><ul class="lnks"><li><i>serves</i> → Service connection</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Service connection</h3><p class="src">Source: The customer information and billing system</p><ul class="props"><li>Reference number</li><li>Consumer category</li><li>Tariff</li></ul><ul class="lnks"><li><i>carries</i> → Meter</li><li><i>billed under</i> → Tariff</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Meter</h3><p class="src">Source: The meter data management system</p><ul class="props"><li>Meter number</li><li>Meter multiplier</li></ul><ul class="lnks"><li><i>reports</i> → Interval load</li><li><i>yields</i> → Reading</li><li><i>raises</i> → Tamper event</li></ul></article><article class="obj" data-rise><p class="mono">measure</p><h3>Interval load</h3><p class="src">Source: The meter data management system</p><ul class="props"><li>Timestamp</li><li>KWh per interval</li><li>Meter</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Reading</h3><p class="src">Source: The customer information and billing system</p><ul class="props"><li>Reading date</li><li>Units</li><li>Actual or estimated</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Billing account</h3><p class="src">Source: The customer information and billing system</p><ul class="props"><li>Account number</li><li>Billed units</li><li>Amount</li></ul><ul class="lnks"><li><i>priced by</i> → Tariff</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Tariff</h3><p class="src">Source: The customer information and billing system</p><ul class="props"><li>Tariff code</li><li>Slab rates</li><li>Consumer category</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Inspection</h3><p class="src">Source: The meter reading and inspection app</p><ul class="props"><li>Inspection date</li><li>Team</li><li>Findings</li></ul><ul class="lnks"><li><i>visits</i> → Meter</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Tamper event</h3><p class="src">Source: The meter data management system</p><ul class="props"><li>Event type</li><li>Meter</li><li>Timestamp</li></ul><ul class="lnks"><li><i>opens</i> → Theft case</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Theft case</h3><p class="src">Source: The theft case register</p><ul class="props"><li>Case number</li><li>PPC section</li><li>Consumer category</li></ul><ul class="lnks"><li><i>yields</i> → Recovery</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Recovery</h3><p class="src">Source: The theft case register</p><ul class="props"><li>Amount recovered</li><li>Case reference</li><li>Arrears route</li></ul></article><article class="obj" data-rise><p class="mono">document</p><h3>Agent draft</h3><ul class="props"><li>Draft type</li><li>Ranked causes</li><li>Evidence citations</li><li>Model version</li><li>Confidence</li></ul><div class="states"><span>Drafted</span><span>Approved</span><span>Amended</span><span>Rejected</span><span>Expired</span></div></article><article class="obj" data-rise><p class="mono">event</p><h3>Approval</h3><ul class="props"><li>Approver role</li><li>Officer grade</li><li>Timestamp</li><li>Artifact hash</li><li>Written reason</li></ul><ul class="lnks"><li><i>settles</i> → Agent draft</li></ul></article></div></section><section class="sec">
+  <div class="lab mono"><b>§02</b> Reference design <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>Turbine Island Watch</h2>
+    <p class="lead" data-after>Turbine Island Watch: Condition Monitoring and Diagnostics for a Combined Cycle Plant in Pakistan.</p>
+    <p class="mono meta" data-after>10 objects · Pakistan · DOI 10.5281/zenodo.23365092</p>
+    <div class="cta" data-after><a class="btn dark" href="https://codeatoms.ai/steam-turbine-condition-monitoring-pakistan/">Read the full design</a></div>
+  </div>
+</section>
+<section class="wide"><div class="objs"><article class="obj" data-rise><p class="mono">asset</p><h3>Steam Turbine STG-1</h3><p class="src">Source: The DCS</p><ul class="props"><li>KKS tag</li><li>ISO 20816 Zone A/B vibration band per bearing</li><li>Operating hours since overhaul</li><li>HEI damage item status</li></ul><div class="states"><span>rehabilitated</span><span>commissioning</span><span>reliability test</span><span>performance test</span><span>operating</span><span>trip</span></div></article><article class="obj" data-rise><p class="mono">asset</p><h3>New Steam Turbine Generator (280 MW, 20 kV hydrogen-cooled)</h3><p class="src">Source: The DCS</p><ul class="props"><li>MCR rating</li><li>Hydrogen pressure</li><li>Rotor winding short-circuit detection status</li><li>Excitation system state</li></ul><div class="states"><span>installed</span><span>pre-commissioning</span><span>synchronised</span><span>operating</span><span>trip</span></div><ul class="lnks"><li><i>driven by</i> → Steam Turbine STG-1</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>3500 Vibration Monitoring Rack</h3><p class="src">Source: The DCS</p><ul class="props"><li>Channel list</li><li>Probe health</li><li>Alarm setpoints</li></ul><div class="states"><span>rehabilitated</span><span>calibrated</span><span>online</span><span>degraded</span></div><ul class="lnks"><li><i>monitors bearings of</i> → Steam Turbine STG-1</li><li><i>channel proven by</i> → Instrument Calibration Record</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Condition Anomaly Alert</h3><p class="src">Source: Hyper Ontology</p><ul class="props"><li>Source channel and KKS tag</li><li>Trigger threshold or model</li><li>Severity (ISO 20816 zone)</li><li>Prescribed action</li><li>Acknowledgement timestamps</li></ul><div class="states"><span>raised</span><span>acknowledged</span><span>in review</span><span>prescribed</span><span>closed</span><span>false positive</span></div><ul class="lnks"><li><i>raised from the channel on</i> → 3500 Vibration Monitoring Rack</li><li><i>on asset</i> → Steam Turbine STG-1</li><li><i>closed by</i> → Condition Work Order</li><li><i>closed out by</i> → Commissioning and Performance Test Record</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Condition Work Order</h3><p class="src">Source: Document Management System</p><ul class="props"><li>Linked alert</li><li>Priority from the specification&#x27;s list</li><li>Corrective measure</li><li>Closure evidence</li></ul><div class="states"><span>raised</span><span>approved</span><span>in progress</span><span>completed</span><span>verified</span></div><ul class="lnks"><li><i>attached engineer</i> → Warranty Engineer (Contractor, DLP)</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Instrument Calibration Record</h3><p class="src">Source: Document Management System</p><ul class="props"><li>Instrument KKS tag</li><li>Calibration date</li><li>Pass or fail result</li><li>Next due date</li></ul><div class="states"><span>due</span><span>passed</span><span>failed</span><span>replaced</span></div></article><article class="obj" data-rise><p class="mono">record</p><h3>Commissioning and Performance Test Record</h3><p class="src">Source: Document Management System</p><ul class="props"><li>Test type</li><li>AGPO against GGPO result</li><li>Trip root-cause findings</li><li>Approval status</li></ul><div class="states"><span>procedures submitted</span><span>approved</span><span>executed</span><span>shortfall</span><span>passed</span></div></article><article class="obj" data-rise><p class="mono">actor</p><h3>Shift Operator (Employer&#x27;s operational personnel)</h3><p class="src">Source: The DCS</p><ul class="props"><li>PTW authorisations held</li><li>Units under watch</li><li>Acknowledgement authority</li></ul><ul class="lnks"><li><i>acknowledges</i> → Condition Anomaly Alert</li></ul></article><article class="obj" data-rise><p class="mono">actor</p><h3>Warranty Engineer (Contractor, DLP)</h3><p class="src">Source: Document Management System</p><ul class="props"><li>Assigned defects</li><li>Response due dates</li><li>Corrective actions owned</li></ul></article><article class="obj" data-rise><p class="mono">measure</p><h3>STG-1 Availability (RTR-derived)</h3><p class="src">Source: The DCS</p><ul class="props"><li>Hours at base load in 72-hour window</li><li>Trips during RTR</li><li>GGPO shortfall magnitude</li></ul><ul class="lnks"><li><i>derived for</i> → Steam Turbine STG-1</li></ul></article></div></section>
+
+<section class="sec tint">
+  <div class="lab mono"><b>§03</b> Systems of record <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>It reads the systems <em>you already run.</em></h2>
+    <p class="lead" data-after>The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from.</p>
+    <div class="syschips" data-after><span>The geographic information system of the network</span><span>The energy audit records per feeder and transformer</span><span>The customer information and billing system</span><span>The meter data management system</span><span>The meter reading and inspection app</span><span>The theft case register</span><span>The DCS</span><span>Hyper Ontology</span><span>Document Management System</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="lab mono"><b>§04</b> Other industries <i></i></div>
+  <div class="body"><h2 class="h" data-type>An ontology for every industry that runs Pakistan.</h2></div>
+</section>
+<section class="wide"><div class="designs five"><a href="/ontology/oil-and-gas/"><span class="mono">Ontology for</span><h3>Oil and Gas</h3><i>→</i></a><a href="/ontology/agriculture-and-water/"><span class="mono">Ontology for</span><h3>Agriculture and Water</h3><i>→</i></a><a href="/ontology/mining/"><span class="mono">Ontology for</span><h3>Mining</h3><i>→</i></a><a href="/ontology/steel-and-fertilizer/"><span class="mono">Ontology for</span><h3>Steel and Fertilizer</h3><i>→</i></a><a href="/ontology/automotive-and-manufacturing/"><span class="mono">Ontology for</span><h3>Automotive and Manufacturing</h3><i>→</i></a></div></section>
+
+<section class="film short end" id="start">
+  <div class="plate" aria-hidden="true"></div>
+  <div class="inner">
+    <p class="mono">Start here</p>
+    <h2 data-type>Build your power and utilities ontology in house.</h2>
+    <div class="cta" data-after>
+      <a class="btn white" href="https://codeatoms.ai/contact/">Request a trial</a>
+      <a class="btn line" href="/#aineko">See Aineko work</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="brand">
+      <a class="logo" href="/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 17.5 12 22l9-4.5M3 12.5 12 17l9-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#2FBF71"/></svg><span>PAKISTAN <b>Stack</b></span></a>
+      <p>AI coding agents for enterprise ontologies.</p>
+    </div>
+    <div><p class="mono">Platform</p><a href="/#aineko">Aineko</a><a href="/#hyper">Hyper Ontology</a><a href="/#agents">Hyper Pragma</a><a href="/#agents">Hyper Engram</a><a href="/#developers">Developers</a><a href="/#sovereign">Sovereign by design</a></div>
+    <div><p class="mono">Ontology for</p><a href="/ontology/oil-and-gas/">Oil and Gas</a><a href="/ontology/power-and-utilities/">Power and Utilities</a><a href="/ontology/agriculture-and-water/">Agriculture and Water</a><a href="/ontology/mining/">Mining</a><a href="/ontology/steel-and-fertilizer/">Steel and Fertilizer</a><a href="/ontology/automotive-and-manufacturing/">Automotive and Manufacturing</a></div>
+    <div><p class="mono">The Stack</p><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/#vision">The four layers</a></div>
+    <div><p class="mono">Company</p><a href="/#about">About</a><a href="https://codeatoms.ai/contact/">Contact</a><a href="https://codeatoms.ai">CodeNinja Atoms</a></div>
+  </div>
+  <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
+</footer>
+<script src="/graph-data.js"></script>
+<script src="/graph.js"></script>
+<script src="/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ontology for Oil and Gas in Pakistan | Pakistan Stack</title>
+<meta name="description" content="An ontology for oil and gas in Pakistan. Safety, storage and pipelines on one model, from the incident register to the tank farm. Built on Hyper Ontology from published reference designs.">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Geist+Mono:wght@400&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="sub">
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="Pakistan Stack"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 17.5 12 22l9-4.5M3 12.5 12 17l9-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#2FBF71"/></svg><span>PAKISTAN <b>Stack</b></span></a>
+  <nav class="links" id="links">
+    <a href="/#aineko">Aineko</a>
+    <a href="/#hyper">Hyper Ontology</a>
+    <a href="/#agents">Agents</a>
+    <div class="drop">
+      <button type="button" aria-expanded="false">Industries <i>▾</i></button>
+      <div class="menu"><p class="mono">Ontology for</p><a href="/ontology/oil-and-gas/">Oil and Gas</a><a href="/ontology/power-and-utilities/">Power and Utilities</a><a href="/ontology/agriculture-and-water/">Agriculture and Water</a><a href="/ontology/mining/">Mining</a><a href="/ontology/steel-and-fertilizer/">Steel and Fertilizer</a><a href="/ontology/automotive-and-manufacturing/">Automotive and Manufacturing</a></div>
+    </div>
+    <a href="/#developers">Developers</a>
+    <a href="/#vision">The Stack</a>
+    <a href="/#about">About</a>
+  </nav>
+  <a class="btn white" href="https://codeatoms.ai/contact/">Talk to us</a>
+  <button class="burger" type="button" aria-label="Menu" aria-controls="links"><i></i><i></i></button>
+</header>
+<main>
+<section class="film short indhero graph">
+  <div class="plate" aria-hidden="true"></div>
+  <canvas class="cg" data-focus="oil-and-gas" role="img" aria-label="A graph of the published ontology objects for Oil and Gas in Pakistan"></canvas>
+  <div class="inner">
+    <p class="mono">Ontology for</p>
+    <h1 data-type>Oil and Gas</h1>
+    <p class="filmlead" data-after>Safety, storage and pipelines on one model, from the incident register to the tank farm.</p>
+    <div class="cta" data-after>
+      <a class="btn white" href="https://codeatoms.ai/contact/">Request a trial</a>
+      <a class="btn line" href="/#aineko">See Aineko work</a>
+    </div>
+  </div>
+</section>
+
+<section class="statement tight">
+  <p class="mono">Built from real operations in Pakistan</p>
+  <p class="big" data-type>Do not start from an empty page. <span class="soft">Start from an ontology your industry already uses.</span></p>
+  <div class="nums" data-after>
+    <div><b data-count="3">3</b><span class="mono">reference designs</span></div>
+    <div><b data-count="42">42</b><span class="mono">objects modelled</span></div>
+    <div><b data-count="38">38</b><span class="mono">typed links between them</span></div>
+    <div><b data-count="21">21</b><span class="mono">sources of record read</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="lab mono"><b>§01</b> Reference design <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>Sovereign HSE Watch</h2>
+    <p class="lead" data-after>Sovereign HSE Watch: Predictive Risk and Early Warning on an HSE Control and Command Platform.</p>
+    <p class="mono meta" data-after>12 objects · Pakistan · DOI 10.5281/zenodo.23119714</p>
+    <div class="cta" data-after><a class="btn dark" href="https://codeatoms.ai/sovereign-hse-pakistan/">Read the full design</a></div>
+  </div>
+</section>
+<section class="wide"><div class="objs"><article class="obj" data-rise><p class="mono">asset</p><h3>Operating Facility / Site</h3><ul class="props"><li>Facility name</li><li>Operating area</li><li>Area classification</li><li>Shift pattern</li></ul><ul class="lnks"><li><i>hosts</i> → HSE Equipment</li><li><i>locates</i> → HSE Incident</li><li><i>locates</i> → Near Miss Report</li><li><i>locates</i> → Inspection / Audit Record</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>HSE Equipment</h3><p class="src">Source: SAP PM</p><ul class="props"><li>Criticality</li><li>Running hours</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>HSE Incident</h3><p class="src">Source: SAP EHS</p><ul class="lnks"><li><i>generates</i> → Corrective Action</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Near Miss Report</h3><ul class="props"><li>Potential severity</li><li>Failed barrier</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Corrective Action</h3><p class="src">Source: SAP</p><ul class="props"><li>Owner</li><li>Closure evidence</li></ul><div class="states"><span>Open</span><span>Closed</span><span>Verified</span></div></article><article class="obj" data-rise><p class="mono">record</p><h3>Inspection / Audit Record</h3><p class="src">Source: SAP QM</p><ul class="lnks"><li><i>raises</i> → Corrective Action</li></ul></article><article class="obj" data-rise><p class="mono">document</p><h3>HSE Document</h3><ul class="props"><li>OCR status</li></ul><ul class="lnks"><li><i>evidences</i> → HSE Incident</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Sensor Reading</h3><p class="src">Source: SCADA historian</p><ul class="lnks"><li><i>measured on</i> → HSE Equipment</li><li><i>precedes</i> → Anomaly Event</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Anomaly Event</h3><p class="src">Source: Raised by a detection model</p><ul class="lnks"><li><i>affects</i> → HSE Equipment</li><li><i>triggers</i> → Agent Recommendation</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Agent Recommendation</h3><p class="src">Source: Raised by an agent</p><ul class="lnks"><li><i>cites</i> → HSE Document</li><li><i>names approver</i> → HSE Person</li><li><i>becomes on approval</i> → Corrective Action</li></ul></article><article class="obj" data-rise><p class="mono">person</p><h3>HSE Person</h3><p class="src">Source: The operator&#x27;s identity provider</p></article><article class="obj" data-rise><p class="mono">person</p><h3>HSE Role</h3><p class="src">Source: The operator&#x27;s identity provider</p></article></div></section><section class="sec">
+  <div class="lab mono"><b>§02</b> Reference design <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>Tank gauging integrity for a fuel terminal</h2>
+    <p class="lead" data-after>Loop Integrity Watch: Ending Distorted Radar Level Readings and Tank-to-Tank Swapping Across the Tank Farm.</p>
+    <p class="mono meta" data-after>15 objects · Pakistan · DOI 10.5281/zenodo.23157967</p>
+    <div class="cta" data-after><a class="btn dark" href="https://codeatoms.ai/tank-gauge-integrity-pakistan/">Read the full design</a></div>
+  </div>
+</section>
+<section class="wide"><div class="objs"><article class="obj" data-rise><p class="mono">asset</p><h3>Fuel Tank</h3><p class="src">Source: Centralized gauging software</p><ul class="props"><li>Tank number (TK-xxx)</li><li>Section (gasoline or kerosene)</li><li>Loop assignment</li><li>Product stored</li><li>Capacity</li><li>Current level</li></ul><div class="states"><span>Reading</span><span>Distorted</span><span>Swapped</span><span>Offline</span></div><ul class="lnks"><li><i>records</i> → Gauge Reading</li><li><i>raises on</i> → Data Quality Event</li><li><i>projects</i> → Central Inventory Picture</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Radar Tank Gauge (RTG)</h3><p class="src">Source: Centralized gauging software</p><ul class="props"><li>Modbus slave address</li><li>Loop number</li><li>OEM</li><li>Last reading timestamp</li><li>Signal quality</li></ul><div class="states"><span>Healthy</span><span>Degraded</span><span>No response</span></div><ul class="lnks"><li><i>measures</i> → Fuel Tank</li><li><i></i> → RTG Communication Loop</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>RTG Communication Loop</h3><p class="src">Source: Loop wiring records</p><ul class="props"><li>Loop number (Loop01-03)</li><li>Tanks served</li><li>Booster count</li><li>Segment length</li><li>Terminating resistance</li></ul><div class="states"><span>Healthy</span><span>Degraded</span><span>Failed</span></div><ul class="lnks"><li><i>arrives over</i> → Gauge Reading</li><li><i>names</i> → Data Quality Event</li><li><i>documented by</i> → Loop Wiring As-Built</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Modbus Booster (Repeater)</h3><p class="src">Source: The service order</p><ul class="props"><li>OEM</li><li>Serial number</li><li>Loops served</li><li>Supply voltage 24VDC</li><li>Commissioning date</li></ul><div class="states"><span>In warranty</span><span>Out of warranty</span><span>Failed</span></div><ul class="lnks"><li><i>repeats</i> → RTG Communication Loop</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Explosion Proof Junction Box</h3><p class="src">Source: Site hazardous-area register</p><ul class="props"><li>Protection concept (Eex&#x27;n&#x27;)</li><li>Location section</li><li>Contents (repeater, PSU, breakers, marshalling)</li><li>Certificate reference</li></ul></article><article class="obj" data-rise><p class="mono">measure</p><h3>Gauge Reading</h3><p class="src">Source: Centralized gauging software</p><ul class="props"><li>Timestamp</li><li>Level</li><li>Temperature</li><li>Quality flag</li><li>Source loop</li></ul></article><article class="obj" data-rise><p class="mono">event</p><h3>Data Quality Event</h3><p class="src">Source: The integrity monitor</p><ul class="props"><li>Tank</li><li>Event type (stuck value, swapped data, distortion)</li><li>Detected at</li><li>Cleared by</li><li>Loop affected</li></ul><div class="states"><span>Open</span><span>Acknowledged</span><span>Resolved</span></div><ul class="lnks"><li><i>aggregates</i> → Central Inventory Picture</li></ul></article><article class="obj" data-rise><p class="mono">system</p><h3>Central Inventory Picture</h3><p class="src">Source: The system of context</p><ul class="props"><li>Tanks covered</li><li>Data availability</li><li>Open quality events</li><li>Last sync</li></ul></article><article class="obj" data-rise><p class="mono">document</p><h3>Loop Wiring As-Built</h3><p class="src">Source: Loop wiring records</p><ul class="props"><li>Loop number</li><li>Cable schedule</li><li>Gland schedule</li><li>Signal levels recorded</li><li>Revision</li></ul><div class="states"><span>Draft</span><span>Issued for construction</span><span>As-built</span></div></article><article class="obj" data-rise><p class="mono">record</p><h3>Service Order</h3><p class="src">Source: The operator&#x27;s procurement record</p><ul class="props"><li>Public reference</li><li>Order number</li><li>Issue date</li><li>90-day completion deadline</li><li>Invoice number</li></ul><div class="states"><span>Issued</span><span>In progress</span><span>Completed</span></div><ul class="lnks"><li><i>authorizes</i> → Modbus Booster (Repeater)</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Warranty and Support Record</h3><p class="src">Source: The service order</p><ul class="props"><li>Equipment covered</li><li>Start date</li><li>12-month end date</li><li>Support tickets</li><li>Resolution times</li></ul><div class="states"><span>Expired</span></div><ul class="lnks"><li><i></i> → Service Order</li></ul></article><article class="obj" data-rise><p class="mono">document</p><h3>OEM Authorization Letter</h3><p class="src">Source: The OEM</p><ul class="props"><li>Issued by the host&#x27;s OEM</li><li>Service provider named</li><li>Scope of authorization</li><li>Validity</li></ul><ul class="lnks"><li><i></i> → Warranty and Support Record</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>HSE Work Permit</h3><p class="src">Source: The operator&#x27;s HSE permit system</p><ul class="props"><li>Permit type</li><li>Work location</li><li>Validity window</li><li>Isolation reference</li><li>Issuer</li></ul><div class="states"><span>Requested</span><span>Issued</span><span>Closed</span></div><ul class="lnks"><li><i>governs</i> → Explosion Proof Junction Box</li></ul></article><article class="obj" data-rise><p class="mono">person</p><h3>Instrumentation Technician</h3><p class="src">Source: The service provider&#x27;s roster</p><ul class="props"><li>Name</li><li>Employer</li><li>Ex competence</li><li>Assigned loop</li></ul><ul class="lnks"><li><i>maintains</i> → Modbus Booster (Repeater)</li></ul></article><article class="obj" data-rise><p class="mono">person</p><h3>Location Engineer</h3><p class="src">Source: The operator&#x27;s directory</p><ul class="props"><li>Name</li><li>Section</li><li>Approval authority</li><li>Acceptance sign-off</li></ul></article></div></section><section class="sec">
+  <div class="lab mono"><b>§03</b> Reference design <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>Corridor Guard for gas pipelines</h2>
+    <p class="lead" data-after>Corridor Guard: Validated DC Interference Assessment and Mitigation for Every Gas Pipeline Near the Electrode Station.</p>
+    <p class="mono meta" data-after>15 objects · Pakistan · DOI 10.5281/zenodo.23308093</p>
+    <div class="cta" data-after><a class="btn dark" href="https://codeatoms.ai/dc-interference-gas-pipelines-pakistan/">Read the full design</a></div>
+  </div>
+</section>
+<section class="wide"><div class="objs"><article class="obj" data-rise><p class="mono">asset</p><h3>8-inch Line</h3><ul class="props"><li>Diameter 8 inch</li><li>Insulating joint PFIJ Short at KP-0</li><li>Coating condition report</li><li>Buried up to 30 ft</li></ul><ul class="lnks"><li><i>insulating joint</i> → Insulating Joints PFIJ</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>10-inch Loop Line</h3><ul class="props"><li>Diameter 10 inch</li><li>Loop line tied in after commissioning</li><li>Insulating joint PFIJ OK at KP-0</li><li>Coating condition report</li></ul><ul class="lnks"><li><i>insulating joint</i> → Insulating Joints PFIJ</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Original Anode Bed</h3><ul class="props"><li>Installed 2000</li><li>High silicon cast iron anodes</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>TEG Unit</h3><ul class="props"><li>Installed 1972</li><li>Thermoelectric generator feeding cathodic protection</li></ul><ul class="lnks"><li><i>feeds</i> → Cathodic Protection System</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Anode 1 (MP-3.40)</h3><ul class="props"><li>Test point MP-3.40</li><li>Installed 2025</li><li>Serves the 10-inch loop line</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Anode 2 (MP-6.97)</h3><ul class="props"><li>Test point MP-6.97</li><li>Installed 2025</li><li>Serves the 10-inch loop line</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Insulating Joints PFIJ</h3><ul class="props"><li>8-inch line KP-0 PFIJ Short</li><li>10-inch line KP-0 PFIJ OK</li><li>Location along the line</li><li>As-found condition, subject to field verification</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>Electrode Station</h3><ul class="props"><li>Electrode element 75 mm diameter x 1200 mm length</li><li>High silicon iron rod material</li><li>Coke bed volume about six cubic meters</li><li>Backfill resistivity 0.02 ohm-meter</li><li>Bed length sixty meters</li></ul></article><article class="obj" data-rise><p class="mono">system</p><h3>HVDC Transmission System</h3><p class="src">Source: The direct current system&#x27;s configuration record, read only</p><ul class="props"><li>Main transmission line ±500 kV</li><li>Electrode line 66 kV</li><li>Bipolar rating 1300 MW</li><li>Per-pole current 1300 A</li><li>Monopolar ground return up to 1.3 kA</li><li>DC fault current 5 to 7 kA</li></ul><div class="states"><span>Bipolar operation, no electrode current</span><span>Monopolar return</span><span>Converter blocked</span><span>Backup protection interrupt</span></div><ul class="lnks"><li><i>terminates at</i> → Electrode Station</li><li><i>drives assessment</i> → DC Interference Assessment</li></ul></article><article class="obj" data-rise><p class="mono">asset</p><h3>CP Test Point</h3><ul class="props"><li>MP designation</li><li>Coordinates</li><li>Pipe-to-soil DC potential reading, V vs CSE</li><li>Survey date</li><li>Crew</li></ul><ul class="lnks"><li><i>reads potential</i> → DC Interference Assessment</li></ul></article><article class="obj" data-rise><p class="mono">system</p><h3>Cathodic Protection System</h3><ul class="props"><li>TEG-fed protected sections</li><li>Protective criterion -0.85 V vs CSE</li></ul><div class="states"><span>Protected</span><span>Under-protected</span><span>Interference detected</span></div></article><article class="obj" data-rise><p class="mono">document</p><h3>Soil Investigation Report</h3><p class="src">Source: The operator&#x27;s data package, read only</p><ul class="props"><li>Soil resistivity, layered and variable from region to region</li><li>Backfill and coke bed resistivity</li><li>Route sections</li><li>Survey dates</li></ul><ul class="lnks"><li><i>calibrates model</i> → DC Interference Assessment</li></ul></article><article class="obj" data-rise><p class="mono">document</p><h3>Detail of Available Data for Assessment</h3><p class="src">Source: The operator&#x27;s data package, read only</p><ul class="props"><li>Initial assessment report by the operator</li><li>Index of the furnished package</li></ul><ul class="lnks"><li><i>lists report</i> → Soil Investigation Report</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>DC Interference Assessment</h3><ul class="props"><li>Modelled pipe-to-soil potential shift</li><li>Safe-distance finding</li><li>Validation basis and its limits</li><li>Operating state modelled</li></ul><div class="states"><span>Modelled</span><span>Calibrated</span><span>Reviewed</span><span>Accepted</span></div><ul class="lnks"><li><i>motivates measure</i> → Mitigation Measure</li></ul></article><article class="obj" data-rise><p class="mono">record</p><h3>Mitigation Measure</h3><ul class="props"><li>Measure type</li><li>BOQ item and quantity</li><li>Target pipeline and section</li></ul><div class="states"><span>Proposed</span><span>Designed</span><span>Priced in the bill of quantities</span><span>Accepted</span></div></article></div></section>
+
+<section class="sec tint">
+  <div class="lab mono"><b>§04</b> Systems of record <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>It reads the systems <em>you already run.</em></h2>
+    <p class="lead" data-after>The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from.</p>
+    <div class="syschips" data-after><span>SAP PM</span><span>SAP EHS</span><span>SAP</span><span>SAP QM</span><span>SCADA historian</span><span>Raised by a detection model</span><span>Raised by an agent</span><span>The operator&#x27;s identity provider</span><span>Centralized gauging software</span><span>Loop wiring records</span><span>The service order</span><span>Site hazardous-area register</span><span>The integrity monitor</span><span>The system of context</span><span>The operator&#x27;s procurement record</span><span>The OEM</span><span>The operator&#x27;s HSE permit system</span><span>The service provider&#x27;s roster</span><span>The operator&#x27;s directory</span><span>The direct current system&#x27;s configuration record, read only</span><span>The operator&#x27;s data package, read only</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="lab mono"><b>§05</b> Other industries <i></i></div>
+  <div class="body"><h2 class="h" data-type>An ontology for every industry that runs Pakistan.</h2></div>
+</section>
+<section class="wide"><div class="designs five"><a href="/ontology/power-and-utilities/"><span class="mono">Ontology for</span><h3>Power and Utilities</h3><i>→</i></a><a href="/ontology/agriculture-and-water/"><span class="mono">Ontology for</span><h3>Agriculture and Water</h3><i>→</i></a><a href="/ontology/mining/"><span class="mono">Ontology for</span><h3>Mining</h3><i>→</i></a><a href="/ontology/steel-and-fertilizer/"><span class="mono">Ontology for</span><h3>Steel and Fertilizer</h3><i>→</i></a><a href="/ontology/automotive-and-manufacturing/"><span class="mono">Ontology for</span><h3>Automotive and Manufacturing</h3><i>→</i></a></div></section>
+
+<section class="film short end" id="start">
+  <div class="plate" aria-hidden="true"></div>
+  <div class="inner">
+    <p class="mono">Start here</p>
+    <h2 data-type>Build your oil and gas ontology in house.</h2>
+    <div class="cta" data-after>
+      <a class="btn white" href="https://codeatoms.ai/contact/">Request a trial</a>
+      <a class="btn line" href="/#aineko">See Aineko work</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="brand">
+      <a class="logo" href="/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 17.5 12 22l9-4.5M3 12.5 12 17l9-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#2FBF71"/></svg><span>PAKISTAN <b>Stack</b></span></a>
+      <p>AI coding agents for enterprise ontologies.</p>
+    </div>
+    <div><p class="mono">Platform</p><a href="/#aineko">Aineko</a><a href="/#hyper">Hyper Ontology</a><a href="/#agents">Hyper Pragma</a><a href="/#agents">Hyper Engram</a><a href="/#developers">Developers</a><a href="/#sovereign">Sovereign by design</a></div>
+    <div><p class="mono">Ontology for</p><a href="/ontology/oil-and-gas/">Oil and Gas</a><a href="/ontology/power-and-utilities/">Power and Utilities</a><a href="/ontology/agriculture-and-water/">Agriculture and Water</a><a href="/ontology/mining/">Mining</a><a href="/ontology/steel-and-fertilizer/">Steel and Fertilizer</a><a href="/ontology/automotive-and-manufacturing/">Automotive and Manufacturing</a></div>
+    <div><p class="mono">The Stack</p><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/#vision">The four layers</a></div>
+    <div><p class="mono">Company</p><a href="/#about">About</a><a href="https://codeatoms.ai/contact/">Contact</a><a href="https://codeatoms.ai">CodeNinja Atoms</a></div>
+  </div>
+  <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
+</footer>
+<script src="/graph-data.js"></script>
+<script src="/graph.js"></script>
+<script src="/site.js"></script>
+</body>
+</html>
