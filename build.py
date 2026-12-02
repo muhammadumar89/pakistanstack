@@ -385,8 +385,7 @@ def site():
         ("/stack/", "The four layers", "The Stack")])
     founder = """<section class="founder" id="founder">
   <div class="founder-in">
-    <p class="mono">From the founder</p>
-    <h2 class="h" data-type>Why we built <em>Pakistan Stack.</em></h2>
+    <h2 class="h" data-type>Why we are building <em>Pakistan Stack.</em></h2>
     <div class="player" data-after>
       <video id="fvid" poster="/assets/founder-poster.jpg?v=2" preload="none" playsinline controlslist="nodownload">
         <source src="/assets/founder.mp4" type="video/mp4">
