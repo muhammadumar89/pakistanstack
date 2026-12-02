@@ -33,6 +33,11 @@ var burger=document.querySelector('.burger');if(burger)burger.addEventListener('
 [].forEach.call(document.querySelectorAll('.drop'),function(d){var b=d.querySelector('button');b.addEventListener('click',function(ev){ev.stopPropagation();var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
 document.addEventListener('click',function(ev){[].forEach.call(document.querySelectorAll('.drop.open'),function(d){if(!d.contains(ev.target))d.classList.remove('open')});if(ev.target.closest&&ev.target.closest('#links a'))nav.classList.remove('open')});
 
+/* founder film: one click starts it with sound and hands over to the native controls */
+var fv=document.getElementById('fvid');if(fv){var pb=fv.parentNode.querySelector('.play');
+ function go(){pb.classList.add('gone');fv.setAttribute('controls','');var p=fv.play();if(p&&p.catch)p.catch(function(){})}
+ pb.addEventListener('click',go);fv.addEventListener('click',function(){if(!fv.hasAttribute('controls'))go()})}
+
 /* studio tabs */
 var tabs=[].slice.call(document.querySelectorAll('#studio .tabs button')),panes=[].slice.call(document.querySelectorAll('#studio .pane')),auto=!still,ti=0;
 function show(p){tabs.forEach(function(t){t.classList.toggle('on',t.dataset.p===p)});panes.forEach(function(x){x.classList.toggle('on',x.dataset.p===p)})}

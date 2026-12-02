@@ -383,7 +383,20 @@ def site():
         ("/aineko/", "The coding agent", "Aineko"), ("/hyper-ontology/", "The ontology", "Hyper Ontology"),
         ("/agents/", "Agents and memory", "Pragma and Engram"), ("/developers/", "For your engineers", "Developers"),
         ("/stack/", "The four layers", "The Stack")])
-    home = "\n\n".join([B["HERO"], marquee(), B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
+    founder = """<section class="founder" id="founder">
+  <div class="founder-in">
+    <p class="mono">From the founder</p>
+    <h2 class="h" data-type>Why we built <em>Pakistan Stack.</em></h2>
+    <div class="player" data-after>
+      <video id="fvid" poster="/assets/founder-poster.jpg" preload="none" playsinline controlslist="nodownload">
+        <source src="/assets/founder.mp4" type="video/mp4">
+      </video>
+      <button class="play" type="button" aria-label="Play the video"><i></i><span class="mono">Play · 1 min 54</span></button>
+    </div>
+    <p class="mono who" data-after>Muhammad Umar · Cofounder, Pakistan Stack</p>
+  </div>
+</section>"""
+    home = "\n\n".join([B["HERO"], marquee(), founder, B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
                         B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True),
                         B["INDUSTRIES"], cta])
     write("/", "Pakistan Stack | Transforming Pakistan's State Owned Enterprises with AI",
