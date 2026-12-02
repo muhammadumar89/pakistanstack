@@ -323,6 +323,25 @@ def cards(items):
         f'<a href="{u}"><span class="mono">{k}</span><h3>{t}</h3><i>→</i></a>' for u, k, t in items) + "</div></section>"
 
 
+def marquee(alt=False):
+    """Two rows of published object names drifting past each other, edge to edge."""
+    labs = []
+    for _, _, _, designs in INDUSTRIES:
+        for sl, _ in designs:
+            for o in load(sl)["objects"]:
+                l = cap(o["label"])
+                if l not in labs and len(l) < 34:
+                    labs.append(l)
+    if alt:
+        labs = labs[::-1]
+    half = len(labs) // 2
+    rows = ""
+    for r, part in enumerate((labs[:half][:28], labs[half:][:28])):
+        spans = "".join(f'<span{" class=g" if (i + r) % 3 == 0 else ""}>{e(x)}</span>' for i, x in enumerate(part))
+        rows += f'<div class="row{" rev" if r else ""}"><div class="track">{spans}{spans}</div></div>'
+    return f'<section class="mq{" tintbg" if alt else ""}" aria-hidden="true">{rows}</section>'
+
+
 def write(path, title, desc, body, active="", cls="sub", graph=False):
     out = os.path.join(HERE, path.strip("/"))
     os.makedirs(out, exist_ok=True)
@@ -343,9 +362,9 @@ def site():
         ("/aineko/", "The coding agent", "Aineko"), ("/hyper-ontology/", "The ontology", "Hyper Ontology"),
         ("/agents/", "Agents and memory", "Pragma and Engram"), ("/developers/", "For your engineers", "Developers"),
         ("/stack/", "The four layers", "The Stack")])
-    home = "\n\n".join([B["HERO"].replace('href="/aineko/">See Aineko work', 'href="/aineko/">See Aineko work'),
-                        B["PUBLIC SECTOR"], B["STATEMENT"], B["FOUNDATION"], products, B["POINT OF VIEW"],
-                        B["BUILD NOT BUY"], B["INDUSTRIES"], cta])
+    home = "\n\n".join([B["HERO"], marquee(), B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
+                        B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True),
+                        B["INDUSTRIES"], cta])
     write("/", "Pakistan Stack | Transforming Pakistan's State Owned Enterprises with AI",
           "Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. "
           "Our ambitious goal is to save $2 billion in automated decision making.", (announce, home), cls="", graph=True)

@@ -171,18 +171,18 @@ return order.update(
 <section class="film state" id="state">
   <div class="plate" aria-hidden="true"></div>
   <div class="inner">
-    <p class="mono">Public sector · State owned enterprises and government institutions</p>
-    <h2 data-type>Transform Pakistan's state owned enterprises and government institutions.</h2>
+    <p class="mono">What changes · State owned enterprises and government institutions</p>
+    <h2 data-type>Autonomy for every institution. Bureaucracy out of every decision.</h2>
     <p class="lede" data-after>One governed picture of the operation. Agents decide what the rules already cover. People decide the rest.</p>
     <div class="lanes" data-after aria-hidden="true">
       <div class="lane slow">
-        <p class="mono">The file today</p>
+        <p class="mono">A decision today</p>
         <div class="track"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
         <div class="stops mono"><span>Section</span><span>Deputy</span><span>Director</span><span>Finance</span><span>Audit</span><span>Board</span><span>Chair</span></div>
-        <p class="cap">Desk to desk, signature to signature.</p>
+        <p class="cap">Seven approvals, one after another.</p>
       </div>
       <div class="lane fast">
-        <p class="mono">The file on an ontology</p>
+        <p class="mono">A decision on an ontology</p>
         <div class="track"><i></i><i></i><i></i><b></b></div>
         <div class="stops mono"><span>Event</span><span>Rule</span><span>Decision</span></div>
         <p class="cap">The rule decides. People sign the exceptions. Every step is on the record.</p>
@@ -196,8 +196,8 @@ return order.update(
       </article>
       <article data-after>
         <p class="mono">Less bureaucracy</p>
-        <h3>Rules in place of file movement</h3>
-        <p>Approvals, lifecycles and permissions become kinetics. Routine cases close on the rule. Only real exceptions reach a desk.</p>
+        <h3>Rules in place of approval chains</h3>
+        <p>Approvals, lifecycles and permissions become kinetics. Routine cases close on the rule. Only real exceptions reach a person.</p>
       </article>
       <article data-after>
         <p class="mono">Automated decisions</p>
