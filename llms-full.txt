@@ -1,0 +1,3306 @@
+# Pakistan Stack
+
+> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. Our ambitious goal is to save $2 billion in automated decision making. Pakistan Stack is a CodeNinja Atoms product.
+
+
+---
+
+Source: https://pakistanstack.com/
+
+Pakistan Stack 
+
+# Transforming the state owned enterprises and government institutions of Pakistan. 
+
+Our ambitious goal is to save $2 billion in automated decision making. 
+
+Sovereign models. Deployed inside your walls. Request a trial See Aineko work 
+
+Hover the graph · every point is an ontology object Scroll to explore ↓ 
+
+## Why we are building Pakistan Stack. 
+
+Muhammad Umar · Cofounder, Pakistan Stack 
+
+Meet Aineko 
+
+## Describe your operation. Aineko builds the ontology. 
+
+Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
+
+Semantics Modelled Haul Truck, Shovel Loader, Fixed Camera and Maintenance Work Order, and linked each order to the equipment it affects. Meaning Recorded that your teams also say Repair Ticket and Service Order. Kinetics Wrote the lifecycle. Work can only start on an assigned order. Agents Opened the gateway, so other agents follow the same rule. Application Built the application from the ontology. Ready for your review. 
+
+Ask anything or type @ to mention a tab or module Suggest the next module Analyse this app Explain this app 
+
+Maintenance Work Order 
+
+Also known as Repair Ticket Service Order · Domain: Operations and Maintenance workOrderNumber Single line label faultDescription Text orderStatus Choice governed priorityLevel Choice affectedHaulTruck Link → Haul Truck affectedShovelLoader Link → Shovel Loader faultyCamera Link → Fixed Camera 
+
+Lifecycle of a Maintenance Work Order 
+
+The server enforces every move. Nothing else is allowed. unassigned Assign assigned Start Work in_progress Complete completed in_progress Wait for Parts waiting_on_parts Start Work in_progress any open state Cancel cancelled 
+
+Agents read the ontology before they act 
+
+What exists · what it means · what may be called Call Start work on the work order Refused Cannot 'Start Work': orderStatus is 'unassigned', allowed from: assigned, waiting_on_parts Call Assign the work order Done unassigned → assigned Call Start work on the work order Done assigned → in_progress 
+
+Ontology as Code 
+
+Versioned, reviewed and run like everything else your engineers own src/
+ models/ every object
+ modules/ an API per object
+ kinetics/ lifecycle rules
+ validation/ every request
+ mcp/ gateway for agents
+ migrations/
+ seeders/ // kinetics/maintenanceWorkOrder.ts if (order.orderStatus !== 'unassigned' ) {
+ throw badRequest(
+ `Cannot 'Assign': orderStatus is
+ '${order.orderStatus}'`,
+ 'KINETICS_INVALID_TRANSITION');
+}
+return order.update(
+ { orderStatus: 'assigned' }); 
+
+Illustrative session · a mining safety ontology built on Hyper Ontology 
+
+The idea 
+
+What databases are to humans, ontologies are to agents. 
+
+A database stores rows for people who already know what they mean. An ontology holds the meaning itself: the things your business runs on, how they connect and what may be done to them. Give an agent a database and it guesses. Give it an ontology and it resolves. How it works Our point of view Ontologies by industry 11 reference designs for Pakistan 6 industries modelled 154 ontology objects published 11 papers, each with a DOI 
+
+Open research by CodeNinja Atoms. Open papers, open object models, open data. 
+
+For enterprise engineering teams 
+
+## The foundation for your ontology factory. 
+
+Model, build, review and ship the software your operation runs on, with coding agents that work from your ontology. 
+
+01 Control 
+
+### Sovereign, open weight intelligence 
+
+Control where the system runs, how it learns and which models it uses. Nothing leaves your perimeter. 
+
+02 Governance 
+
+### Trusted, governed change 
+
+Every action routes to a rule, a model or a person. Every change to the model is reviewed before it reaches the business. 
+
+03 Value 
+
+### Software you own outright 
+
+What your team builds stays an asset on your books: the ontology, the applications and the memory. §01 The platform 
+
+## One agent, one ontology, and everything built on it. 
+
+Each part has its own page. Start with Aineko to watch an ontology being built. The coding agent 
+
+### Aineko → The ontology 
+
+### Hyper Ontology → Agents and memory 
+
+### Pragma and Engram → For your engineers 
+
+### Developers → The four layers 
+
+### The Stack → 
+
+What changes · State owned enterprises and government institutions 
+
+## Autonomy for every institution. Bureaucracy out of every decision. 
+
+One governed picture of the operation. Agents decide what the rules already cover. People decide the rest. 
+
+A decision today Section Deputy Director Finance Audit Board Chair 
+
+Seven approvals, one after another. 
+
+A decision on an ontology Event Rule Decision 
+
+The rule decides. People sign the exceptions. Every step is on the record. 
+
+Autonomy 
+
+### Institutions that run themselves 
+
+Your own teams model the operation and own the ontology. No dependence on software you cannot read or change. 
+
+Less bureaucracy 
+
+### Rules in place of approval chains 
+
+Approvals, lifecycles and permissions become kinetics. Routine cases close on the rule. Only real exceptions reach a person. 
+
+Automated decisions 
+
+### Millions of dollars, decided on the record 
+
+Procurement, billing, maintenance and losses decided by governed rules and agents, each traceable to the rule, the data and the person accountable. §02 Point of view 
+
+## Enterprise software is not a coding problem. It is a meaning problem. 
+
+Agents can already write code faster than any team. What they cannot know is what an order, a meter or a work permit means inside your company. That knowledge is the real asset, and today it lives in vendor schemas and in people's heads. 
+
+01 
+
+### Code is no longer the bottleneck. Meaning is. 
+
+The teams that win will be the ones whose agents understand the business they are building for. 
+
+02 
+
+### Agents without an ontology produce more software, not better operations. 
+
+Speed pointed at the wrong model only gets you to the wrong system sooner. 
+
+03 
+
+### The model of your business belongs on your balance sheet. 
+
+It should be an asset your engineers own and improve, never a license you renew. §03 Build, never rent 
+
+## The software you buy was modelled on someone else's business. 
+
+An imported platform arrives with its own idea of an order, a customer and a shift. You pay to bend your company to fit it, then pay again every year to keep it. With coding agents, building your own model is now the cheaper path. Buying a platform Pakistan Stack Model The vendor's objects Your objects, your words Ownership A license you renew Ontology as Code, in your repository Talent Their consultants fly in Your engineers, with agents Data Leaves your perimeter Never leaves your walls Models A rented endpoint abroad Open weights on your hardware Change Wait for their roadmap Ship it this week §04 From the blog 
+
+## One problem at a time, solved in the open. 
+
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Read the blog 3 December 2026 · Power distribution 
+
+### Find the loss, not the village: AI for power distribution losses in Pakistan 
+
+Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. → 
+
+§05 · Ontologies by industry 
+
+## An ontology for every industry that runs Pakistan. 
+
+Each one starts from a reference design built for a Pakistani operation and published in the open: what to sense, where each model runs, what the object model holds and who approves every action. 
+
+01 · Ontology for 
+
+### Oil and Gas 
+
+Safety, storage and pipelines on one model, from the incident register to the tank farm. 
+
+Objects Operating Facility HSE Incident Near Miss Report Corrective Action Fuel Tank Radar Tank Gauge Gauge Reading HSE Work Permit Cathodic Protection System CP Test Point Mitigation Measure 
+
+Reference designs Sovereign HSE Watch → Tank gauging integrity for a fuel terminal → Corridor Guard for gas pipelines → Open the full ontology → 
+
+02 · Ontology for 
+
+### Power and Utilities 
+
+The network and the plant in one picture, from the grid station down to the meter. 
+
+Objects Grid Station Feeder Transformer Meter Billing Account Tamper Event Theft Case Recovery Steam Turbine Condition Anomaly Alert Condition Work Order 
+
+Reference designs Distribution loss and theft reduction → Turbine Island Watch → Open the full ontology → 
+
+03 · Ontology for 
+
+### Agriculture and Water 
+
+Canals and fields as living objects, from the barrage to the crop cycle. 
+
+Objects Barrage Head Regulator Main Canal Distributary Outlet Rotation Indent Release Field Crop Cycle Sensor Reading 
+
+Reference designs Canal irrigation water allocation → Field Ledger farm data dashboard → Open the full ontology → 
+
+04 · Ontology for 
+
+### Mining 
+
+A remote site that keeps working when the link does not. 
+
+Objects Construction Area Pad Work Package Permit Crew Equipment Unit Fault Work Order Convoy Consignment Camp Occupancy Incident 
+
+Reference designs A remote mine on a satellite link → Open the full ontology → 
+
+05 · Ontology for 
+
+### Steel and Fertilizer 
+
+Heavy process plants, from the historian tag to the weighbridge. 
+
+Objects Process Unit Equipment Historian Tag Trip Restart Corrosion Reading Work Order Production Count Event Declared Production Discrepancy Case Weighbridge Record 
+
+Reference designs Fertilizer plant reliability → Steel Count Ledger → Open the full ontology → 
+
+06 · Ontology for 
+
+### Automotive and Manufacturing 
+
+Every body, weld and torque result traced from the station to the supplier lot. 
+
+Objects Vehicle Body Station Weld Point Sealer Bead Torque Result Supplier Lot Defect Repair Ticket Corrective Action 
+
+Reference designs Weld and assembly quality in a vehicle plant → Open the full ontology → 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/about/
+
+About 
+
+# Transforming Pakistan with AI. 
+
+Our ambitious goal is to save $2 billion in automated decision making across Pakistan's state owned enterprises and government institutions. §01 About 
+
+## About Pakistan Stack 
+
+Our mission 
+
+The most important institutions of Pakistan, its banks, its grids, its mills, its ports and its mines, run on software that was designed somewhere else, for someone else, and is rented back to them every year. 
+
+We are passionate about what AI can do for these institutions. But the operating model of a country's enterprises cannot be outsourced to a handful of distant vendors and one or two centralized AI companies. 
+
+The way forward is for Pakistani enterprises to build their own, on rails the country shares and on AI it controls. That is the mission of Pakistan Stack. 
+
+Leadership 
+
+### Muhammad Umar Founder 
+
+Works on Hyper Ontologies, the memory and interpretability layer underneath every deployment. 
+
+### Mukhtar Ahmad Baig Co-Founder and Chief Executive Officer 
+
+Leads the company and its work with governments and enterprises. 
+
+### Adil Khalil Co-Founder and Chief Technology Officer 
+
+Leads the engineering behind the Hyper platform and its sovereign deployments. 
+
+### Ibrar Hussain Co-Founder and Chief Product Officer 
+
+Leads product across the Hyper platform. 
+
+Pakistan Stack is a CodeNinja Atoms product. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/agents/
+
+§01 · Agents on your ontology 
+
+# Then put it to work, and let it learn from every run. 
+
+Hyper Pragma 
+
+### Agents that run the operation 
+
+Scheduled agents watch, triage, maintain and audit. Each action routes to a rule, a model or a person, and a judge grades every run in plain words. 
+
+Hyper Engram 
+
+### Memory that trains your models 
+
+Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory. §02 Hyper Pragma 
+
+## Agents that run the operation, on your rules. 
+
+Pragma puts agents on the ontology. They watch, triage, maintain and audit on a schedule. Every action routes to a rule, a model or a person, and a judge grades each run in plain words. §03 Hyper Engram 
+
+## Memory that makes the next run better than the last. 
+
+Engram keeps what the agents learn. Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory. §04 Sovereign by design 
+
+## Inside your walls. Under your law. 
+
+Pakistan Stack is deployed inside your perimeter by engineers who work beside your team. Nothing about your business is sent to a model you do not control. 
+
+- On premises or air gapped Runs on your servers with no outside connection required. 
+
+- Open weight models Weights you hold and can inspect, never a rented endpoint. 
+
+- Human approval Consequential actions wait for a named person. 
+
+- A record of every action Who or what did it, on which object, and why. 
+
+- Yours to keep The ontology, the code and the lessons stay with you. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/ai-for-government/
+
+Government institutions 
+
+# AI for government in Pakistan. 
+
+Pakistan Stack gives ministries, regulators and public bodies an ontology of their own work and AI agents that run on it, inside their own walls. Request a trial See Aineko work §01 The current state 
+
+## Every decision crosses many offices. Each one keeps its own record. 
+
+A tender, a budget release, a licence or a pension case moves through several offices before it is settled. Each office holds its part, and no one system shows the whole case. §02 How 
+
+## The work of government, modelled as it really runs. 
+
+The ontology holds the tender, the bid evaluation, the contract award, the payment voucher and the audit observation as linked objects. Each one is anchored in the system of record it came from. §03 The value 
+
+## Rules decide the routine. Officers decide the rest. 
+
+Agents check each case against the rules, draft the next step and route it to the officer who must approve it. Every approval carries the role, the time and a written reason. The public sector 
+
+### Government and public finance → The ontology 
+
+### Hyper Ontology → Agents and memory 
+
+### Pragma and Engram → Also for 
+
+### State owned enterprises → Deployed as 
+
+### Sovereign AI → §04 Sovereign by design 
+
+## It runs inside the institution, inside Pakistan. 
+
+Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. §05 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/ai-for-state-owned-enterprises/
+
+State owned enterprises 
+
+# AI for Pakistan's state owned enterprises. 
+
+Pakistan Stack puts an ontology and AI agents inside each enterprise, so routine decisions run on rules the enterprise owns, with a named officer approving each one. Request a trial See Aineko work §01 The current state 
+
+## The losses are public. The decisions behind them sit in separate systems. 
+
+In the six months to December 2025, 23 loss making federal enterprises lost Rs342.8 billion, the Finance Division reported . The report places the heaviest share in power distribution, as Profit also reported on 6 October 2026. §02 How 
+
+## One model of the enterprise, built in house. 
+
+Aineko, our coding agent, turns a description of the operation into an ontology: every asset, account, contract and approval in one governed model. It reads the systems the enterprise already runs and replaces none of them. §03 The value 
+
+## Agents draft. A named officer decides. 
+
+Agents on the ontology match what was sent with what was billed, rank the cases worth an inspection and draft the correction. Every action routes to a rule, a model or a person, and every approval is on the record. Power distribution 
+
+### Find the loss, not the village → Ontology for 
+
+### Power and Utilities → Ontology for 
+
+### Oil and Gas → Built by 
+
+### Aineko → Deployed as 
+
+### Four sovereign layers → §04 Sovereign by design 
+
+## It runs inside the institution, inside Pakistan. 
+
+Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. §05 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/aineko/
+
+Aineko · The coding agent 
+
+# Describe your operation. Aineko builds the ontology. 
+
+Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application. Request a trial See Aineko work 
+
+Meet Aineko 
+
+## Describe your operation. Aineko builds the ontology. 
+
+Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
+
+Semantics Modelled Haul Truck, Shovel Loader, Fixed Camera and Maintenance Work Order, and linked each order to the equipment it affects. Meaning Recorded that your teams also say Repair Ticket and Service Order. Kinetics Wrote the lifecycle. Work can only start on an assigned order. Agents Opened the gateway, so other agents follow the same rule. Application Built the application from the ontology. Ready for your review. 
+
+Ask anything or type @ to mention a tab or module Suggest the next module Analyse this app Explain this app 
+
+Maintenance Work Order 
+
+Also known as Repair Ticket Service Order · Domain: Operations and Maintenance workOrderNumber Single line label faultDescription Text orderStatus Choice governed priorityLevel Choice affectedHaulTruck Link → Haul Truck affectedShovelLoader Link → Shovel Loader faultyCamera Link → Fixed Camera 
+
+Lifecycle of a Maintenance Work Order 
+
+The server enforces every move. Nothing else is allowed. unassigned Assign assigned Start Work in_progress Complete completed in_progress Wait for Parts waiting_on_parts Start Work in_progress any open state Cancel cancelled 
+
+Agents read the ontology before they act 
+
+What exists · what it means · what may be called Call Start work on the work order Refused Cannot 'Start Work': orderStatus is 'unassigned', allowed from: assigned, waiting_on_parts Call Assign the work order Done unassigned → assigned Call Start work on the work order Done assigned → in_progress 
+
+Ontology as Code 
+
+Versioned, reviewed and run like everything else your engineers own src/
+ models/ every object
+ modules/ an API per object
+ kinetics/ lifecycle rules
+ validation/ every request
+ mcp/ gateway for agents
+ migrations/
+ seeders/ // kinetics/maintenanceWorkOrder.ts if (order.orderStatus !== 'unassigned' ) {
+ throw badRequest(
+ `Cannot 'Assign': orderStatus is
+ '${order.orderStatus}'`,
+ 'KINETICS_INVALID_TRANSITION');
+}
+return order.update(
+ { orderStatus: 'assigned' }); 
+
+Illustrative session · a mining safety ontology built on Hyper Ontology §01 The factory 
+
+## Build your ontology factory. 
+
+Turn business intent and the systems you already run into validated production software. Agents plan, build and verify. Your team sets the goals and the policies. 
+
+workOrderNumber orderStatus priorityLevel one shared model 
+
+### Collections 
+
+Every object, field and option of your business in one model, with types the whole company shares. 
+
+Repair Ticket Service Order → Maintenance Work Order 
+
+### Agent Semantics 
+
+Plain language meaning and synonyms on every object, so an agent resolves a request and never guesses. 
+
+unassigned assigned in_progress completed 
+
+### Kinetics 
+
+State machines with named transitions. The server refuses any move the lifecycle does not allow. 
+
+Supervisor Maintainer Operator by area 
+
+### Roles and Areas 
+
+Who may see and do what, per object and per part of the business, enforced by the ontology itself. 
+
+on record change on schedule on demand then act 
+
+### Automation 
+
+Workflows that react to events, run on a schedule and act on the ontology without leaving the studio. 
+
+ERD 
+
+### Living Diagram 
+
+See every object and relation as a map. Trace any work order to the machines and people it touches. 
+
+screens services documentation from the model 
+
+### Application Builder 
+
+Built into every ontology. Working applications follow the model, and change when the model changes. 
+
+describe search invoke governed 
+
+### Agent Gateway 
+
+The door agents come through. It tells them what exists and holds them to the same rules as people. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/developers/
+
+Developers 
+
+# Your engineers build it. Your institution owns it. 
+
+A studio to model in, a repository to review in and a gateway your agents call. Ontology as Code, end to end. Request a trial See Aineko work §01 Developers 
+
+## Built for the engineers inside your enterprise. 
+
+Your developers stay in charge. They model in the studio, keep the ontology in their own repository and connect the coding agent they already use. 
+
+Studio 
+
+### Model it 
+
+Objects, lifecycles, roles and automation in one studio, with a living diagram of the whole business. 
+
+Repository 
+
+### Own it 
+
+Ontology as Code in your own repository. Branch it, review it and release it like everything else. 
+
+Gateway 
+
+### Put agents on it 
+
+A governed gateway lets coding agents read the ontology and act through it, under the same rules as people. Request a trial See Aineko work §02 Integrations 
+
+## Plugs into the systems you already run. 
+
+The ontology sits on top of your systems of record and reads them where they are. Nothing is migrated, and nobody is asked to open another dashboard. SAP PM SAP EHS SAP QM SCADA historian Distributed control system Manufacturing execution system Quality management system Maintenance management Meter data management Customer information and billing Geographic information system Laboratory system Permit to work Equipment telematics Weighbridge Torque tool controllers 
+
+Sources of record named in the published Pakistan reference designs Watch 
+
+### Aineko at work → Read 
+
+### Ontology as Code → Start from 
+
+### A reference design → 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/hyper-ontology/
+
+Swipe the drawing → 
+
+## Ontology Product Hyper Ontology Drawing The digital twin of your organization Runs Inside your walls Form Ontology as Code §01 Hyper Ontology 
+
+# Every enterprise already has a twin. It is scattered across a dozen systems and a hundred heads. Hyper Ontology writes it down once. 
+
+Your team describes the business in its own words. Aineko writes it down as Ontology as Code: the meaning, the rules and the actions of your enterprise, held as code in your own repository. Every ontology is code, and every ontology carries its own application builder. 
+
+OaC · Ontology as Code 
+
+Infrastructure became code, and operations changed for good. Now the meaning of your enterprise becomes code too. 
+
+- Versioned Every change to what a thing means has an author, a review and a history. 
+
+- Tested Lifecycles and rules are checked before they reach the business. 
+
+- Buildable Applications and agents are built from the ontology, never beside it. 
+
+01 Semantics 
+
+### What things are 
+
+Objects, properties and links, in the words your people use. A Repair Ticket and a Service Order become one Maintenance Work Order. 
+
+02 Kinetics 
+
+### What may happen 
+
+Lifecycles and governed actions. The states a thing can be in and the only moves allowed between them, enforced by the server. 
+
+03 Applications 
+
+### What you ship 
+
+Every ontology carries its own application builder. Screens, services and documentation come from the model, so the application never drifts from the meaning. 
+
+04 Agents 
+
+### Who works on it 
+
+Every ontology ships with a gateway that tells agents what exists, what it means and what they are allowed to do. §02 Integrations 
+
+## Plugs into the systems you already run. 
+
+The ontology sits on top of your systems of record and reads them where they are. Nothing is migrated, and nobody is asked to open another dashboard. SAP PM SAP EHS SAP QM SCADA historian Distributed control system Manufacturing execution system Quality management system Maintenance management Meter data management Customer information and billing Geographic information system Laboratory system Permit to work Equipment telematics Weighbridge Torque tool controllers 
+
+Sources of record named in the published Pakistan reference designs Built by 
+
+### Aineko → Put to work by 
+
+### Pragma and Engram → Start from 
+
+### An industry ontology → 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/sovereign-ai/
+
+Sovereign AI 
+
+# Sovereign AI for Pakistan. 
+
+AI that an institution owns end to end: open weight models, its own hardware, its own ontology and its own memory, running inside Pakistan. Request a trial See Aineko work §01 What sovereign means 
+
+## Own the model, the data and what the system learns. 
+
+Sovereign AI is frontier open weight models hosted by the institution itself, in the country. Nothing about its customers, its network or its decisions reaches a foreign model service. §02 Why it matters 
+
+## An AI you rent learns for its vendor. One you own learns for you. 
+
+Every run, outcome and correction stays in the institution's memory and makes the next run sharper. When a better model ships, the institution swaps the model and keeps everything it learned. §03 The four layers 
+
+## Models, ontology, agents and memory. 
+
+Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on the ontology and Hyper Engram memory that learns from every run. See the four layers For 
+
+### State owned enterprises → For 
+
+### Government institutions → The ontology 
+
+### Hyper Ontology → Agents and memory 
+
+### Pragma and Engram → One problem at a time 
+
+### The blog → §04 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/stack/
+
+The Stack 
+
+# Four layers. All of them yours. 
+
+Sovereign models at the base, the ontology above them, agents on the ontology and memory that learns from every run. §01 The Pakistan Stack 
+
+## Shared rails for building, owned in Pakistan. 
+
+A country moves faster when its enterprises stop rebuilding the same foundations. Pakistan Stack is four shared layers for building enterprise software, each one running inside the country. 
+
+Four layers · one stack 
+
+- 01 Models Open weights served from hardware you control 
+
+- 02 Hyper Ontology The typed model of your enterprise, held as code 
+
+- 03 Hyper Pragma Agents that build on the ontology and run the operation 
+
+- 04 Hyper Engram Memory and training that improve with every run §02 Sovereign by design 
+
+## Inside your walls. Under your law. 
+
+Pakistan Stack is deployed inside your perimeter by engineers who work beside your team. Nothing about your business is sent to a model you do not control. 
+
+- On premises or air gapped Runs on your servers with no outside connection required. 
+
+- Open weight models Weights you hold and can inspect, never a rented endpoint. 
+
+- Human approval Consequential actions wait for a named person. 
+
+- A record of every action Who or what did it, on which object, and why. 
+
+- Yours to keep The ontology, the code and the lessons stay with you. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/ontology/agriculture-and-water/
+
+Ontology for 
+
+# Agriculture and Water 
+
+Canals and fields as living objects, from the barrage to the crop cycle. Request a trial See Aineko work 
+
+Built from real operations in Pakistan 
+
+Do not start from an empty page. Start from an ontology your industry already uses. 2 reference designs 28 objects modelled 25 typed links between them 15 sources of record read §01 Reference design 
+
+## Canal irrigation water allocation 
+
+A Self-Improving AI System for Canal Irrigation Water Allocation in Pakistan. 
+
+16 objects · Pakistan · DOI 10.5281/zenodo.24048587 Read the full design 
+
+asset 
+
+### Barrage 
+
+Source: Barrage and head regulator gauge records 
+
+- River 
+
+- Provincial share under the accord 
+
+- Gauge readings 
+
+- Head regulators commanded 
+
+- commands → Head regulator 
+
+asset 
+
+### Head regulator 
+
+Source: The telemetry system 
+
+- Design discharge 
+
+- Gate settings 
+
+- Telemetry station 
+
+- sets → Gate 
+
+- reports → Telemetry reading 
+
+asset 
+
+### Reach 
+
+Source: Gauge reader diaries 
+
+- Length 
+
+- Siltation state 
+
+asset 
+
+### Gate 
+
+Source: Indent and release ledgers 
+
+- Current setting 
+
+- Last adjustment 
+
+asset 
+
+### Outlet 
+
+Source: Rotation schedules per distributary 
+
+- Entitlement share 
+
+- Command area 
+
+- Delivery record 
+
+site 
+
+### Main canal 
+
+Source: Indent and release ledgers 
+
+- Command area 
+
+- Branches 
+
+- Distributary count 
+
+- branches to → Distributary 
+
+site 
+
+### Distributary 
+
+Source: Rotation schedules per distributary 
+
+- Command area 
+
+- Rotation schedule 
+
+- Minors 
+
+- follows → Rotation 
+
+event 
+
+### Rotation 
+
+Source: Rotation schedules per distributary 
+
+- Period 
+
+- Outlets served 
+
+- Entitlement per outlet 
+
+- entitles → Outlet 
+
+event 
+
+### Shortfall 
+
+- Measured versus indent 
+
+- Onset date 
+
+- Likely cause 
+
+- Confirmed by Open Cause drafted Cause confirmed Corrected 
+
+- judged against → Indent 
+
+event 
+
+### Season 
+
+- Kharif or rabi 
+
+- Dates 
+
+- Authority's share 
+
+- opens → Crop area 
+
+record 
+
+### Indent 
+
+Source: Indent and release ledgers 
+
+- Ten day period 
+
+- Canal 
+
+- Requested discharge 
+
+- draws on → Crop area 
+
+record 
+
+### Release 
+
+Source: Indent and release ledgers 
+
+- Released discharge 
+
+- Date 
+
+- Gate instruction 
+
+- instructs → Gate 
+
+- measured at → Head regulator 
+
+record 
+
+### Complaint 
+
+Source: The complaint register 
+
+- Complainant area 
+
+- Date 
+
+- Distributary 
+
+- names → Distributary 
+
+record 
+
+### Crop area 
+
+Source: The revenue crop records 
+
+- Crop 
+
+- Acreage 
+
+- Season 
+
+- covers → Distributary 
+
+measure 
+
+### Telemetry reading 
+
+Source: The telemetry system 
+
+- Flow depth 
+
+- Velocity 
+
+- Computed discharge 
+
+measure 
+
+### Gauge reading 
+
+Source: Gauge reader diaries 
+
+- Depth 
+
+- Location 
+
+- Reader §02 Reference design 
+
+## Field Ledger farm data dashboard 
+
+Field Ledger: An Open Source Agriculture Data Dashboard the Operator Fully Owns. 
+
+12 objects · Pakistan · DOI 10.5281/zenodo.23186671 Read the full design 
+
+site 
+
+### Farm Site 
+
+Source: The operator's farm register 
+
+- Farm name 
+
+- Location 
+
+- Crops under cultivation 
+
+- Number of sensors 
+
+- Connectivity status Online Degraded Offline 
+
+- contains → Field 
+
+site 
+
+### Field 
+
+Source: The operator's farm register 
+
+- Plot ID 
+
+- Area 
+
+- Soil type 
+
+- Crop variety 
+
+- Boundary geometry 
+
+- carries → Crop Cycle 
+
+- → Sensor Device 
+
+event 
+
+### Crop Cycle 
+
+Source: The operator's farm records 
+
+- Crop variety 
+
+- Sowing date 
+
+- Expected harvest date Planned Sown Growing Harvested 
+
+asset 
+
+### Sensor Device 
+
+Source: The site sensor feeds 
+
+- Device ID 
+
+- Parameter measured 
+
+- Location on farm 
+
+- Health 
+
+- produces → Sensor Reading 
+
+measure 
+
+### Sensor Reading 
+
+Source: The site sensor feeds 
+
+- Timestamp 
+
+- Parameter 
+
+- Value 
+
+- Unit 
+
+- Source device 
+
+document 
+
+### Historical Dataset 
+
+Source: The big data and analytics repository (BDAR) 
+
+- Dataset title 
+
+- Source agency 
+
+- Format 
+
+- Coverage period 
+
+- restricted by → Access Role 
+
+document 
+
+### Publication 
+
+Source: The big data and analytics repository (BDAR) 
+
+- Title 
+
+- Authors 
+
+- Year 
+
+- relates to → Crop Cycle 
+
+person 
+
+### Dashboard User 
+
+Source: The operator's directory 
+
+- Name 
+
+- Organisation 
+
+- Assigned role 
+
+record 
+
+### Access Role 
+
+Source: The dashboard's role-based access control 
+
+- Role name 
+
+- Permissions 
+
+- Dashboard scope 
+
+- governs → Dashboard User 
+
+event 
+
+### Alert 
+
+Source: The dashboard 
+
+- Alert type 
+
+- Triggering threshold 
+
+- Sensor or dataset 
+
+- points to → Sensor Device 
+
+- points to → Sensor Reading 
+
+- acknowledged by → Dashboard User 
+
+document 
+
+### Report 
+
+Source: The dashboard 
+
+- Title 
+
+- Reporting period 
+
+- Format (CSV/Excel/PDF) 
+
+- summarizes → Crop Cycle 
+
+system 
+
+### Data Source Connection 
+
+Source: The adapter tier 
+
+- Source system name 
+
+- Protocol/interface 
+
+- Refresh cadence 
+
+- Last successful pull 
+
+- feeds → Farm Site §03 Systems of record 
+
+## It reads the systems you already run. 
+
+The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. Barrage and head regulator gauge records The telemetry system Gauge reader diaries Indent and release ledgers Rotation schedules per distributary The complaint register The revenue crop records The operator's farm register The operator's farm records The site sensor feeds The big data and analytics repository (BDAR) The operator's directory The dashboard's role-based access control The dashboard The adapter tier §04 Other industries 
+
+## An ontology for every industry that runs Pakistan. Ontology for 
+
+### Oil and Gas → Ontology for 
+
+### Power and Utilities → Ontology for 
+
+### Mining → Ontology for 
+
+### Steel and Fertilizer → Ontology for 
+
+### Automotive and Manufacturing → 
+
+Start here 
+
+## Build your agriculture and water ontology in house. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/ontology/automotive-and-manufacturing/
+
+Ontology for 
+
+# Automotive and Manufacturing 
+
+Every body, weld and torque result traced from the station to the supplier lot. Request a trial See Aineko work 
+
+Built from real operations in Pakistan 
+
+Do not start from an empty page. Start from an ontology your industry already uses. 1 reference designs 16 objects modelled 12 typed links between them 5 sources of record read §01 Reference design 
+
+## Weld and assembly quality in a vehicle plant 
+
+Physical AI System Design for Weld and Assembly Quality in a Vehicle Plant in Pakistan. 
+
+16 objects · Pakistan · DOI 10.5281/zenodo.24048589 Read the full design 
+
+asset 
+
+### Vehicle 
+
+Source: Manufacturing execution system 
+
+- VIN 
+
+- Model and variant 
+
+- Kit lot 
+
+- End of line result In build Complete Hold Released 
+
+asset 
+
+### Body 
+
+Source: Manufacturing execution system 
+
+- Body number 
+
+- Weld point count 
+
+- Sealer result 
+
+- carries → Weld point 
+
+- carries → Sealer bead 
+
+- inspected by → Body shop quality inspector 
+
+site 
+
+### Station 
+
+Source: Manufacturing execution system 
+
+- Station id 
+
+- Zone 
+
+- Line 
+
+event 
+
+### Operation 
+
+Source: Manufacturing execution system 
+
+- Operation id 
+
+- Start and end time 
+
+- Body number 
+
+- works on → Body 
+
+measure 
+
+### Weld point 
+
+Source: Robot and weld controller logs 
+
+- Weld point id 
+
+- Nominal position 
+
+- Weld current 
+
+- checked by → Body shop quality inspector 
+
+measure 
+
+### Sealer bead 
+
+Source: Robot and weld controller logs 
+
+- Bead id 
+
+- Nominal path 
+
+- Anomaly score 
+
+measure 
+
+### Torque result 
+
+Source: Torque tool controllers 
+
+- Fastener id 
+
+- Nominal torque 
+
+- Measured torque 
+
+asset 
+
+### Part 
+
+Source: Supplier parts receiving records 
+
+- Part number 
+
+- Localisation status 
+
+- Local value addition 
+
+- arrives in → Supplier lot 
+
+record 
+
+### Supplier lot 
+
+Source: Supplier parts receiving records 
+
+- Lot id 
+
+- Supplier 
+
+- Delivery date 
+
+- accumulates → Defect 
+
+- traced to → Defect class 
+
+event 
+
+### Defect 
+
+Source: Quality management system 
+
+- Defect id 
+
+- Class 
+
+- Body number Flagged Confirmed Dismissed 
+
+- classified as → Defect class 
+
+- found on → Body 
+
+record 
+
+### Defect class 
+
+Source: Quality management system 
+
+- Class code 
+
+- Description 
+
+- Parent standard clause 
+
+record 
+
+### Repair ticket 
+
+Source: Quality management system 
+
+- Ticket id 
+
+- Defect reference 
+
+- Repair bay minutes Draft Approved 
+
+- resolves → Defect 
+
+record 
+
+### Audit finding 
+
+Source: Quality management system 
+
+- Finding id 
+
+- Auditor 
+
+- Clause 
+
+record 
+
+### Corrective action 
+
+Source: Quality management system 
+
+- Action id 
+
+- Supplier lot reference 
+
+- Owner 
+
+- opened on → Supplier lot 
+
+actor 
+
+### Body shop quality inspector 
+
+- Name 
+
+- Shift 
+
+actor 
+
+### Quality manager 
+
+- Name 
+
+- Approval authority 
+
+- Open corrective actions §02 Systems of record 
+
+## It reads the systems you already run. 
+
+The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. Manufacturing execution system Robot and weld controller logs Torque tool controllers Supplier parts receiving records Quality management system §03 Other industries 
+
+## An ontology for every industry that runs Pakistan. Ontology for 
+
+### Oil and Gas → Ontology for 
+
+### Power and Utilities → Ontology for 
+
+### Agriculture and Water → Ontology for 
+
+### Mining → Ontology for 
+
+### Steel and Fertilizer → 
+
+Start here 
+
+## Build your automotive and manufacturing ontology in house. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/ontology/mining/
+
+Ontology for 
+
+# Mining 
+
+A remote site that keeps working when the link does not. Request a trial See Aineko work 
+
+Built from real operations in Pakistan 
+
+Do not start from an empty page. Start from an ontology your industry already uses. 1 reference designs 15 objects modelled 13 typed links between them 7 sources of record read §01 Reference design 
+
+## A remote mine on a satellite link 
+
+Sovereign AI Reference Architectures for a Remote Mine on a Satellite Link in Pakistan. 
+
+15 objects · Pakistan · DOI 10.5281/zenodo.24048581 Read the full design 
+
+site 
+
+### Construction area 
+
+Source: The project controls system 
+
+- Area code 
+
+- Earthworks scope 
+
+- Active work packages 
+
+- Area supervisor 
+
+site 
+
+### Pad 
+
+Source: The construction management and permit to work system 
+
+- Pad number 
+
+- Parent area 
+
+- Open permits 
+
+- sits in → Construction area 
+
+record 
+
+### Work package 
+
+Source: The project controls system 
+
+- Package number 
+
+- Scope 
+
+- Planned dates 
+
+record 
+
+### Permit 
+
+Source: The construction management and permit to work system 
+
+- Permit number 
+
+- Pad 
+
+- Crew 
+
+- issued on → Pad 
+
+- worked by → Crew 
+
+actor 
+
+### Crew 
+
+Source: The camp and workforce management system 
+
+- Crew id 
+
+- Employer 
+
+- Trade 
+
+- works at → Pad 
+
+actor 
+
+### Worker 
+
+Source: The camp and workforce management system 
+
+- Worker id 
+
+- Employer 
+
+- Camp bed 
+
+- occupies → Camp occupancy 
+
+asset 
+
+### Equipment unit 
+
+Source: The equipment telematics and maintenance system 
+
+- Unit number 
+
+- Class 
+
+- Running hours 
+
+event 
+
+### Fault 
+
+Source: The equipment telematics and maintenance system 
+
+- Fault code 
+
+- Unit 
+
+- Raised at 
+
+- raised on → Equipment unit 
+
+record 
+
+### Work order 
+
+Source: The equipment telematics and maintenance system 
+
+- Work order number 
+
+- Unit 
+
+- Fault 
+
+- belongs to → Work package 
+
+- traces to → Fault 
+
+- requires → Part 
+
+material 
+
+### Part 
+
+Source: The supply and logistics tracking system 
+
+- Part number 
+
+- On site quantity 
+
+asset 
+
+### Convoy 
+
+Source: The supply and logistics tracking system 
+
+- Convoy id 
+
+- Route 
+
+- Planned arrival 
+
+material 
+
+### Consignment 
+
+Source: The supply and logistics tracking system 
+
+- Consignment number 
+
+- Contents 
+
+- Convoy 
+
+- carried by → Convoy 
+
+- fulfills → Work order 
+
+- serves → Work package 
+
+measure 
+
+### Camp occupancy 
+
+Source: The camp and workforce management system 
+
+- Date 
+
+- Beds occupied 
+
+- Contractor headcount 
+
+event 
+
+### Incident 
+
+Source: The health, safety and environment system 
+
+- Incident id 
+
+- Severity 
+
+- Location 
+
+- links to → Permit 
+
+measure 
+
+### Utility tag 
+
+Source: The site historian for power and water 
+
+- Tag id 
+
+- Medium 
+
+- Current value §02 Systems of record 
+
+## It reads the systems you already run. 
+
+The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. The project controls system The construction management and permit to work system The camp and workforce management system The equipment telematics and maintenance system The supply and logistics tracking system The health, safety and environment system The site historian for power and water §03 Other industries 
+
+## An ontology for every industry that runs Pakistan. Ontology for 
+
+### Oil and Gas → Ontology for 
+
+### Power and Utilities → Ontology for 
+
+### Agriculture and Water → Ontology for 
+
+### Steel and Fertilizer → Ontology for 
+
+### Automotive and Manufacturing → 
+
+Start here 
+
+## Build your mining ontology in house. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/ontology/oil-and-gas/
+
+Ontology for 
+
+# Oil and Gas 
+
+Safety, storage and pipelines on one model, from the incident register to the tank farm. Request a trial See Aineko work 
+
+Built from real operations in Pakistan 
+
+Do not start from an empty page. Start from an ontology your industry already uses. 3 reference designs 42 objects modelled 38 typed links between them 21 sources of record read §01 Reference design 
+
+## Sovereign HSE Watch 
+
+Sovereign HSE Watch: Predictive Risk and Early Warning on an HSE Control and Command Platform. 
+
+12 objects · Pakistan · DOI 10.5281/zenodo.23119714 Read the full design 
+
+asset 
+
+### Operating Facility / Site 
+
+- Facility name 
+
+- Operating area 
+
+- Area classification 
+
+- Shift pattern 
+
+- hosts → HSE Equipment 
+
+- locates → HSE Incident 
+
+- locates → Near Miss Report 
+
+- locates → Inspection / Audit Record 
+
+asset 
+
+### HSE Equipment 
+
+Source: SAP PM 
+
+- Criticality 
+
+- Running hours 
+
+record 
+
+### HSE Incident 
+
+Source: SAP EHS 
+
+- generates → Corrective Action 
+
+record 
+
+### Near Miss Report 
+
+- Potential severity 
+
+- Failed barrier 
+
+record 
+
+### Corrective Action 
+
+Source: SAP 
+
+- Owner 
+
+- Closure evidence Open Closed Verified 
+
+record 
+
+### Inspection / Audit Record 
+
+Source: SAP QM 
+
+- raises → Corrective Action 
+
+document 
+
+### HSE Document 
+
+- OCR status 
+
+- evidences → HSE Incident 
+
+event 
+
+### Sensor Reading 
+
+Source: SCADA historian 
+
+- measured on → HSE Equipment 
+
+- precedes → Anomaly Event 
+
+event 
+
+### Anomaly Event 
+
+Source: Raised by a detection model 
+
+- affects → HSE Equipment 
+
+- triggers → Agent Recommendation 
+
+event 
+
+### Agent Recommendation 
+
+Source: Raised by an agent 
+
+- cites → HSE Document 
+
+- names approver → HSE Person 
+
+- becomes on approval → Corrective Action 
+
+person 
+
+### HSE Person 
+
+Source: The operator's identity provider 
+
+person 
+
+### HSE Role 
+
+Source: The operator's identity provider §02 Reference design 
+
+## Tank gauging integrity for a fuel terminal 
+
+Loop Integrity Watch: Ending Distorted Radar Level Readings and Tank-to-Tank Swapping Across the Tank Farm. 
+
+15 objects · Pakistan · DOI 10.5281/zenodo.23157967 Read the full design 
+
+asset 
+
+### Fuel Tank 
+
+Source: Centralized gauging software 
+
+- Tank number (TK-xxx) 
+
+- Section (gasoline or kerosene) 
+
+- Loop assignment 
+
+- Product stored 
+
+- Capacity 
+
+- Current level Reading Distorted Swapped Offline 
+
+- records → Gauge Reading 
+
+- raises on → Data Quality Event 
+
+- projects → Central Inventory Picture 
+
+asset 
+
+### Radar Tank Gauge (RTG) 
+
+Source: Centralized gauging software 
+
+- Modbus slave address 
+
+- Loop number 
+
+- OEM 
+
+- Last reading timestamp 
+
+- Signal quality Healthy Degraded No response 
+
+- measures → Fuel Tank 
+
+- → RTG Communication Loop 
+
+asset 
+
+### RTG Communication Loop 
+
+Source: Loop wiring records 
+
+- Loop number (Loop01-03) 
+
+- Tanks served 
+
+- Booster count 
+
+- Segment length 
+
+- Terminating resistance Healthy Degraded Failed 
+
+- arrives over → Gauge Reading 
+
+- names → Data Quality Event 
+
+- documented by → Loop Wiring As-Built 
+
+asset 
+
+### Modbus Booster (Repeater) 
+
+Source: The service order 
+
+- OEM 
+
+- Serial number 
+
+- Loops served 
+
+- Supply voltage 24VDC 
+
+- Commissioning date In warranty Out of warranty Failed 
+
+- repeats → RTG Communication Loop 
+
+asset 
+
+### Explosion Proof Junction Box 
+
+Source: Site hazardous-area register 
+
+- Protection concept (Eex'n') 
+
+- Location section 
+
+- Contents (repeater, PSU, breakers, marshalling) 
+
+- Certificate reference 
+
+measure 
+
+### Gauge Reading 
+
+Source: Centralized gauging software 
+
+- Timestamp 
+
+- Level 
+
+- Temperature 
+
+- Quality flag 
+
+- Source loop 
+
+event 
+
+### Data Quality Event 
+
+Source: The integrity monitor 
+
+- Tank 
+
+- Event type (stuck value, swapped data, distortion) 
+
+- Detected at 
+
+- Cleared by 
+
+- Loop affected Open Acknowledged Resolved 
+
+- aggregates → Central Inventory Picture 
+
+system 
+
+### Central Inventory Picture 
+
+Source: The system of context 
+
+- Tanks covered 
+
+- Data availability 
+
+- Open quality events 
+
+- Last sync 
+
+document 
+
+### Loop Wiring As-Built 
+
+Source: Loop wiring records 
+
+- Loop number 
+
+- Cable schedule 
+
+- Gland schedule 
+
+- Signal levels recorded 
+
+- Revision Draft Issued for construction As-built 
+
+record 
+
+### Service Order 
+
+Source: The operator's procurement record 
+
+- Public reference 
+
+- Order number 
+
+- Issue date 
+
+- 90-day completion deadline 
+
+- Invoice number Issued In progress Completed 
+
+- authorizes → Modbus Booster (Repeater) 
+
+record 
+
+### Warranty and Support Record 
+
+Source: The service order 
+
+- Equipment covered 
+
+- Start date 
+
+- 12-month end date 
+
+- Support tickets 
+
+- Resolution times Expired 
+
+- → Service Order 
+
+document 
+
+### OEM Authorization Letter 
+
+Source: The OEM 
+
+- Issued by the host's OEM 
+
+- Service provider named 
+
+- Scope of authorization 
+
+- Validity 
+
+- → Warranty and Support Record 
+
+record 
+
+### HSE Work Permit 
+
+Source: The operator's HSE permit system 
+
+- Permit type 
+
+- Work location 
+
+- Validity window 
+
+- Isolation reference 
+
+- Issuer Requested Issued Closed 
+
+- governs → Explosion Proof Junction Box 
+
+person 
+
+### Instrumentation Technician 
+
+Source: The service provider's roster 
+
+- Name 
+
+- Employer 
+
+- Ex competence 
+
+- Assigned loop 
+
+- maintains → Modbus Booster (Repeater) 
+
+person 
+
+### Location Engineer 
+
+Source: The operator's directory 
+
+- Name 
+
+- Section 
+
+- Approval authority 
+
+- Acceptance sign-off §03 Reference design 
+
+## Corridor Guard for gas pipelines 
+
+Corridor Guard: Validated DC Interference Assessment and Mitigation for Every Gas Pipeline Near the Electrode Station. 
+
+15 objects · Pakistan · DOI 10.5281/zenodo.23308093 Read the full design 
+
+asset 
+
+### 8-inch Line 
+
+- Diameter 8 inch 
+
+- Insulating joint PFIJ Short at KP-0 
+
+- Coating condition report 
+
+- Buried up to 30 ft 
+
+- insulating joint → Insulating Joints PFIJ 
+
+asset 
+
+### 10-inch Loop Line 
+
+- Diameter 10 inch 
+
+- Loop line tied in after commissioning 
+
+- Insulating joint PFIJ OK at KP-0 
+
+- Coating condition report 
+
+- insulating joint → Insulating Joints PFIJ 
+
+asset 
+
+### Original Anode Bed 
+
+- Installed 2000 
+
+- High silicon cast iron anodes 
+
+asset 
+
+### TEG Unit 
+
+- Installed 1972 
+
+- Thermoelectric generator feeding cathodic protection 
+
+- feeds → Cathodic Protection System 
+
+asset 
+
+### Anode 1 (MP-3.40) 
+
+- Test point MP-3.40 
+
+- Installed 2025 
+
+- Serves the 10-inch loop line 
+
+asset 
+
+### Anode 2 (MP-6.97) 
+
+- Test point MP-6.97 
+
+- Installed 2025 
+
+- Serves the 10-inch loop line 
+
+asset 
+
+### Insulating Joints PFIJ 
+
+- 8-inch line KP-0 PFIJ Short 
+
+- 10-inch line KP-0 PFIJ OK 
+
+- Location along the line 
+
+- As-found condition, subject to field verification 
+
+asset 
+
+### Electrode Station 
+
+- Electrode element 75 mm diameter x 1200 mm length 
+
+- High silicon iron rod material 
+
+- Coke bed volume about six cubic meters 
+
+- Backfill resistivity 0.02 ohm-meter 
+
+- Bed length sixty meters 
+
+system 
+
+### HVDC Transmission System 
+
+Source: The direct current system's configuration record, read only 
+
+- Main transmission line ±500 kV 
+
+- Electrode line 66 kV 
+
+- Bipolar rating 1300 MW 
+
+- Per-pole current 1300 A 
+
+- Monopolar ground return up to 1.3 kA 
+
+- DC fault current 5 to 7 kA Bipolar operation, no electrode current Monopolar return Converter blocked Backup protection interrupt 
+
+- terminates at → Electrode Station 
+
+- drives assessment → DC Interference Assessment 
+
+asset 
+
+### CP Test Point 
+
+- MP designation 
+
+- Coordinates 
+
+- Pipe-to-soil DC potential reading, V vs CSE 
+
+- Survey date 
+
+- Crew 
+
+- reads potential → DC Interference Assessment 
+
+system 
+
+### Cathodic Protection System 
+
+- TEG-fed protected sections 
+
+- Protective criterion -0.85 V vs CSE Protected Under-protected Interference detected 
+
+document 
+
+### Soil Investigation Report 
+
+Source: The operator's data package, read only 
+
+- Soil resistivity, layered and variable from region to region 
+
+- Backfill and coke bed resistivity 
+
+- Route sections 
+
+- Survey dates 
+
+- calibrates model → DC Interference Assessment 
+
+document 
+
+### Detail of Available Data for Assessment 
+
+Source: The operator's data package, read only 
+
+- Initial assessment report by the operator 
+
+- Index of the furnished package 
+
+- lists report → Soil Investigation Report 
+
+record 
+
+### DC Interference Assessment 
+
+- Modelled pipe-to-soil potential shift 
+
+- Safe-distance finding 
+
+- Validation basis and its limits 
+
+- Operating state modelled Modelled Calibrated Reviewed Accepted 
+
+- motivates measure → Mitigation Measure 
+
+record 
+
+### Mitigation Measure 
+
+- Measure type 
+
+- BOQ item and quantity 
+
+- Target pipeline and section Proposed Designed Priced in the bill of quantities Accepted §04 Systems of record 
+
+## It reads the systems you already run. 
+
+The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. SAP PM SAP EHS SAP SAP QM SCADA historian Raised by a detection model Raised by an agent The operator's identity provider Centralized gauging software Loop wiring records The service order Site hazardous-area register The integrity monitor The system of context The operator's procurement record The OEM The operator's HSE permit system The service provider's roster The operator's directory The direct current system's configuration record, read only The operator's data package, read only §05 Other industries 
+
+## An ontology for every industry that runs Pakistan. Ontology for 
+
+### Power and Utilities → Ontology for 
+
+### Agriculture and Water → Ontology for 
+
+### Mining → Ontology for 
+
+### Steel and Fertilizer → Ontology for 
+
+### Automotive and Manufacturing → 
+
+Start here 
+
+## Build your oil and gas ontology in house. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/ontology/power-and-utilities/
+
+Ontology for 
+
+# Power and Utilities 
+
+The network and the plant in one picture, from the grid station down to the meter. Request a trial See Aineko work 
+
+Built from real operations in Pakistan 
+
+Do not start from an empty page. Start from an ontology your industry already uses. 2 reference designs 25 objects modelled 24 typed links between them 9 sources of record read §01 Reference design 
+
+## Distribution loss and theft reduction 
+
+Sovereign AI Architecture for Distribution Loss and Theft Reduction in Pakistan. 
+
+15 objects · Pakistan · DOI 10.5281/zenodo.24048559 Read the full design 
+
+site 
+
+### Grid station 
+
+Source: The geographic information system of the network 
+
+- Grid station code 
+
+- Voltage level 
+
+- Feeders supplied 
+
+- Circle 
+
+- Subdivision 
+
+- supplies → Feeder 
+
+asset 
+
+### Feeder 
+
+Source: The geographic information system of the network 
+
+- Feeder ID 
+
+- Voltage (11 kV or 33 kV) 
+
+- carries → Transformer 
+
+- metered by → Meter 
+
+asset 
+
+### Transformer 
+
+Source: The energy audit records per feeder and transformer 
+
+- Transformer number 
+
+- Capacity kVA 
+
+- Feeder 
+
+- serves → Service connection 
+
+asset 
+
+### Service connection 
+
+Source: The customer information and billing system 
+
+- Reference number 
+
+- Consumer category 
+
+- Tariff 
+
+- carries → Meter 
+
+- billed under → Tariff 
+
+asset 
+
+### Meter 
+
+Source: The meter data management system 
+
+- Meter number 
+
+- Meter multiplier 
+
+- reports → Interval load 
+
+- yields → Reading 
+
+- raises → Tamper event 
+
+measure 
+
+### Interval load 
+
+Source: The meter data management system 
+
+- Timestamp 
+
+- KWh per interval 
+
+- Meter 
+
+record 
+
+### Reading 
+
+Source: The customer information and billing system 
+
+- Reading date 
+
+- Units 
+
+- Actual or estimated 
+
+record 
+
+### Billing account 
+
+Source: The customer information and billing system 
+
+- Account number 
+
+- Billed units 
+
+- Amount 
+
+- priced by → Tariff 
+
+record 
+
+### Tariff 
+
+Source: The customer information and billing system 
+
+- Tariff code 
+
+- Slab rates 
+
+- Consumer category 
+
+event 
+
+### Inspection 
+
+Source: The meter reading and inspection app 
+
+- Inspection date 
+
+- Team 
+
+- Findings 
+
+- visits → Meter 
+
+event 
+
+### Tamper event 
+
+Source: The meter data management system 
+
+- Event type 
+
+- Meter 
+
+- Timestamp 
+
+- opens → Theft case 
+
+record 
+
+### Theft case 
+
+Source: The theft case register 
+
+- Case number 
+
+- PPC section 
+
+- Consumer category 
+
+- yields → Recovery 
+
+record 
+
+### Recovery 
+
+Source: The theft case register 
+
+- Amount recovered 
+
+- Case reference 
+
+- Arrears route 
+
+document 
+
+### Agent draft 
+
+- Draft type 
+
+- Ranked causes 
+
+- Evidence citations 
+
+- Model version 
+
+- Confidence Drafted Approved Amended Rejected Expired 
+
+event 
+
+### Approval 
+
+- Approver role 
+
+- Officer grade 
+
+- Timestamp 
+
+- Artifact hash 
+
+- Written reason 
+
+- settles → Agent draft §02 Reference design 
+
+## Turbine Island Watch 
+
+Turbine Island Watch: Condition Monitoring and Diagnostics for a Combined Cycle Plant in Pakistan. 
+
+10 objects · Pakistan · DOI 10.5281/zenodo.23365092 Read the full design 
+
+asset 
+
+### Steam Turbine STG-1 
+
+Source: The DCS 
+
+- KKS tag 
+
+- ISO 20816 Zone A/B vibration band per bearing 
+
+- Operating hours since overhaul 
+
+- HEI damage item status rehabilitated commissioning reliability test performance test operating trip 
+
+asset 
+
+### New Steam Turbine Generator (280 MW, 20 kV hydrogen-cooled) 
+
+Source: The DCS 
+
+- MCR rating 
+
+- Hydrogen pressure 
+
+- Rotor winding short-circuit detection status 
+
+- Excitation system state installed pre-commissioning synchronised operating trip 
+
+- driven by → Steam Turbine STG-1 
+
+asset 
+
+### 3500 Vibration Monitoring Rack 
+
+Source: The DCS 
+
+- Channel list 
+
+- Probe health 
+
+- Alarm setpoints rehabilitated calibrated online degraded 
+
+- monitors bearings of → Steam Turbine STG-1 
+
+- channel proven by → Instrument Calibration Record 
+
+event 
+
+### Condition Anomaly Alert 
+
+Source: Hyper Ontology 
+
+- Source channel and KKS tag 
+
+- Trigger threshold or model 
+
+- Severity (ISO 20816 zone) 
+
+- Prescribed action 
+
+- Acknowledgement timestamps raised acknowledged in review prescribed closed false positive 
+
+- raised from the channel on → 3500 Vibration Monitoring Rack 
+
+- on asset → Steam Turbine STG-1 
+
+- closed by → Condition Work Order 
+
+- closed out by → Commissioning and Performance Test Record 
+
+record 
+
+### Condition Work Order 
+
+Source: Document Management System 
+
+- Linked alert 
+
+- Priority from the specification's list 
+
+- Corrective measure 
+
+- Closure evidence raised approved in progress completed verified 
+
+- attached engineer → Warranty Engineer (Contractor, DLP) 
+
+record 
+
+### Instrument Calibration Record 
+
+Source: Document Management System 
+
+- Instrument KKS tag 
+
+- Calibration date 
+
+- Pass or fail result 
+
+- Next due date due passed failed replaced 
+
+record 
+
+### Commissioning and Performance Test Record 
+
+Source: Document Management System 
+
+- Test type 
+
+- AGPO against GGPO result 
+
+- Trip root-cause findings 
+
+- Approval status procedures submitted approved executed shortfall passed 
+
+actor 
+
+### Shift Operator (Employer's operational personnel) 
+
+Source: The DCS 
+
+- PTW authorisations held 
+
+- Units under watch 
+
+- Acknowledgement authority 
+
+- acknowledges → Condition Anomaly Alert 
+
+actor 
+
+### Warranty Engineer (Contractor, DLP) 
+
+Source: Document Management System 
+
+- Assigned defects 
+
+- Response due dates 
+
+- Corrective actions owned 
+
+measure 
+
+### STG-1 Availability (RTR-derived) 
+
+Source: The DCS 
+
+- Hours at base load in 72-hour window 
+
+- Trips during RTR 
+
+- GGPO shortfall magnitude 
+
+- derived for → Steam Turbine STG-1 §03 Systems of record 
+
+## It reads the systems you already run. 
+
+The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. The geographic information system of the network The energy audit records per feeder and transformer The customer information and billing system The meter data management system The meter reading and inspection app The theft case register The DCS Hyper Ontology Document Management System §04 Other industries 
+
+## An ontology for every industry that runs Pakistan. Ontology for 
+
+### Oil and Gas → Ontology for 
+
+### Agriculture and Water → Ontology for 
+
+### Mining → Ontology for 
+
+### Steel and Fertilizer → Ontology for 
+
+### Automotive and Manufacturing → 
+
+Start here 
+
+## Build your power and utilities ontology in house. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/ontology/steel-and-fertilizer/
+
+Ontology for 
+
+# Steel and Fertilizer 
+
+Heavy process plants, from the historian tag to the weighbridge. Request a trial See Aineko work 
+
+Built from real operations in Pakistan 
+
+Do not start from an empty page. Start from an ontology your industry already uses. 2 reference designs 28 objects modelled 22 typed links between them 15 sources of record read §01 Reference design 
+
+## Fertilizer plant reliability 
+
+Industrial AI Reference Architecture for Fertilizer Plant Reliability in Pakistan. 
+
+14 objects · Pakistan · DOI 10.5281/zenodo.24048577 Read the full design 
+
+asset 
+
+### Process unit 
+
+Source: The maintenance management system (equipment hierarchy) 
+
+- Unit name 
+
+- Unit class 
+
+- Design capacity 
+
+- Commissioning year 
+
+asset 
+
+### Equipment 
+
+Source: The maintenance management system 
+
+- Tag number 
+
+- Serial number 
+
+- Equipment class 
+
+measure 
+
+### Historian tag 
+
+Source: The distributed control system and its historian 
+
+- Tag id 
+
+- Engineering unit 
+
+- Scan rate 
+
+event 
+
+### Trip 
+
+Source: The distributed control system and its historian 
+
+- Timestamp 
+
+- Tag 
+
+- Cause code 
+
+- belongs to → Restart 
+
+- cited by → Restart plan 
+
+event 
+
+### Restart 
+
+Source: The shift log 
+
+- Gas restoration time 
+
+- Stable production time 
+
+- Suspension duration 
+
+- Trips count 
+
+- Leaks observed Drafted Confirmed by superintendent In progress Stable 
+
+event 
+
+### Thermal cycle 
+
+Source: Derived from the distributed control system and its historian 
+
+- Equipment 
+
+- Start timestamp 
+
+- End timestamp 
+
+- stresses → Equipment 
+
+record 
+
+### Work order 
+
+Source: The maintenance management system 
+
+- Work order number 
+
+- Equipment 
+
+- Failure mode 
+
+- concerns → Equipment 
+
+record 
+
+### Inspection finding 
+
+Source: The inspection and corrosion monitoring records 
+
+- Finding id 
+
+- Equipment 
+
+- Method Open Accepted Closed Brought forward 
+
+- concerns → Equipment 
+
+measure 
+
+### Corrosion reading 
+
+Source: The inspection and corrosion monitoring records 
+
+- Point id 
+
+- Thickness 
+
+- Rate of loss 
+
+measure 
+
+### Vibration reading 
+
+Source: The vibration monitoring system on the large compressors 
+
+- Machine 
+
+- Probe 
+
+- Overall value 
+
+- measures → Equipment 
+
+record 
+
+### Lab result 
+
+Source: The laboratory system 
+
+- Sample id 
+
+- Parameter 
+
+- Value 
+
+document 
+
+### Shift log entry 
+
+Source: The shift log 
+
+- Shift date 
+
+- Author 
+
+- Free text entry 
+
+- narrates → Restart 
+
+- supports → Restart plan 
+
+record 
+
+### Turnaround task 
+
+Source: The turnaround planning system 
+
+- Task id 
+
+- Equipment 
+
+- Scope line 
+
+- concerns → Equipment 
+
+document 
+
+### Restart plan 
+
+Source: The restart agent's draft, confirmed by the shift superintendent 
+
+- Draft id 
+
+- Matched restarts cited 
+
+- Checks listed Drafted Confirmed Superseded 
+
+- cites → Trip §02 Reference design 
+
+## Steel Count Ledger 
+
+Steel Count Ledger: Independently Counted Production for Every Steel Mill in Pakistan. 
+
+14 objects · Pakistan · DOI 10.5281/zenodo.23126563 Read the full design 
+
+site 
+
+### Steel melting and re-rolling unit 
+
+Source: Mill register 
+
+- Mill registration number 
+
+- Furnace count 
+
+- Product types 
+
+- District Onboarded Installation pending Live Suspended 
+
+- hosts → Installation point 
+
+asset 
+
+### Installation point 
+
+Source: The operator's central production record 
+
+- Strand or cooling bed 
+
+- Product type 
+
+- Camera positions 
+
+- IPC serial 
+
+- Commissioning date Surveyed Installed Calibrated Operational Fault Tamper 
+
+- runs on → Industrial PC 
+
+asset 
+
+### Industrial PC 
+
+Source: The operator's central production record 
+
+- Serial number 
+
+- GPU model 
+
+- NVMe capacity 
+
+- Firmware version 
+
+- UPS state Online Offline Degraded Tamper alert 
+
+- emits → Production count event 
+
+- → Daily uptime record 
+
+- → Tamper or offline alert 
+
+event 
+
+### Production count event 
+
+Source: The operator's central production record 
+
+- Timestamp 
+
+- Product type 
+
+- Quantity 
+
+- Line 
+
+- Confidence 
+
+- Dedup decision Counted Rejected as noise Reconciled Disputed 
+
+- classifies as → Product type (Billets, Ingots, Rebars, Girders) 
+
+material 
+
+### Product type (Billets, Ingots, Rebars, Girders) 
+
+Source: The operator's central production record 
+
+- Section 
+
+- Grade 
+
+- Unit 
+
+- Calibration profile 
+
+- → Declared production 
+
+record 
+
+### Declared production 
+
+Source: The mill's filings 
+
+- Period 
+
+- Quantity 
+
+- Product type 
+
+- Source system 
+
+- Declared by Declared Under review Reconciled Discrepancy raised 
+
+- opens against → Discrepancy case 
+
+record 
+
+### Discrepancy case 
+
+Source: The operator's central production record 
+
+- Mill 
+
+- Period 
+
+- Counted vs declared 
+
+- Officer 
+
+- Findings 
+
+- Resolution Open Investigating Escalated Closed 
+
+- assigned to → Revenue field officer 
+
+actor 
+
+### Revenue field officer 
+
+Source: The authority's staff directory 
+
+- Station 
+
+- Assigned mills 
+
+- Clearances 
+
+- → Audit team 
+
+actor 
+
+### Audit team 
+
+Source: The authority's staff directory 
+
+- Team 
+
+- Jurisdiction 
+
+- Case load 
+
+person 
+
+### Steel mill staff 
+
+Source: Mill register 
+
+- Shift 
+
+- Role 
+
+- Training record 
+
+event 
+
+### Tamper or offline alert 
+
+Source: The operator's central production record 
+
+- Type 
+
+- Camera or IPC 
+
+- Timestamp 
+
+- Cleared by Raised Acknowledged Cleared 
+
+measure 
+
+### Daily uptime record 
+
+Source: The operator's central production record 
+
+- Date 
+
+- Ipc 
+
+- Availability percent 
+
+- Latency to dashboard 
+
+record 
+
+### Product calibration record 
+
+Source: The operator's central production record 
+
+- Product type 
+
+- Installation point 
+
+- Accuracy vs weighbridge 
+
+- Model version Valid Expired In progress 
+
+- validates → Production count event 
+
+- measured against → Weighbridge record 
+
+record 
+
+### Weighbridge record 
+
+Source: The mill's weighbridge 
+
+- Batch 
+
+- Tonnage 
+
+- Timestamp 
+
+- Mill §03 Systems of record 
+
+## It reads the systems you already run. 
+
+The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. The maintenance management system (equipment hierarchy) The maintenance management system The distributed control system and its historian The shift log Derived from the distributed control system and its historian The inspection and corrosion monitoring records The vibration monitoring system on the large compressors The laboratory system The turnaround planning system The restart agent's draft, confirmed by the shift superintendent Mill register The operator's central production record The mill's filings The authority's staff directory The mill's weighbridge §04 Other industries 
+
+## An ontology for every industry that runs Pakistan. Ontology for 
+
+### Oil and Gas → Ontology for 
+
+### Power and Utilities → Ontology for 
+
+### Agriculture and Water → Ontology for 
+
+### Mining → Ontology for 
+
+### Automotive and Manufacturing → 
+
+Start here 
+
+## Build your steel and fertilizer ontology in house. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/blog/
+
+Blog 
+
+# One problem at a time, solved in the open. 
+
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. 3 December 2026 · Power distribution 
+
+### Find the loss, not the village: AI for power distribution losses in Pakistan 
+
+Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. → 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/blog/power-distribution-loss-pakistan/
+
+Blog · Power distribution 
+
+# Find the loss, not the village: AI for power distribution losses in Pakistan 
+
+A transformer cannot tell who paid. An AI the distribution company owns can. 
+
+Photo: Saeed Ahmed Abbasi, Kandiaro, Sindh · Pexels 
+
+3 December 2026 · Muhammad Umar · Cofounder, Pakistan Stack 
+
+On Nov 25, Pesco switched off 71 transformers in Lower Dir. 1,678 consumers lost power in one recovery drive. 
+
+A transformer cannot tell who paid. Everyone on it goes dark. 
+
+The loss is national. In six months, distribution company losses added Rs112 billion to circular debt. 
+
+A company knows the power it sends into each feeder, and the power it bills. When they do not match, teams go out on drives to find where it went. 
+
+An audit found 160 Fesco feeders that billed more power than they received. Meters, feeders and bills sit apart. No one sees the whole path. 
+
+This is work AI can do. It matches power sent with power billed, every transformer, every month. 
+
+It points to the one connection losing power, not the whole village. An engineer approves every action. 
+
+The grid and billing records stay inside the company, inside Pakistan. An AI you own learns every month. A rented one learns for its vendor. 
+
+Pakistan Stack aims to save $2 billion in automated decision making. 
+
+Those are the lines of our film on this problem . What follows is the problem, how it runs today, and the design that solves it. 
+
+## The problem 
+
+On 26 November 2026, Dawn reported that Peshawar Electric Supply Company had disconnected 71 transformers in the Samarbagh and Lal Qila subdivisions of Lower Dir. Those transformers serve 1,678 consumers. 
+
+The company said 3,811 registered consumers in the two subdivisions owed Rs158 million, and that more than half of them were in default. 247 News carried the same figures the same day. 
+
+The company also said it was working with the district administration so that consumers who pay on time are spared. That is the hard part, because a transformer is one switch for everyone connected to it. 
+
+The loss is national. The Finance Division's report on federal state owned enterprises for July to December 2025 puts the circular debt flow from distribution company inefficiencies at Rs112 billion, a figure The Express Tribune reported on 6 October 2026. 
+
+The records do not always meet. An audit for the financial year 2024 to 2025 found that 160 of the 1,394 feeders at Faisalabad Electric Supply Company had billed more units than they received, The News reported on 25 November 2026. 
+
+The difference was 30.8 million units, valued at Rs1.26 billion, as ProPakistani also reported . The company pointed to dual supply arrangements and load moved between feeders during faults, and the auditors asked for a comparison feeder by feeder. 
+
+## How it runs today 
+
+A distribution company measures the energy it sends into each feeder at the grid station. It measures what it bills at each consumer's meter. 
+
+The gap between the two is the loss, and it is usually read for a whole feeder, once a month. Where inside the feeder the energy went is found by teams in the field. 
+
+Meter data, billing, the network map and inspection records sit in separate systems. No one system follows a unit of energy from the grid station to the bill. 
+
+## What the AI does 
+
+It computes energy in against energy billed for every feeder and every transformer, every month. When a transformer's balance crosses its threshold, it joins the meter load, the tamper events, the billing history and the inspection record into one ranked list of likely causes. 
+
+So the answer comes down to a connection. The company acts on the one connection losing power, and the consumers who paid keep their supply. 
+
+It catches the opposite error too. A feeder that bills more than it received shows up in the same balance, in the month it happens. 
+
+## How it is deployed 
+
+Each distribution company runs its own system over its own grid and billing records. It reads the systems the company already runs and changes none of them. 
+
+Agents draft and people decide, by name. The subdivision engineer approves the ranked causes and the inspection visits, the inspection officer approves the case file, and the revenue officer approves any billing correction. 
+
+Every approval is recorded with the role, the time and a written reason. Every confirmed cause becomes the record the next ranking reads. 
+
+## Why the company owns it 
+
+Those records map every home and every payment in a district. They stay inside the company and inside Pakistan. 
+
+An AI you rent learns for its vendor. One you own learns for you, and every month makes it sharper. 
+
+So the system runs inside the company, air gapped where it needs to be, on open weight models and software it owns. 
+
+## The reference design 
+
+The full design is published in the open as the Sovereign AI Architecture for Distribution Loss and Theft Reduction in Pakistan . Its object model, from the grid station and the feeder to the meter, the billing account and the recovery, is the Pakistan Stack ontology for Power and Utilities . 
+
+This piece is written from public reports and that open design. 
+
+## The goal 
+
+This is one problem in one industry. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
+
+Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work

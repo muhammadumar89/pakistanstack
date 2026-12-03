@@ -1,0 +1,28 @@
+# Pakistan Stack
+
+> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. Our ambitious goal is to save $2 billion in automated decision making. Pakistan Stack is a CodeNinja Atoms product.
+
+## Pages
+
+- [Pakistan Stack](https://pakistanstack.com/index.md): Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. Our ambitious goal is to save $2 billion in automated decision making.
+- [About](https://pakistanstack.com/about/index.md): Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI.
+- [Agents](https://pakistanstack.com/agents/index.md): Hyper Pragma runs agents on your ontology. Hyper Engram remembers what they learn.
+- [AI for Government in Pakistan](https://pakistanstack.com/ai-for-government/index.md): AI for government in Pakistan: an ontology of each institution's own work and agents that run on it, inside its own walls.
+- [AI for State Owned Enterprises in Pakistan](https://pakistanstack.com/ai-for-state-owned-enterprises/index.md): AI for Pakistan's state owned enterprises: an ontology and agents inside each enterprise. Our ambitious goal is to save $2 billion.
+- [Aineko](https://pakistanstack.com/aineko/index.md): Aineko turns a description of your operation into a governed ontology and a working application.
+- [Developers](https://pakistanstack.com/developers/index.md): The studio, the repository and the gateway your engineers use to build ontologies in house.
+- [Enterprise Ontology for Pakistan](https://pakistanstack.com/hyper-ontology/index.md): Hyper Ontology is the enterprise ontology for Pakistani institutions: semantics, kinetics, applications and agents. Ontology as Code.
+- [Sovereign AI in Pakistan](https://pakistanstack.com/sovereign-ai/index.md): Sovereign AI for Pakistan: open weight models, your own hardware, your own ontology and memory, running inside the country.
+- [The Stack](https://pakistanstack.com/stack/index.md): Models, Hyper Ontology, Hyper Pragma and Hyper Engram. Four sovereign layers deployed inside your walls.
+- [Ontology for Agriculture and Water in Pakistan](https://pakistanstack.com/ontology/agriculture-and-water/index.md): An ontology for agriculture and water in Pakistan. Canals and fields as living objects, from the barrage to the crop cycle.
+- [Ontology for Automotive and Manufacturing in Pakistan](https://pakistanstack.com/ontology/automotive-and-manufacturing/index.md): An ontology for automotive and manufacturing in Pakistan. Every body, weld and torque result traced from the station to the supplier lot.
+- [Ontology for Mining in Pakistan](https://pakistanstack.com/ontology/mining/index.md): An ontology for mining in Pakistan. A remote site that keeps working when the link does not.
+- [Ontology for Oil and Gas in Pakistan](https://pakistanstack.com/ontology/oil-and-gas/index.md): An ontology for oil and gas in Pakistan. Safety, storage and pipelines on one model, from the incident register to the tank farm.
+- [Ontology for Power and Utilities in Pakistan](https://pakistanstack.com/ontology/power-and-utilities/index.md): An ontology for power and utilities in Pakistan. The network and the plant in one picture, from the grid station down to the meter.
+- [Ontology for Steel and Fertilizer in Pakistan](https://pakistanstack.com/ontology/steel-and-fertilizer/index.md): An ontology for steel and fertilizer in Pakistan. Heavy process plants, from the historian tag to the weighbridge.
+- [Blog](https://pakistanstack.com/blog/index.md): One public problem at a Pakistani institution in every post, and the AI design that solves it. Our ambitious goal is to save $2 billion.
+- [Find the loss, not the village: AI for power distribution losses in Pakistan](https://pakistanstack.com/blog/power-distribution-loss-pakistan/index.md): Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit.
+
+## Contact
+
+- [Talk to us](https://codeatoms.ai/contact/)

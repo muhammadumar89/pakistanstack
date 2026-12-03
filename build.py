@@ -85,7 +85,7 @@ def footer(active=""):
     </div>
     <div><p class="mono">Platform</p><a href="/aineko/">Aineko</a><a href="/hyper-ontology/">Hyper Ontology</a><a href="/agents/#pragma">Hyper Pragma</a><a href="/agents/#engram">Hyper Engram</a><a href="/developers/">Developers</a><a href="/stack/#sovereign">Sovereign by design</a></div>
     <div><p class="mono">Ontology for</p>{inds}</div>
-    <div><p class="mono">The Stack</p><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
+    <div><p class="mono">The Stack</p><a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a><a href="/ai-for-government/">AI for government</a><a href="/sovereign-ai/">Sovereign AI in Pakistan</a><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
     <div><p class="mono">Company</p><a href="/about/">About</a><a href="/blog/">Blog</a><a href="{SITE}/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
   </div>
   <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
@@ -152,8 +152,9 @@ def page(slug, name, line, designs):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ontology for {e(name)} in Pakistan | Pakistan Stack</title>
-<meta name="description" content="An ontology for {e(name.lower())} in Pakistan. {e(line)} Built on Hyper Ontology from published reference designs.">
-<script>document.documentElement.className='js'</script>
+<meta name="description" content="An ontology for {e(name.lower())} in Pakistan. {e(line)}">
+<link rel="canonical" href="https://pakistanstack.com/ontology/{slug}/">
+{meta_tags(f"/ontology/{slug}/", f"Ontology for {name} in Pakistan | Pakistan Stack", f"An ontology for {name.lower()} in Pakistan. {line}")}<script>document.documentElement.className='js'</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Geist+Mono:wght@400&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
@@ -267,6 +268,49 @@ HEAD = """<!doctype html>
 </head>
 """
 
+TITLES = {}  # path -> (title, description), for llms.txt
+OG_IMAGE = "https://pakistanstack.com/brand/og.png"
+ORG = {"@type": "Organization", "@id": "https://pakistanstack.com/#org", "name": "Pakistan Stack",
+       "url": "https://pakistanstack.com/", "logo": "https://pakistanstack.com/brand/logo.png",
+       "description": "Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI.",
+       "sameAs": ["https://www.linkedin.com/showcase/pakistanstack", "https://codeatoms.ai"],
+       "parentOrganization": {"@type": "Organization", "name": "CodeNinja", "url": "https://codeatoms.ai"}}
+
+
+def ld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>\n"
+
+
+def meta_tags(path, title, desc, image=OG_IMAGE, kind="website"):
+    """Open Graph and Twitter tags for every page, breadcrumbs for inner pages, the organisation on home and about."""
+    url = "https://pakistanstack.com" + path
+    name = title.split(" | ")[0]
+    out = (f'<meta property="og:type" content="{kind}">\n<meta property="og:site_name" content="Pakistan Stack">\n'
+           f'<meta property="og:title" content="{e(name)}">\n<meta property="og:description" content="{e(desc)}">\n'
+           f'<meta property="og:url" content="{url}">\n<meta property="og:image" content="{image}">\n'
+           f'<meta name="twitter:card" content="summary_large_image">\n')
+    if path == "/":
+        out += ld({"@context": "https://schema.org", "@graph": [
+            ORG, {"@type": "WebSite", "@id": "https://pakistanstack.com/#site", "name": "Pakistan Stack",
+                  "url": "https://pakistanstack.com/", "publisher": {"@id": "https://pakistanstack.com/#org"}},
+            {"@type": "VideoObject", "name": "Why we are building Pakistan Stack",
+             "description": "Muhammad Umar, cofounder of Pakistan Stack, on transforming Pakistan's state owned enterprises and government institutions with AI.",
+             "thumbnailUrl": "https://pakistanstack.com/assets/founder-poster.jpg", "contentUrl": "https://pakistanstack.com/assets/founder.mp4",
+             "uploadDate": "2026-12-03", "duration": "PT1M54S"}]})
+    else:
+        parts = [x for x in path.strip("/").split("/") if x]
+        crumbs = [{"@type": "ListItem", "position": 1, "name": "Pakistan Stack", "item": "https://pakistanstack.com/"}]
+        for i, part in enumerate(parts):
+            item = "https://pakistanstack.com/" + "/".join(parts[:i + 1]) + "/"
+            label = name if i == len(parts) - 1 else part.replace("-", " ").title()
+            if part == "ontology" and i == 0:
+                item = "https://pakistanstack.com/#industries"
+            crumbs.append({"@type": "ListItem", "position": i + 2, "name": label, "item": item})
+        out += ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
+        if path == "/about/":
+            out += ld(dict({"@context": "https://schema.org"}, **ORG))
+    return out
+
 # where each old one page anchor now lives
 ANCHORS = {"top": "/", "aineko": "/aineko/", "hyper": "/hyper-ontology/", "agents": "/agents/",
            "developers": "/developers/", "vision": "/stack/", "sovereign": "/stack/#sovereign", "about": "/about/",
@@ -367,6 +411,9 @@ def write(path, title, desc, body, active="", cls="sub", graph=False, head=""):
     out = os.path.join(HERE, path.strip("/"))
     os.makedirs(out, exist_ok=True)
     PAGES.append(path)
+    TITLES[path] = (title, desc)
+    if 'property="og:title"' not in head:
+        head = meta_tags(path, title, desc) + head
     scripts = ('<script src="/graph-data.js"></script>\n<script src="/graph.js"></script>\n' if graph else "") + '<script src="/site.js"></script>'
     with open(os.path.join(out, "index.html"), "w") as f:
         f.write(HEAD.format(title=e(title), desc=e(desc), path=path, extra=head) + f'<body class="{cls}">\n'
@@ -415,9 +462,9 @@ def site():
                    "Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application."),
               B["AINEKO"], B["FACTORY"], cta])), "aineko")
 
-    write("/hyper-ontology/", "Hyper Ontology | Ontology as Code for Pakistani Institutions",
-          "Hyper Ontology models your operation as semantics, kinetics, applications and agents. Ontology as Code.",
-          ("", "\n\n".join([B["HYPER ONTOLOGY BANNER"], B["PLUGS IN"], cards([
+    write("/hyper-ontology/", "Enterprise Ontology for Pakistan | Hyper Ontology by Pakistan Stack",
+          "Hyper Ontology is the enterprise ontology for Pakistani institutions: semantics, kinetics, applications and agents. Ontology as Code.",
+          ("", "\n\n".join([B["HYPER ONTOLOGY BANNER"].replace('<h2 class="h" data-type>Every enterprise', '<h1 class="h" data-type>Every enterprise', 1).replace("writes it down once.</h2>", "writes it down once.</h1>", 1), B["PLUGS IN"], cards([
               ("/aineko/", "Built by", "Aineko"), ("/agents/", "Put to work by", "Pragma and Engram"),
               ("/#industries", "Start from", "An industry ontology")]), cta])), "hyper-ontology")
 
@@ -454,8 +501,77 @@ def site():
               hero("About", "Transforming Pakistan with AI.",
                    "Our ambitious goal is to save $2 billion in automated decision making across Pakistan's state owned enterprises and government institutions.", cta=False),
               B["ABOUT"], cta])), "about")
-    print("built home and 6 pages")
-    sitemap(blog(cta))
+
+    # ---- one owning page per locked search term
+    FIN = "https://www.finance.gov.pk/publications/FY_2026_SOE_Biannual_Report%20_6%20Months.pdf"
+    PROFIT = "https://profit.pakistantoday.com.pk/2026/10/06/pakistans-loss-making-soes-bleed-rs3428-billion-as-debt-crosses-rs10-trillion"
+    sovereign = sec("Sovereign by design", "It runs inside the institution, <em>inside Pakistan.</em>",
+                    "Open weight models on hardware the institution owns, air gapped where it needs to be. "
+                    "The records never leave, and what the system learns stays with the institution.")
+    goal = sec("The goal", "Our ambitious goal is to save <em>$2 billion</em> in automated decision making.",
+               "One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision.",
+               cls="tint")
+    write("/ai-for-state-owned-enterprises/", "AI for State Owned Enterprises in Pakistan | Pakistan Stack",
+          "AI for Pakistan's state owned enterprises: an ontology and agents inside each enterprise. "
+          "Our ambitious goal is to save $2 billion.",
+          ("", "\n\n".join([
+              hero("State owned enterprises", "AI for Pakistan's state owned enterprises.",
+                   "Pakistan Stack puts an ontology and AI agents inside each enterprise, so routine decisions run on rules the enterprise owns, with a named officer approving each one."),
+              sec("The current state", "The losses are public. <em>The decisions behind them sit in separate systems.</em>",
+                  f'In the six months to December 2025, 23 loss making federal enterprises lost Rs342.8 billion, the <a href="{FIN}">Finance Division reported</a>. '
+                  f'The report places the heaviest share in power distribution, as <a href="{PROFIT}">Profit also reported</a> on 6 October 2026.'),
+              sec("How", "One model of the enterprise, <em>built in house.</em>",
+                  "Aineko, our coding agent, turns a description of the operation into an ontology: every asset, account, contract and approval in one governed model. "
+                  "It reads the systems the enterprise already runs and replaces none of them.", cls="tint"),
+              sec("The value", "Agents draft. <em>A named officer decides.</em>",
+                  "Agents on the ontology match what was sent with what was billed, rank the cases worth an inspection and draft the correction. "
+                  "Every action routes to a rule, a model or a person, and every approval is on the record."),
+              cards([("/blog/power-distribution-loss-pakistan/", "Power distribution", "Find the loss, not the village"),
+                     ("/ontology/power-and-utilities/", "Ontology for", "Power and Utilities"),
+                     ("/ontology/oil-and-gas/", "Ontology for", "Oil and Gas"),
+                     ("/aineko/", "Built by", "Aineko"), ("/stack/", "Deployed as", "Four sovereign layers")]),
+              sovereign, goal, cta])))
+    write("/ai-for-government/", "AI for Government in Pakistan | Pakistan Stack",
+          "AI for government in Pakistan: an ontology of each institution's own work and agents that run on it, inside its own walls.",
+          ("", "\n\n".join([
+              hero("Government institutions", "AI for government in Pakistan.",
+                   "Pakistan Stack gives ministries, regulators and public bodies an ontology of their own work and AI agents that run on it, inside their own walls."),
+              sec("The current state", "Every decision crosses many offices. <em>Each one keeps its own record.</em>",
+                  "A tender, a budget release, a licence or a pension case moves through several offices before it is settled. "
+                  "Each office holds its part, and no one system shows the whole case."),
+              sec("How", "The work of government, <em>modelled as it really runs.</em>",
+                  "The ontology holds the tender, the bid evaluation, the contract award, the payment voucher and the audit observation as linked objects. "
+                  "Each one is anchored in the system of record it came from.", cls="tint"),
+              sec("The value", "Rules decide the routine. <em>Officers decide the rest.</em>",
+                  "Agents check each case against the rules, draft the next step and route it to the officer who must approve it. "
+                  "Every approval carries the role, the time and a written reason."),
+              cards([("/#state", "The public sector", "Government and public finance"),
+                     ("/hyper-ontology/", "The ontology", "Hyper Ontology"), ("/agents/", "Agents and memory", "Pragma and Engram"),
+                     ("/ai-for-state-owned-enterprises/", "Also for", "State owned enterprises"),
+                     ("/sovereign-ai/", "Deployed as", "Sovereign AI")]),
+              sovereign, goal, cta])))
+    write("/sovereign-ai/", "Sovereign AI in Pakistan | Pakistan Stack",
+          "Sovereign AI for Pakistan: open weight models, your own hardware, your own ontology and memory, running inside the country.",
+          ("", "\n\n".join([
+              hero("Sovereign AI", "Sovereign AI for Pakistan.",
+                   "AI that an institution owns end to end: open weight models, its own hardware, its own ontology and its own memory, running inside Pakistan."),
+              sec("What sovereign means", "Own the model, the data <em>and what the system learns.</em>",
+                  "Sovereign AI is frontier open weight models hosted by the institution itself, in the country. "
+                  "Nothing about its customers, its network or its decisions reaches a foreign model service."),
+              sec("Why it matters", "An AI you rent learns for its vendor. <em>One you own learns for you.</em>",
+                  "Every run, outcome and correction stays in the institution's memory and makes the next run sharper. "
+                  "When a better model ships, the institution swaps the model and keeps everything it learned.", cls="tint"),
+              sec("The four layers", "Models, ontology, agents <em>and memory.</em>",
+                  "Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on the ontology and Hyper Engram memory that learns from every run.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/stack/">See the four layers</a></div>'),
+              cards([("/ai-for-state-owned-enterprises/", "For", "State owned enterprises"), ("/ai-for-government/", "For", "Government institutions"),
+                     ("/hyper-ontology/", "The ontology", "Hyper Ontology"), ("/agents/", "Agents and memory", "Pragma and Engram"),
+                     ("/blog/", "One problem at a time", "The blog")]),
+              goal, cta])))
+    print("built home and 9 pages")
+    ps = blog(cta)
+    sitemap(ps)
+    llms()
 
 
 # ------------------------------------------------------------------ blog, sitemap, robots
@@ -533,6 +649,10 @@ def blog(cta):
                 f'<meta property="og:image" content="{img}">\n<meta name="twitter:card" content="summary_large_image">\n'
                 f'<meta name="author" content="Muhammad Umar">\n'
                 f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
+        head += globals()["ld"]({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Pakistan Stack", "item": ORIGIN + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": ORIGIN + "/blog/"},
+            {"@type": "ListItem", "position": 3, "name": m["title"], "item": url}]})
         links = f'<a class="btn dark" href="{e(m["architecture_url"])}">Read the reference design</a>'
         if m.get("ontology_url"):
             links += f'<a class="btn out" href="{e(m["ontology_url"])}">Open the ontology</a>'
@@ -591,6 +711,71 @@ def sitemap(ps):
     print(f"sitemap: {len(paths)} urls")
 
 
+class _Text(__import__("html.parser").parser.HTMLParser):
+    """The readable text of a built page's <main>, as Markdown."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.on, self.skip, self.tag = [], False, 0, ""
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "main":
+            self.on = True
+        if tag in ("script", "style", "canvas", "svg", "button"):
+            self.skip += 1
+        if self.on and not self.skip and tag in ("h1", "h2", "h3", "p", "li", "article", "section", "blockquote", "figcaption", "span", "div", "a"):
+            self.tag = tag
+            if tag in ("h1", "h2", "h3"):
+                self.out.append("\n\n" + "#" * int(tag[1]) + " ")
+            elif tag in ("p", "li", "blockquote", "figcaption", "article"):
+                self.out.append("\n\n" + ("- " if tag == "li" else ""))
+            else:
+                self.out.append(" ")
+
+    def handle_endtag(self, tag):
+        if tag == "main":
+            self.on = False
+        if tag in ("script", "style", "canvas", "svg", "button"):
+            self.skip = max(0, self.skip - 1)
+
+    def handle_data(self, data):
+        if self.on and not self.skip and data.strip():
+            self.out.append(data.strip() + " ")
+
+
+def page_text(path):
+    raw = open(os.path.join(HERE, path.strip("/"), "index.html")).read()
+    raw = re.sub(r'<section class="mq.*?</section>', "", raw, flags=re.S)  # the marquee is decoration
+    t = _Text()
+    t.feed(raw)
+    txt = re.sub(r"[ \t]+", " ", "".join(t.out))
+    return re.sub(r"\n\s*\n\s*", "\n\n", txt).strip()
+
+
+def llms():
+    """llms.txt, llms-full.txt and a Markdown copy beside every page, for AI engines and agents."""
+    order = sorted(TITLES, key=lambda p: (p != "/", p.startswith("/blog/"), p.startswith("/ontology/"), p))
+    lines = ["# Pakistan Stack", "",
+             "> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. "
+             "Our ambitious goal is to save $2 billion in automated decision making. Pakistan Stack is a CodeNinja Atoms product.",
+             "", "## Pages", ""]
+    full = ["# Pakistan Stack", "", lines[2], ""]
+    for p in order:
+        title, desc = TITLES[p]
+        lines.append(f"- [{title.split(' | ')[0]}]({ORIGIN}{p}index.md): {desc}")
+        body = page_text(p)
+        if not (p.startswith("/blog/") and p != "/blog/"):  # posts already carry a hand written Markdown copy
+            with open(os.path.join(HERE, p.strip("/"), "index.md"), "w") as f:
+                f.write(f"Canonical: {ORIGIN}{p}\n\n{body}\n")
+        full += ["", "---", "", f"Source: {ORIGIN}{p}", "", body]
+    lines += ["", "## Contact", "", "- [Talk to us](https://codeatoms.ai/contact/)", ""]
+    with open(os.path.join(HERE, "llms.txt"), "w") as f:
+        f.write("\n".join(lines))
+    with open(os.path.join(HERE, "llms-full.txt"), "w") as f:
+        f.write("\n".join(full) + "\n")
+    print(f"llms: {len(order)} pages")
+
+
 def main():
     print(f"graph: {graph_data()} objects")
     total = 0
@@ -599,6 +784,7 @@ def main():
         os.makedirs(out, exist_ok=True)
         with open(os.path.join(out, "index.html"), "w") as f:
             f.write(page(slug, name, line, designs))
+        TITLES[f"/ontology/{slug}/"] = (f"Ontology for {name} in Pakistan | Pakistan Stack", f"An ontology for {name.lower()} in Pakistan. {line}")
         total += 1
     print(f"built {total} industry pages")
     site()
