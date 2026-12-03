@@ -461,6 +461,7 @@ def site():
 # ------------------------------------------------------------------ blog, sitemap, robots
 ORIGIN = "https://pakistanstack.com"
 INDEXNOW_KEY = "d4d4b1b5a10607ce50fd9056053ff104"
+VERIFY = {"google5c8034f5c559d4ab.html": "google-site-verification: google5c8034f5c559d4ab.html"}
 PAGES = []  # every path written by write(), for the sitemap
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
@@ -584,6 +585,9 @@ def sitemap(ps):
         f.write(f"User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: {ORIGIN}/sitemap.xml\n")
     with open(os.path.join(HERE, INDEXNOW_KEY + ".txt"), "w") as f:
         f.write(INDEXNOW_KEY)
+    for name, text in VERIFY.items():  # search engine ownership files; removing one drops the verification
+        with open(os.path.join(HERE, name), "w") as f:
+            f.write(text)
     print(f"sitemap: {len(paths)} urls")
 
 
