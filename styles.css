@@ -499,3 +499,27 @@ body.sub main>section.aineko:first-of-type{padding-top:40px}
 .founder .who{margin-top:18px;color:var(--muted-l)}
 @keyframes ring{0%{box-shadow:0 0 0 0 rgba(47,191,113,.55)}100%{box-shadow:0 0 0 26px rgba(47,191,113,0)}}
 @media(max-width:640px){.founder{padding-top:72px}.player .play i{width:66px;height:66px}.player .play i:after{left:26px;top:20px;border-width:13px 0 13px 20px}.player{margin-top:28px;border-radius:6px}}
+
+/* blog */
+.post{background:var(--paper);padding:88px var(--gutter) 120px}
+.post-in{max-width:760px;margin:0 auto}
+.post .cover{margin:0}.post .cover img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:8px}
+.post figcaption{margin-top:12px;color:var(--muted-l);font-size:11px}
+.post .by{margin-top:44px;color:var(--green)}
+.post p{font-size:18.5px;line-height:1.62;margin-top:24px}
+.post h2{font-weight:300;font-size:clamp(26px,3vw,36px);line-height:1.12;letter-spacing:-.02em;margin-top:72px}
+.post p a,.post li a{text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}
+.post blockquote{margin:14px 0 0;padding:4px 0 4px 22px;border-left:2px solid var(--green)}
+.post blockquote p{margin:0;font-family:var(--serif);font-size:21px;line-height:1.45}
+.post ul{margin:24px 0 0 20px;font-size:18.5px;line-height:1.62}
+.post .cta{margin-top:56px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 28px}
+.posts a{display:block;position:relative;padding-bottom:40px}
+.posts img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:6px}
+.posts .mono{display:block;margin-top:18px;color:var(--green)}
+.posts h3{margin-top:12px;font-size:23px;font-weight:300;line-height:1.2;letter-spacing:-.015em}
+.posts p{margin-top:10px;color:var(--muted-l);font-size:15.5px}
+.posts i{position:absolute;left:0;bottom:8px;font-style:normal;transition:transform .25s}
+.posts a:hover i{transform:translateX(6px)}
+@media(max-width:1020px){.posts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.posts{grid-template-columns:1fr}.post{padding:56px var(--gutter) 88px}.post h2{margin-top:56px}.post blockquote p{font-size:19px}}

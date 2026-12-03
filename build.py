@@ -4,7 +4,7 @@
 Reads each design's ontology/objects.json from the research repository and writes
 ontology/<industry>/index.html. Run again whenever a design is added:  python3 build.py
 """
-import html, json, os, sys
+import datetime, html, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESEARCH = os.environ.get("RESEARCH_DIR", os.path.expanduser("~/codeninja-research"))
@@ -50,7 +50,7 @@ def cap(s):
 
 
 NAV = [("aineko", "Aineko"), ("hyper-ontology", "Hyper Ontology"), ("agents", "Agents"), None,
-       ("developers", "Developers"), ("stack", "The Stack"), ("about", "About")]
+       ("developers", "Developers"), ("stack", "The Stack"), ("blog", "Blog"), ("about", "About")]
 
 
 def nav(active=""):
@@ -86,7 +86,7 @@ def footer(active=""):
     <div><p class="mono">Platform</p><a href="/aineko/">Aineko</a><a href="/hyper-ontology/">Hyper Ontology</a><a href="/agents/#pragma">Hyper Pragma</a><a href="/agents/#engram">Hyper Engram</a><a href="/developers/">Developers</a><a href="/stack/#sovereign">Sovereign by design</a></div>
     <div><p class="mono">Ontology for</p>{inds}</div>
     <div><p class="mono">The Stack</p><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
-    <div><p class="mono">Company</p><a href="/about/">About</a><a href="{SITE}/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
+    <div><p class="mono">Company</p><a href="/about/">About</a><a href="/blog/">Blog</a><a href="{SITE}/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
   </div>
   <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
 </footer>'''
@@ -259,7 +259,7 @@ HEAD = """<!doctype html>
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="https://pakistanstack.com{path}">
-<script>document.documentElement.className='js'</script>
+{extra}<script>document.documentElement.className='js'</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Geist+Mono:wght@400&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
@@ -363,12 +363,13 @@ def marquee(alt=False):
     return f'<section class="mq{" tintbg" if alt else ""}" aria-hidden="true">{rows}</section>'
 
 
-def write(path, title, desc, body, active="", cls="sub", graph=False):
+def write(path, title, desc, body, active="", cls="sub", graph=False, head=""):
     out = os.path.join(HERE, path.strip("/"))
     os.makedirs(out, exist_ok=True)
+    PAGES.append(path)
     scripts = ('<script src="/graph-data.js"></script>\n<script src="/graph.js"></script>\n' if graph else "") + '<script src="/site.js"></script>'
     with open(os.path.join(out, "index.html"), "w") as f:
-        f.write(HEAD.format(title=e(title), desc=e(desc), path=path) + f'<body class="{cls}">\n'
+        f.write(HEAD.format(title=e(title), desc=e(desc), path=path, extra=head) + f'<body class="{cls}">\n'
                 + body[0] + nav(active) + '\n<main id="top">\n' + renumber(body[1]) + "\n</main>\n" + footer(active)
                 + "\n" + scripts + "\n</body>\n</html>\n")
 
@@ -395,8 +396,13 @@ def site():
     <p class="mono who" data-after>Muhammad Umar · Cofounder, Pakistan Stack</p>
   </div>
 </section>"""
+    newest = posts()[:3]
+    latest = (sec("From the blog", "One problem at a time, <em>solved in the open.</em>",
+                  "Each post takes one public problem at a Pakistani institution and shows the design that solves it.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/blog/">Read the blog</a></div>', sid="blog")
+              + post_cards(newest)) if newest else ""
     home = "\n\n".join([B["HERO"], marquee(), founder, B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
-                        B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True),
+                        B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True), latest,
                         B["INDUSTRIES"], cta])
     write("/", "Pakistan Stack | Transforming Pakistan's State Owned Enterprises with AI",
           "Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. "
@@ -449,6 +455,136 @@ def site():
                    "Our ambitious goal is to save $2 billion in automated decision making across Pakistan's state owned enterprises and government institutions.", cta=False),
               B["ABOUT"], cta])), "about")
     print("built home and 6 pages")
+    sitemap(blog(cta))
+
+
+# ------------------------------------------------------------------ blog, sitemap, robots
+ORIGIN = "https://pakistanstack.com"
+INDEXNOW_KEY = "d4d4b1b5a10607ce50fd9056053ff104"
+PAGES = []  # every path written by write(), for the sitemap
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December"]
+
+
+def nice_date(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{d} {MONTHS[m - 1]} {y}"
+
+
+def inline(t):
+    t = e(t)
+    t = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', t)
+    return re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", t)
+
+
+def md(text):
+    """A small Markdown reader for posts: headings, quoted lines, lists and paragraphs of one or two lines."""
+    out = []
+    for block in re.split(r"\n\s*\n", text.strip()):
+        lines = [l.rstrip() for l in block.splitlines() if l.strip()]
+        if not lines:
+            continue
+        if lines[0].startswith("## "):
+            out.append(f"<h2>{inline(lines[0][3:])}</h2>")
+        elif all(l.startswith("> ") for l in lines):
+            out.append("<blockquote><p>" + "<br>".join(inline(l[2:]) for l in lines) + "</p></blockquote>")
+        elif all(l.startswith("- ") for l in lines):
+            out.append("<ul>" + "".join(f"<li>{inline(l[2:])}</li>" for l in lines) + "</ul>")
+        else:
+            out.append("<p>" + "<br>".join(inline(l) for l in lines) + "</p>")
+    return "\n".join(out)
+
+
+def posts():
+    """Posts are data: src/posts/<slug>.md, front matter of key: value lines, then a Markdown body. Newest first."""
+    d = os.path.join(HERE, "src", "posts")
+    out = []
+    for name in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if not name.endswith(".md"):
+            continue
+        raw = open(os.path.join(d, name)).read()
+        _, fm, body = raw.split("---\n", 2)
+        meta = dict(l.split(": ", 1) for l in fm.strip().splitlines() if ": " in l)
+        meta["slug"], meta["body"], meta["file"] = name[:-3], body.strip(), os.path.join("src", "posts", name)
+        out.append(meta)
+    return sorted(out, key=lambda m: m["date"], reverse=True)
+
+
+def post_cards(items):
+    return '<section class="wide"><div class="posts">' + "".join(
+        f'<a href="/blog/{m["slug"]}/" data-rise><img src="{e(m["cover_photo"])}" alt="{e(m["cover_alt"])}" loading="lazy" width="1600" height="900">'
+        f'<span class="mono">{e(nice_date(m["date"]))} · {e(m["institution"])}</span><h3>{e(m["title"])}</h3>'
+        f'<p>{e(m["description"])}</p><i>→</i></a>' for m in items) + "</div></section>"
+
+
+def blog(cta):
+    ps = posts()
+    for m in ps:
+        url = f'{ORIGIN}/blog/{m["slug"]}/'
+        img = ORIGIN + m["cover_photo"]
+        ld = {"@context": "https://schema.org", "@type": "Article", "headline": m["title"], "description": m["description"],
+              "datePublished": m["date"], "dateModified": m["date"], "image": [img], "mainEntityOfPage": url,
+              "author": {"@type": "Person", "name": "Muhammad Umar"},
+              "publisher": {"@type": "Organization", "name": "Pakistan Stack", "url": ORIGIN,
+                            "logo": {"@type": "ImageObject", "url": ORIGIN + "/brand/logo.png"}}}
+        head = (f'<meta property="og:type" content="article">\n<meta property="og:title" content="{e(m["title"])}">\n'
+                f'<meta property="og:description" content="{e(m["description"])}">\n<meta property="og:url" content="{url}">\n'
+                f'<meta property="og:image" content="{img}">\n<meta name="twitter:card" content="summary_large_image">\n'
+                f'<meta name="author" content="Muhammad Umar">\n'
+                f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
+        links = f'<a class="btn dark" href="{e(m["architecture_url"])}">Read the reference design</a>'
+        if m.get("ontology_url"):
+            links += f'<a class="btn out" href="{e(m["ontology_url"])}">Open the ontology</a>'
+        body = "\n\n".join([
+            hero(f'Blog · {e(m["institution"])}', e(m["title"]), e(m["subtitle"]), cta=False),
+            f"""<section class="post">
+  <article class="post-in">
+    <figure class="cover"><img src="{e(m["cover_photo"])}" alt="{e(m["cover_alt"])}" width="1600" height="900">
+      <figcaption class="mono">{e(m["cover_credit"])}</figcaption></figure>
+    <p class="mono by">{e(nice_date(m["date"]))} · Muhammad Umar · Cofounder, Pakistan Stack</p>
+{md(m["body"])}
+    <div class="cta">{links}</div>
+  </article>
+</section>""", cta])
+        write(f'/blog/{m["slug"]}/', f'{m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)
+        with open(os.path.join(HERE, "blog", m["slug"], "index.md"), "w") as f:
+            f.write(f'# {m["title"]}\n\n{m["subtitle"]}\n\n{nice_date(m["date"])} · Muhammad Umar · Cofounder, Pakistan Stack\n\n'
+                    f'Canonical: {url}\n\n{m["body"]}\n')
+    index = "\n\n".join([
+        hero("Blog", "One problem at a time, solved in the open.",
+             "Each post takes one public problem at a Pakistani institution and shows the design that solves it.", cta=False),
+        post_cards(ps), cta])
+    write("/blog/", "Blog | AI for Pakistan's State Owned Enterprises | Pakistan Stack",
+          "One public problem at a Pakistani institution in every post, and the AI design that solves it. "
+          "Our ambitious goal is to save $2 billion.", ("", index), "blog")
+    print(f"built blog index and {len(ps)} posts")
+    return ps
+
+
+def lastmod(*files):
+    """The newest commit date among the files that feed a page; today when a file is not committed yet."""
+    days = []
+    for f in files:
+        r = subprocess.run(["git", "log", "-1", "--format=%cs", "--", f], cwd=HERE, capture_output=True, text=True)
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", f], cwd=HERE, capture_output=True, text=True).stdout.strip()
+        days.append(datetime.date.today().isoformat() if dirty or not r.stdout.strip() else r.stdout.strip())
+    return max(days)
+
+
+def sitemap(ps):
+    base = lastmod("build.py", os.path.join("src", "sections.tpl"))
+    by_slug = {f'/blog/{m["slug"]}/': m["file"] for m in ps}
+    paths = PAGES + [f"/ontology/{slug}/" for slug, _, _, _ in INDUSTRIES]
+    rows = "".join(f"<url><loc>{ORIGIN}{p}</loc><lastmod>{lastmod(by_slug[p]) if p in by_slug else base}</lastmod></url>\n"
+                   for p in paths)
+    with open(os.path.join(HERE, "sitemap.xml"), "w") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                + rows + "</urlset>\n")
+    with open(os.path.join(HERE, "robots.txt"), "w") as f:
+        f.write(f"User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: {ORIGIN}/sitemap.xml\n")
+    with open(os.path.join(HERE, INDEXNOW_KEY + ".txt"), "w") as f:
+        f.write(INDEXNOW_KEY)
+    print(f"sitemap: {len(paths)} urls")
 
 
 def main():
