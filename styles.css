@@ -506,6 +506,7 @@ body.sub main>section.aineko:first-of-type{padding-top:40px}
 .post .cover{margin:0}.post .cover img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:8px}
 .post figcaption{margin-top:12px;color:var(--muted-l);font-size:11px}
 .post .by{margin-top:44px;color:var(--green)}
+.post .more{margin-top:40px;color:var(--muted-l);font-size:12px;line-height:1.9}.post .more a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .post p{font-size:18.5px;line-height:1.62;margin-top:24px}
 .post h2{font-weight:300;font-size:clamp(26px,3vw,36px);line-height:1.12;letter-spacing:-.02em;margin-top:72px}
 .post p a,.post li a{text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}

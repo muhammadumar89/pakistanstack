@@ -270,6 +270,11 @@ HEAD = """<!doctype html>
 
 TITLES = {}  # path -> (title, description), for llms.txt
 OG_IMAGE = "https://pakistanstack.com/brand/og.png"
+# Google Analytics 4, the pakistanstack.com property's own tag (created 4 Dec 2026). Never the codeatoms.ai id.
+GA_ID = "G-63N7ZPZX65"
+GA = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+      "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
+      f"gtag('js',new Date());gtag('config','{GA_ID}')</script>\n")
 ORG = {"@type": "Organization", "@id": "https://pakistanstack.com/#org", "name": "Pakistan Stack",
        "url": "https://pakistanstack.com/", "logo": "https://pakistanstack.com/brand/logo.png",
        "description": "Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI.",
@@ -309,7 +314,7 @@ def meta_tags(path, title, desc, image=OG_IMAGE, kind="website"):
         out += ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
         if path == "/about/":
             out += ld(dict({"@context": "https://schema.org"}, **ORG))
-    return out
+    return out + GA
 
 # where each old one page anchor now lives
 ANCHORS = {"top": "/", "aineko": "/aineko/", "hyper": "/hyper-ontology/", "agents": "/agents/",
@@ -414,6 +419,8 @@ def write(path, title, desc, body, active="", cls="sub", graph=False, head=""):
     TITLES[path] = (title, desc)
     if 'property="og:title"' not in head:
         head = meta_tags(path, title, desc) + head
+    else:
+        head += GA
     scripts = ('<script src="/graph-data.js"></script>\n<script src="/graph.js"></script>\n' if graph else "") + '<script src="/site.js"></script>'
     with open(os.path.join(out, "index.html"), "w") as f:
         f.write(HEAD.format(title=e(title), desc=e(desc), path=path, extra=head) + f'<body class="{cls}">\n'
@@ -665,6 +672,7 @@ def blog(cta):
     <p class="mono by">{e(nice_date(m["date"]))} · Muhammad Umar · Cofounder, Pakistan Stack</p>
 {md(m["body"])}
     <div class="cta">{links}</div>
+    <p class="mono more">More from Pakistan Stack: <a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a></p>
   </article>
 </section>""", cta])
         write(f'/blog/{m["slug"]}/', f'{m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)

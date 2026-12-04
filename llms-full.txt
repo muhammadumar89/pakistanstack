@@ -3303,6 +3303,8 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan 
+
 Start here 
 
 ## Bring one operation and one team. Ship your first ontology. 
@@ -3400,6 +3402,8 @@ This piece is written from public reports and that open design.
 This is one problem in one industry. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
 
 Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
+
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan 
 
 Start here 
 
