@@ -584,7 +584,8 @@ def site():
 # ------------------------------------------------------------------ blog, sitemap, robots
 ORIGIN = "https://pakistanstack.com"
 INDEXNOW_KEY = "d4d4b1b5a10607ce50fd9056053ff104"
-VERIFY = {"google5c8034f5c559d4ab.html": "google-site-verification: google5c8034f5c559d4ab.html"}
+VERIFY = {"google5c8034f5c559d4ab.html": "google-site-verification: google5c8034f5c559d4ab.html",
+          "BingSiteAuth.xml": '<?xml version="1.0"?>\n<users>\n\t<user>46BBC66EF7F3D4373C1B99162097366F</user>\n</users>\n'}
 PAGES = []  # every path written by write(), for the sitemap
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
