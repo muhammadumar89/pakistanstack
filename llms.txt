@@ -4,7 +4,7 @@
 
 ## Pages
 
-- [Pakistan Stack](https://pakistanstack.com/index.md): Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. Our ambitious goal is to save $2 billion in automated decision making.
+- [Pakistan Stack](https://pakistanstack.com/index.md): Pakistan Stack transforms Pakistan's state owned enterprises and government with AI. Our ambitious goal is to save $2 billion in automated decision making.
 - [About](https://pakistanstack.com/about/index.md): Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI.
 - [Agents](https://pakistanstack.com/agents/index.md): Hyper Pragma runs agents on your ontology. Hyper Engram remembers what they learn.
 - [AI for Government in Pakistan](https://pakistanstack.com/ai-for-government/index.md): AI for government in Pakistan: an ontology of each institution's own work and agents that run on it, inside its own walls.
@@ -21,6 +21,7 @@
 - [Ontology for Power and Utilities in Pakistan](https://pakistanstack.com/ontology/power-and-utilities/index.md): An ontology for power and utilities in Pakistan. The network and the plant in one picture, from the grid station down to the meter.
 - [Ontology for Steel and Fertilizer in Pakistan](https://pakistanstack.com/ontology/steel-and-fertilizer/index.md): An ontology for steel and fertilizer in Pakistan. Heavy process plants, from the historian tag to the weighbridge.
 - [Blog](https://pakistanstack.com/blog/index.md): One public problem at a Pakistani institution in every post, and the AI design that solves it. Our ambitious goal is to save $2 billion.
+- [Find the leak, not the street: AI for gas distribution losses in Pakistan](https://pakistanstack.com/blog/gas-distribution-loss-pakistan/index.md): SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day.
 - [Find the loss, not the village: AI for power distribution losses in Pakistan](https://pakistanstack.com/blog/power-distribution-loss-pakistan/index.md): Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit.
 
 ## Contact

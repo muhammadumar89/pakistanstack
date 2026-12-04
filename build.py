@@ -452,7 +452,7 @@ def site():
                         B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True), latest,
                         B["INDUSTRIES"], cta])
     write("/", "Pakistan Stack | Transforming Pakistan's State Owned Enterprises with AI",
-          "Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. "
+          "Pakistan Stack transforms Pakistan's state owned enterprises and government with AI. "
           "Our ambitious goal is to save $2 billion in automated decision making.", (announce, home), cls="", graph=True)
 
     write("/aineko/", "Aineko | The AI Coding Agent for Enterprise Ontologies",
