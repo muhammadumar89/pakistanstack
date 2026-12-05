@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. 4 December 2026 · Gas distribution 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. 5 December 2026 · Mining 
+
+### Read the hoist before the shift: AI for mine safety in Pakistan 
+
+A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. → 4 December 2026 · Gas distribution 
 
 ### Find the leak, not the street: AI for gas distribution losses in Pakistan 
 

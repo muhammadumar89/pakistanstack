@@ -22,6 +22,7 @@
 - [Ontology for Steel and Fertilizer in Pakistan](https://pakistanstack.com/ontology/steel-and-fertilizer/index.md): An ontology for steel and fertilizer in Pakistan. Heavy process plants, from the historian tag to the weighbridge.
 - [Blog](https://pakistanstack.com/blog/index.md): One public problem at a Pakistani institution in every post, and the AI design that solves it. Our ambitious goal is to save $2 billion.
 - [Find the leak, not the street: AI for gas distribution losses in Pakistan](https://pakistanstack.com/blog/gas-distribution-loss-pakistan/index.md): SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day.
+- [Read the hoist before the shift: AI for mine safety in Pakistan](https://pakistanstack.com/blog/mine-hoist-safety-pakistan/index.md): A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift.
 - [Find the loss, not the village: AI for power distribution losses in Pakistan](https://pakistanstack.com/blog/power-distribution-loss-pakistan/index.md): Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit.
 
 ## Contact
