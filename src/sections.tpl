@@ -29,7 +29,7 @@
     <a href="#vision">The Stack</a>
     <a href="#about">About</a>
   </nav>
-  <a class="btn white" href="https://codeatoms.ai/contact/">Talk to us</a>
+  <a class="btn white" href="/contact/">Talk to us</a>
   <button class="burger" type="button" aria-label="Menu" aria-controls="links"><i></i><i></i></button>
 </header>
 
@@ -45,7 +45,7 @@
     <p class="sub" data-after>Our ambitious goal is to save $2 billion in automated decision making.</p>
     <p class="mono tagline" data-after>Sovereign models. Deployed inside your walls.</p>
     <div class="cta center" data-after>
-      <a class="btn white" href="https://codeatoms.ai/contact/">Request a trial</a>
+      <a class="btn white" href="/contact/">Request a trial</a>
       <a class="btn line" href="#aineko">See Aineko work</a>
     </div>
   </div>
@@ -398,7 +398,7 @@ return order.update(
       <div data-rise><p class="mono">Repository</p><h3>Own it</h3><p>Ontology as Code in your own repository. Branch it, review it and release it like everything else.</p></div>
       <div data-rise><p class="mono">Gateway</p><h3>Put agents on it</h3><p>A governed gateway lets coding agents read the ontology and act through it, under the same rules as people.</p></div>
     </div>
-    <div class="cta" data-after><a class="btn dark" href="https://codeatoms.ai/contact/">Request a trial</a><a class="btn out" href="#aineko">See Aineko work</a></div>
+    <div class="cta" data-after><a class="btn dark" href="/contact/">Request a trial</a><a class="btn out" href="#aineko">See Aineko work</a></div>
   </div>
 </section>
 
@@ -496,7 +496,7 @@ return order.update(
     <h2 data-type>Bring one operation and one team. Ship your first ontology.</h2>
     <p class="filmlead" data-after>Start with a guided trial on your own data, inside your own walls.</p>
     <div class="cta" data-after>
-      <a class="btn white" href="https://codeatoms.ai/contact/">Request a trial</a>
+      <a class="btn white" href="/contact/">Request a trial</a>
       <a class="btn line" href="#aineko">See Aineko work</a>
     </div>
   </div>
@@ -513,7 +513,7 @@ return order.update(
     <div><p class="mono">Platform</p><a href="#aineko">Aineko</a><a href="#hyper">Hyper Ontology</a><a href="#agents">Hyper Pragma</a><a href="#agents">Hyper Engram</a><a href="#developers">Developers</a><a href="#sovereign">Sovereign by design</a></div>
     <div><p class="mono">Ontology for</p><a href="/ontology/oil-and-gas/">Oil and Gas</a><a href="/ontology/power-and-utilities/">Power and Utilities</a><a href="/ontology/agriculture-and-water/">Agriculture and Water</a><a href="/ontology/mining/">Mining</a><a href="/ontology/steel-and-fertilizer/">Steel and Fertilizer</a><a href="/ontology/automotive-and-manufacturing/">Automotive and Manufacturing</a></div>
     <div><p class="mono">The Stack</p><a href="#idea">The idea</a><a href="#pov">Point of view</a><a href="#vision">The four layers</a></div>
-    <div><p class="mono">Company</p><a href="#about">About</a><a href="https://codeatoms.ai/contact/">Contact</a><a href="https://codeatoms.ai">CodeNinja Atoms</a></div>
+    <div><p class="mono">Company</p><a href="#about">About</a><a href="/contact/">Contact</a><a href="https://codeatoms.ai">CodeNinja Atoms</a></div>
   </div>
   <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
 </footer>

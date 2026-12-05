@@ -10,6 +10,7 @@
 - [AI for Government in Pakistan](https://pakistanstack.com/ai-for-government/index.md): AI for government in Pakistan: an ontology of each institution's own work and agents that run on it, inside its own walls.
 - [AI for State Owned Enterprises in Pakistan](https://pakistanstack.com/ai-for-state-owned-enterprises/index.md): AI for Pakistan's state owned enterprises: an ontology and agents inside each enterprise. Our ambitious goal is to save $2 billion.
 - [Aineko](https://pakistanstack.com/aineko/index.md): Aineko turns a description of your operation into a governed ontology and a working application.
+- [Request a Trial](https://pakistanstack.com/contact/index.md): Request a trial of Pakistan Stack for a state owned enterprise or government institution. One short form, read by a person, answered by email.
 - [Developers](https://pakistanstack.com/developers/index.md): The studio, the repository and the gateway your engineers use to build ontologies in house.
 - [Enterprise Ontology for Pakistan](https://pakistanstack.com/hyper-ontology/index.md): Hyper Ontology is the enterprise ontology for Pakistani institutions: semantics, kinetics, applications and agents. Ontology as Code.
 - [Sovereign AI in Pakistan](https://pakistanstack.com/sovereign-ai/index.md): Sovereign AI for Pakistan: open weight models, your own hardware, your own ontology and memory, running inside the country.
@@ -27,4 +28,4 @@
 
 ## Contact
 
-- [Talk to us](https://codeatoms.ai/contact/)
+- [Talk to us](https://pakistanstack.com/contact/)

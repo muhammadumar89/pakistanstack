@@ -9,6 +9,7 @@ import datetime, html, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESEARCH = os.environ.get("RESEARCH_DIR", os.path.expanduser("~/codeninja-research"))
 SITE = "https://codeatoms.ai"
+CONTACT_API = "https://lcll5vyvjrrxp36bihshi3bqoy0sccmd.lambda-url.us-east-1.on.aws/"  # the CodeNinja Atoms contact backend; pakistanstack.com added to its allowed origins 5 Dec 2026
 
 INDUSTRIES = [
     ("oil-and-gas", "Oil and Gas",
@@ -68,9 +69,9 @@ def nav(active=""):
     return f'''<header class="nav" id="nav">
   <a class="logo" href="/" aria-label="Pakistan Stack">{MARK}<span>PAKISTAN <b>Stack</b></span></a>
   <nav class="links" id="links">
-{links}    <a class="m-only" href="{SITE}/contact/">Talk to us</a>
+{links}    <a class="m-only" href="/contact/">Talk to us</a>
   </nav>
-  <a class="btn white" href="{SITE}/contact/">Talk to us</a>
+  <a class="btn white" href="/contact/">Talk to us</a>
   <button class="burger" type="button" aria-label="Menu" aria-controls="links"><i></i><i></i></button>
 </header>'''
 
@@ -86,7 +87,7 @@ def footer(active=""):
     <div><p class="mono">Platform</p><a href="/aineko/">Aineko</a><a href="/hyper-ontology/">Hyper Ontology</a><a href="/agents/#pragma">Hyper Pragma</a><a href="/agents/#engram">Hyper Engram</a><a href="/developers/">Developers</a><a href="/stack/#sovereign">Sovereign by design</a></div>
     <div><p class="mono">Ontology for</p>{inds}</div>
     <div><p class="mono">The Stack</p><a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a><a href="/ai-for-government/">AI for government</a><a href="/sovereign-ai/">Sovereign AI in Pakistan</a><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
-    <div><p class="mono">Company</p><a href="/about/">About</a><a href="/blog/">Blog</a><a href="{SITE}/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
+    <div><p class="mono">Company</p><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
   </div>
   <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
 </footer>'''
@@ -171,7 +172,7 @@ def page(slug, name, line, designs):
     <h1 data-type>{e(name)}</h1>
     <p class="filmlead" data-after>{e(line)}</p>
     <div class="cta" data-after>
-      <a class="btn white" href="{SITE}/contact/">Request a trial</a>
+      <a class="btn white" href="/contact/">Request a trial</a>
       <a class="btn line" href="/aineko/">See Aineko work</a>
     </div>
   </div>
@@ -211,7 +212,7 @@ def page(slug, name, line, designs):
     <p class="mono">Start here</p>
     <h2 data-type>Build your {e(name.lower())} ontology in house.</h2>
     <div class="cta" data-after>
-      <a class="btn white" href="{SITE}/contact/">Request a trial</a>
+      <a class="btn white" href="/contact/">Request a trial</a>
       <a class="btn line" href="/aineko/">See Aineko work</a>
     </div>
   </div>
@@ -348,7 +349,7 @@ def renumber(htm):
 
 
 def hero(kicker, title, lead, cta=True):
-    btn = (f'<div class="cta" data-after><a class="btn white" href="{SITE}/contact/">Request a trial</a>'
+    btn = (f'<div class="cta" data-after><a class="btn white" href="/contact/">Request a trial</a>'
            f'<a class="btn line" href="/aineko/">See Aineko work</a></div>') if cta else ""
     return f"""<section class="film short pagehero">
   <div class="plate" aria-hidden="true"></div>
@@ -508,6 +509,38 @@ def site():
               hero("About", "Transforming Pakistan with AI.",
                    "Our ambitious goal is to save $2 billion in automated decision making across Pakistan's state owned enterprises and government institutions.", cta=False),
               B["ABOUT"], cta])), "about")
+
+    # ---- the trial form: posts to the CodeNinja Atoms contact backend, marked as Pakistan Stack with the page it came from
+    form = """<form class="trial" id="trial-form" novalidate>
+<label>Name<input name="fullname" required autocomplete="name"></label>
+<label>Work email<input name="email" type="email" required autocomplete="email"></label>
+<label>Institution<input name="org" required autocomplete="organization"></label>
+<label>Your role<input name="role" autocomplete="organization-title"></label>
+<label class="full">Which operation would you like to start with?<textarea name="message" required rows="5"></textarea></label>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="status" role="status" aria-live="polite"></p>
+<button class="btn dark" type="submit" data-label="Send request">Send request</button>
+<p class="note">A person reads every request and replies by email. Nothing is published.</p>
+</form>
+<script>
+(function(){var f=document.getElementById('trial-form');if(!f)return;var t0=Date.now(),s=f.querySelector('.status'),b=f.querySelector('button');
+var from='';try{var r=document.referrer?new URL(document.referrer):null;if(r&&r.hostname.indexOf('pakistanstack.com')>-1)from=r.pathname}catch(x){}
+f.addEventListener('submit',function(e){e.preventDefault();
+var d={name:f.fullname.value,email:f.email.value,company:f.org.value,role:f.role.value,message:'[Pakistan Stack] '+f.message.value+(from?' (from page '+from+')':''),website:f.website.value,elapsed:Date.now()-t0,page:location.origin+location.pathname+(from?' from '+from:'')};
+b.disabled=true;b.textContent='Sending';s.textContent='';
+fetch('""" + CONTACT_API + """',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){
+if(j.ok){try{if(window.gtag)gtag('event','generate_lead',{form_id:'trial-form',page_path:from||location.pathname})}catch(x){}
+var w=document.createElement('div');w.className='sent';var h=document.createElement('h3');h.textContent='Thank you. Your request is with the Pakistan Stack team.';var p=document.createElement('p');p.textContent='We will reply by email to '+d.email+'.';w.appendChild(h);w.appendChild(p);f.replaceWith(w);return}
+s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=false;b.textContent=b.dataset.label})
+.catch(function(){s.textContent='We could not send your request. Please try again in a moment.';b.disabled=false;b.textContent=b.dataset.label})});})();
+</script>"""
+    write("/contact/", "Request a Trial | Talk to Pakistan Stack",
+          "Request a trial of Pakistan Stack for a state owned enterprise or government institution. One short form, read by a person, answered by email.",
+          ("", "\n\n".join([
+              hero("Request a trial", "Start with one operation.",
+                   "Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial.", cta=False),
+              sec("Talk to us", "One short form. <em>A person reads it.</em>",
+                  "Our ambitious goal is to save $2 billion in automated decision making, one institution at a time.", extra=form, sid="form")])))
 
     # ---- one owning page per locked search term
     FIN = "https://www.finance.gov.pk/publications/FY_2026_SOE_Biannual_Report%20_6%20Months.pdf"
@@ -777,7 +810,7 @@ def llms():
             with open(os.path.join(HERE, p.strip("/"), "index.md"), "w") as f:
                 f.write(f"Canonical: {ORIGIN}{p}\n\n{body}\n")
         full += ["", "---", "", f"Source: {ORIGIN}{p}", "", body]
-    lines += ["", "## Contact", "", "- [Talk to us](https://codeatoms.ai/contact/)", ""]
+    lines += ["", "## Contact", "", "- [Talk to us](https://pakistanstack.com/contact/)", ""]
     with open(os.path.join(HERE, "llms.txt"), "w") as f:
         f.write("\n".join(lines))
     with open(os.path.join(HERE, "llms-full.txt"), "w") as f:

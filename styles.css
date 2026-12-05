@@ -524,3 +524,15 @@ body.sub main>section.aineko:first-of-type{padding-top:40px}
 .posts a:hover i{transform:translateX(6px)}
 @media(max-width:1020px){.posts{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.posts{grid-template-columns:1fr}.post{padding:56px var(--gutter) 88px}.post h2{margin-top:56px}.post blockquote p{font-size:19px}}
+
+.trial{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px;max-width:720px;margin-top:40px}
+.trial label{display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted-l)}
+.trial label.full,.trial .status,.trial .note,.trial button{grid-column:1/-1}
+.trial input,.trial textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--rule-l);padding:13px 14px;border-radius:0;min-height:48px}
+.trial input:focus,.trial textarea:focus{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
+.trial .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.trial button{justify-self:start;font:inherit;font-size:15px;padding:14px 22px;cursor:pointer;min-height:48px}
+.trial button[disabled]{opacity:.6;cursor:default}
+.trial .status{color:#a4321f;font-size:15px;min-height:1px}.trial .note{font-size:14px;color:var(--muted-l)}
+.sent{margin-top:40px;max-width:720px;border-top:1px solid var(--rule-l);padding-top:24px}.sent h3{font-weight:300;font-size:26px}.sent p{margin-top:10px;color:var(--muted-l)}
+@media(max-width:640px){.trial{grid-template-columns:1fr}}
