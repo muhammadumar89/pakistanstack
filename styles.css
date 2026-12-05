@@ -536,3 +536,4 @@ body.sub main>section.aineko:first-of-type{padding-top:40px}
 .trial .status{color:#a4321f;font-size:15px;min-height:1px}.trial .note{font-size:14px;color:var(--muted-l)}
 .sent{margin-top:40px;max-width:720px;border-top:1px solid var(--rule-l);padding-top:24px}.sent h3{font-weight:300;font-size:26px}.sent p{margin-top:10px;color:var(--muted-l)}
 @media(max-width:640px){.trial{grid-template-columns:1fr}}
+.faq{margin-top:40px;max-width:62ch}.faq h3{font-weight:400;font-size:20px;margin-top:32px}.faq p{margin-top:10px;color:var(--muted-l);font-size:17px;line-height:1.55}

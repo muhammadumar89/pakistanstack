@@ -278,13 +278,40 @@ GA = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}">
       f"gtag('js',new Date());gtag('config','{GA_ID}')</script>\n")
 ORG = {"@type": "Organization", "@id": "https://pakistanstack.com/#org", "name": "Pakistan Stack",
        "url": "https://pakistanstack.com/", "logo": "https://pakistanstack.com/brand/logo.png",
-       "description": "Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI.",
+       "description": "Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions with AI.",
        "sameAs": ["https://www.linkedin.com/showcase/pakistanstack", "https://codeatoms.ai"],
        "parentOrganization": {"@type": "Organization", "name": "CodeNinja", "url": "https://codeatoms.ai"}}
 
 
 def ld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>\n"
+
+
+# Plain answers to the questions people and AI engines ask about the name (5 Dec 2026). State what we are.
+FAQ = [
+    ("What is Pakistan Stack?",
+     "Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. "
+     "It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. "
+     "Our ambitious goal is to save $2 billion in automated decision making."),
+    ("Who is building Pakistan Stack?",
+     "Pakistan Stack is a CodeNinja Atoms product. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. "
+     "Its home is pakistanstack.com."),
+    ("How does Pakistan Stack use AI in state owned enterprises?",
+     "It builds one governed model of the enterprise: every asset, account, contract and approval. Agents on that model draft routine decisions, "
+     "and a named officer approves each one. The system runs on open weight models and hardware the enterprise owns, inside Pakistan."),
+    ("What does Pakistan Stack include?",
+     "Four layers: sovereign open weight models, Hyper Ontology, Hyper Pragma for agents and Hyper Engram for memory. "
+     "It publishes open reference designs and ontologies for Pakistani industry, from power and gas to mining, agriculture and manufacturing."),
+]
+
+
+def faq_section():
+    rest = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in FAQ[1:])
+    return sec("In brief", "What is <em>Pakistan Stack?</em>", e(FAQ[0][1]), extra=f'<div class="faq" data-after>{rest}</div>', sid="what")
+
+
+FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
 
 
 def meta_tags(path, title, desc, image=OG_IMAGE, kind="website"):
@@ -315,6 +342,7 @@ def meta_tags(path, title, desc, image=OG_IMAGE, kind="website"):
         out += ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
         if path == "/about/":
             out += ld(dict({"@context": "https://schema.org"}, **ORG))
+            out += ld(FAQ_LD)
     return out + GA
 
 # where each old one page anchor now lives
@@ -508,7 +536,7 @@ def site():
           ("", "\n\n".join([
               hero("About", "Transforming Pakistan with AI.",
                    "Our ambitious goal is to save $2 billion in automated decision making across Pakistan's state owned enterprises and government institutions.", cta=False),
-              B["ABOUT"], cta])), "about")
+              faq_section(), B["ABOUT"], cta])), "about")
 
     # ---- the trial form: posts to the CodeNinja Atoms contact backend, marked as Pakistan Stack with the page it came from
     form = """<form class="trial" id="trial-form" novalidate>
@@ -800,8 +828,13 @@ def llms():
     lines = ["# Pakistan Stack", "",
              "> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. "
              "Our ambitious goal is to save $2 billion in automated decision making. Pakistan Stack is a CodeNinja Atoms product.",
-             "", "## Pages", ""]
+             ""]
+    for q, a in FAQ:
+        lines += [f"## {q}", "", a, ""]
+    lines += ["## Pages", ""]
     full = ["# Pakistan Stack", "", lines[2], ""]
+    for q, a in FAQ:
+        full += [f"## {q}", "", a, ""]
     for p in order:
         title, desc = TITLES[p]
         lines.append(f"- [{title.split(' | ')[0]}]({ORIGIN}{p}index.md): {desc}")
