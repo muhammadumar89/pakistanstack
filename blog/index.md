@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. 5 December 2026 · Mining 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. 6 December 2026 · Canal irrigation 
+
+### Find the weak reach first: AI for canal irrigation in Pakistan 
+
+The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. → 5 December 2026 · Mining 
 
 ### Read the hoist before the shift: AI for mine safety in Pakistan 
 

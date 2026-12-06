@@ -162,7 +162,11 @@ An imported platform arrives with its own idea of an order, a customer and a shi
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Read the blog 5 December 2026 · Mining 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Read the blog 6 December 2026 · Canal irrigation 
+
+### Find the weak reach first: AI for canal irrigation in Pakistan 
+
+The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. → 5 December 2026 · Mining 
 
 ### Read the hoist before the shift: AI for mine safety in Pakistan 
 
@@ -170,11 +174,7 @@ A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine 
 
 ### Find the leak, not the street: AI for gas distribution losses in Pakistan 
 
-SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. → 3 December 2026 · Power distribution 
-
-### Find the loss, not the village: AI for power distribution losses in Pakistan 
-
-Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. → 
+SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. → 
 
 §05 · Ontologies by industry 
 
