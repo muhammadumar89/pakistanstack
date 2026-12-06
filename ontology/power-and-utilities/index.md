@@ -390,7 +390,7 @@ Source: The DCS
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. The geographic information system of the network The energy audit records per feeder and transformer The customer information and billing system The meter data management system The meter reading and inspection app The theft case register The DCS Hyper Ontology Document Management System §04 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, power and utilities records stay with the operator, in Pakistan. These are the sources the designs above read from. The geographic information system of the network The energy audit records per feeder and transformer The customer information and billing system The meter data management system The meter reading and inspection app The theft case register The DCS Hyper Ontology Document Management System §04 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -406,4 +406,6 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your power and utilities ontology in house. Request a trial See Aineko work
+## Build your power and utilities ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about power and utilities stays with the operator, in Pakistan. Request a trial See Aineko work

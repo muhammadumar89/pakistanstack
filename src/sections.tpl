@@ -50,7 +50,28 @@
     </div>
   </div>
   <p class="hint mono" id="cghint">Hover the graph · every point is an ontology object</p>
-  <a class="scroll mono" href="#idea">Scroll to explore<span>↓</span></a>
+  <a class="scroll mono" href="#sovereignty">Scroll to explore<span>↓</span></a>
+</section>
+
+<!-- SOVEREIGNTY -->
+<section class="sec" id="sovereignty">
+  <div class="lab mono"><b>§00</b> Sovereignty <i></i></div>
+  <div class="body">
+    <h2 class="h" data-type>Pakistan's institutions should own <em>the AI that runs them.</em></h2>
+    <p class="lead" data-after>Sovereignty in AI means the country holds every part of the system that decides for it. The models, the hardware, the records, the rules and the learning stay with the institution, inside Pakistan and under Pakistani law. Pakistan Stack is built so that each part is owned here.</p>
+  </div>
+</section>
+<section class="found" style="padding-top:64px">
+  <p class="mono">What sovereignty means for Pakistan</p>
+  <div class="cards3">
+    <article data-rise><p class="mono"><span>01</span> Hold</p><h3>Models, compute and data, inside Pakistan</h3><p>Open weight models the institution holds and can inspect, served from hardware it owns, on premises or air gapped. The system is built so that its records stay inside its walls, under Pakistani law.</p></article>
+    <article data-rise><p class="mono"><span>02</span> Govern</p><h3>Meaning and decisions, written by the institution</h3><p>The ontology is the institution written down as code it owns. Agents act on rules the institution wrote. A named officer approves each consequential action, and every action is on the record.</p></article>
+    <article data-rise><p class="mono"><span>03</span> Keep</p><h3>Learning, talent and continuity, kept in the country</h3><p>What the system learns stays with the institution and improves its own models. It is built with Pakistani engineers, who own it and can read all of it. There is no license to renew, and a better model drops in underneath.</p></article>
+  </div>
+  <div class="cta center" data-after>
+    <a class="btn dark" href="/sovereign-ai/">Sovereign AI for Pakistan</a>
+    <a class="btn out" href="#vision">The four sovereign layers</a>
+  </div>
 </section>
 
 <!-- AINEKO -->
@@ -58,7 +79,7 @@
   <div class="aineko-h">
     <p class="mono">Meet Aineko</p>
     <h2 class="h" data-type>Describe your operation. <em>Aineko builds the ontology.</em></h2>
-    <p class="lead" data-after>Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step.</p>
+    <p class="lead" data-after>Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. The code it writes belongs to the institution.</p>
   </div>
   <div class="window" id="studio" data-after-solo>
     <div class="win-bar">
@@ -151,7 +172,7 @@ return order.update(
 <section class="statement" id="idea">
   <p class="mono">The idea</p>
   <p class="big" data-type>What databases are to humans, <span class="soft">ontologies are to agents.</span></p>
-  <p class="lead" data-after>A database stores rows for people who already know what they mean. An ontology holds the meaning itself: the things your business runs on, how they connect and what may be done to them. Give an agent a database and it guesses. Give it an ontology and it resolves.</p>
+  <p class="lead" data-after>A database stores rows for people who already know what they mean. An ontology holds the meaning itself: the things your business runs on, how they connect and what may be done to them. Give an agent a database and it guesses. Give it an ontology and it resolves. An institution that owns its ontology owns the meaning its agents work from.</p>
   <div class="cta center" data-after>
     <a class="btn dark" href="#hyper">How it works</a>
     <a class="btn out" href="#pov">Our point of view</a>
@@ -173,7 +194,7 @@ return order.update(
   <div class="inner">
     <p class="mono">What changes · State owned enterprises and government institutions</p>
     <h2 data-type>Autonomy for every institution. Bureaucracy out of every decision.</h2>
-    <p class="lede" data-after>One governed picture of the operation. Agents decide what the rules already cover. People decide the rest.</p>
+    <p class="lede" data-after>One governed picture of the operation. Agents decide what the rules already cover. People decide the rest. By design, that picture stays inside the institution, inside Pakistan.</p>
     <div class="lanes" data-after aria-hidden="true">
       <div class="lane slow">
         <p class="mono">A decision today</p>
@@ -211,7 +232,7 @@ return order.update(
 <section class="found">
   <p class="mono">For enterprise engineering teams</p>
   <h2 class="h center" data-type>The foundation for your ontology factory.</h2>
-  <p class="lead center" data-after>Model, build, review and ship the software your operation runs on, with coding agents that work from your ontology.</p>
+  <p class="lead center" data-after>Model, build, review and ship the software your operation runs on, with coding agents that work from your ontology. The capacity to build it stays in Pakistan.</p>
   <div class="cards3">
     <article data-rise><p class="mono"><span>01</span> Control</p><h3>Sovereign, open weight intelligence</h3><p>Control where the system runs, how it learns and which models it uses. Nothing leaves your perimeter.</p></article>
     <article data-rise><p class="mono"><span>02</span> Governance</p><h3>Trusted, governed change</h3><p>Every action routes to a rule, a model or a person. Every change to the model is reviewed before it reaches the business.</p></article>
@@ -263,7 +284,7 @@ return order.update(
   <div class="lab mono"><b>§01</b> Hyper Ontology <i></i></div>
   <div class="body">
     <h2 class="h" data-type>Every enterprise already has a twin. It is scattered across a dozen systems and a hundred heads. <em>Hyper Ontology</em> writes it down once.</h2>
-    <p class="lead" data-after>Your team describes the business in its own words. Aineko writes it down as Ontology as Code: the meaning, the rules and the actions of your enterprise, held as code in your own repository. Every ontology is code, and every ontology carries its own application builder.</p>
+    <p class="lead" data-after>Your team describes the business in its own words. Aineko writes it down as Ontology as Code: the meaning, the rules and the actions of your enterprise, held as code in your own repository. It is the meaning of the institution, held as code it owns. Every ontology is code, and every ontology carries its own application builder.</p>
   </div>
 </section>
 
@@ -292,7 +313,7 @@ return order.update(
   <div class="lab mono"><b>§02</b> Point of view <i></i></div>
   <div class="body">
     <h2 class="h" data-type>Enterprise software is not a coding problem. <em>It is a meaning problem.</em></h2>
-    <p class="lead" data-after>Agents can already write code faster than any team. What they cannot know is what an order, a meter or a work permit means inside your company. That knowledge is the real asset, and today it lives in vendor schemas and in people's heads.</p>
+    <p class="lead" data-after>Agents can already write code faster than any team. What they cannot know is what an order, a meter or a work permit means inside your company. That knowledge is the real asset, and today it lives in vendor schemas and in people's heads. It belongs with the institution, in Pakistan, as code it owns.</p>
     <div class="beliefs">
       <div data-rise><p class="mono">01</p><h3>Code is no longer the bottleneck. Meaning is.</h3><p>The teams that win will be the ones whose agents understand the business they are building for.</p></div>
       <div data-rise><p class="mono">02</p><h3>Agents without an ontology produce more software, not better operations.</h3><p>Speed pointed at the wrong model only gets you to the wrong system sooner.</p></div>
@@ -314,7 +335,9 @@ return order.update(
       <div class="vs-row"><span class="mono">Talent</span><span>Their consultants fly in</span><span>Your engineers, with agents</span></div>
       <div class="vs-row"><span class="mono">Data</span><span>Leaves your perimeter</span><span>Never leaves your walls</span></div>
       <div class="vs-row"><span class="mono">Models</span><span>A rented endpoint abroad</span><span>Open weights on your hardware</span></div>
+      <div class="vs-row"><span class="mono">Learning</span><span>Improves the vendor's product</span><span>Stays in your memory and your models</span></div>
       <div class="vs-row"><span class="mono">Change</span><span>Wait for their roadmap</span><span>Ship it this week</span></div>
+      <div class="vs-row"><span class="mono">Continuity</span><span>Ends when the license ends</span><span>A better model drops in, and the learning is kept</span></div>
     </div>
   </div>
 </section>
@@ -329,12 +352,12 @@ return order.update(
       <article data-after>
         <p class="mono">Hyper Pragma</p>
         <h3>Agents that run the operation</h3>
-        <p>Scheduled agents watch, triage, maintain and audit. Each action routes to a rule, a model or a person, and a judge grades every run in plain words.</p>
+        <p>Scheduled agents watch, triage, maintain and audit. Each action routes to a rule, a model or a person, and a judge grades every run in plain words. The rules are the institution's own.</p>
       </article>
       <article data-after>
         <p class="mono">Hyper Engram</p>
         <h3>Memory that trains your models</h3>
-        <p>Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory.</p>
+        <p>Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory. The models it trains are the institution's own.</p>
       </article>
     </div>
   </div>
@@ -345,7 +368,7 @@ return order.update(
   <div class="lab mono"><b>§05</b> The factory <i></i></div>
   <div class="body">
     <h2 class="h" data-type>Build your <em>ontology factory.</em></h2>
-    <p class="lead" data-after>Turn business intent and the systems you already run into validated production software. Agents plan, build and verify. Your team sets the goals and the policies.</p>
+    <p class="lead" data-after>Turn business intent and the systems you already run into validated production software. Agents plan, build and verify. Your team sets the goals and the policies. It owns what is built.</p>
   </div>
 </section>
 <section class="wide">
@@ -366,7 +389,7 @@ return order.update(
   <div class="lab mono"><b>§06</b> The Pakistan Stack <i></i></div>
   <div class="body">
     <h2 class="h" data-type>Shared rails for building, <em>owned in Pakistan.</em></h2>
-    <p class="lead" data-after>A country moves faster when its enterprises stop rebuilding the same foundations. Pakistan Stack is four shared layers for building enterprise software, each one running inside the country.</p>
+    <p class="lead" data-after>A country moves faster when its enterprises stop rebuilding the same foundations. Pakistan Stack is four shared layers for building enterprise software, each one running inside the country. Each layer is sovereign: held by the institution, under Pakistani law.</p>
   </div>
 </section>
 <section class="wide tintbg">
@@ -381,7 +404,7 @@ return order.update(
   <div class="lab mono"><b>§07</b> Integrations <i></i></div>
   <div class="body">
     <h2 class="h" data-type>Plugs into the systems <em>you already run.</em></h2>
-    <p class="lead" data-after>The ontology sits on top of your systems of record and reads them where they are. Nothing is migrated, and nobody is asked to open another dashboard.</p>
+    <p class="lead" data-after>The ontology sits on top of your systems of record and reads them where they are. It is designed so that the records stay inside the institution. Nothing is migrated, and nobody is asked to open another dashboard.</p>
     <div class="syschips" data-after><span>SAP PM</span><span>SAP EHS</span><span>SAP QM</span><span>SCADA historian</span><span>Distributed control system</span><span>Manufacturing execution system</span><span>Quality management system</span><span>Maintenance management</span><span>Meter data management</span><span>Customer information and billing</span><span>Geographic information system</span><span>Laboratory system</span><span>Permit to work</span><span>Equipment telematics</span><span>Weighbridge</span><span>Torque tool controllers</span></div>
     <p class="mono foot-note" data-after>Sources of record named in the published Pakistan reference designs</p>
   </div>
@@ -392,7 +415,7 @@ return order.update(
   <div class="lab mono"><b>§08</b> Developers <i></i></div>
   <div class="body">
     <h2 class="h" data-type>Built for the engineers <em>inside your enterprise.</em></h2>
-    <p class="lead" data-after>Your developers stay in charge. They model in the studio, keep the ontology in their own repository and connect the coding agent they already use.</p>
+    <p class="lead" data-after>Your developers stay in charge. They model in the studio, keep the ontology in their own repository and connect the coding agent they already use. What they build, and the skill to build it, stays in Pakistan.</p>
     <div class="surfaces">
       <div data-rise><p class="mono">Studio</p><h3>Model it</h3><p>Objects, lifecycles, roles and automation in one studio, with a living diagram of the whole business.</p></div>
       <div data-rise><p class="mono">Repository</p><h3>Own it</h3><p>Ontology as Code in your own repository. Branch it, review it and release it like everything else.</p></div>
@@ -408,7 +431,7 @@ return order.update(
   <div class="inner">
     <p class="mono">§09 · Ontologies by industry</p>
     <h2 data-type>An ontology for every industry that runs Pakistan.</h2>
-    <p class="filmlead" data-after>Each one starts from a reference design built for a Pakistani operation and published in the open: what to sense, where each model runs, what the object model holds and who approves every action.</p>
+    <p class="filmlead" data-after>Each one starts from a reference design built for a Pakistani operation and published in the open: what to sense, where each model runs, what the object model holds and who approves every action. The institution takes the design and owns what it builds from it.</p>
   </div>
 </section>
 <section class="wide">
@@ -458,6 +481,9 @@ return order.update(
       <li><b>Human approval</b><span>Consequential actions wait for a named person.</span></li>
       <li><b>A record of every action</b><span>Who or what did it, on which object, and why.</span></li>
       <li><b>Yours to keep</b><span>The ontology, the code and the lessons stay with you.</span></li>
+      <li><b>Under Pakistani law</b><span>The system is built so that records stay inside the institution and inside Pakistan.</span></li>
+      <li><b>Built with your engineers</b><span>Our engineers work beside your team. Your team owns what is built and can read every line.</span></li>
+      <li><b>Continuity</b><span>A better model drops in underneath, and everything learned is kept.</span></li>
     </ul>
   </div>
 </section>
@@ -472,6 +498,7 @@ return order.update(
       <div>
         <p>The most important institutions of Pakistan, its banks, its grids, its mills, its ports and its mines, run on software that was designed somewhere else, for someone else, and is rented back to them every year.</p>
         <p>We are passionate about what AI can do for these institutions. But the operating model of a country's enterprises cannot be outsourced to a handful of distant vendors and one or two centralized AI companies.</p>
+        <p>The operating model of a country's institutions is a national asset. It belongs in the country, with the people who answer for it: its own models, its own data, its own rules and its own engineers.</p>
         <p>The way forward is for Pakistani enterprises to build their own, on rails the country shares and on AI it controls. That is the mission of Pakistan Stack.</p>
       </div>
     </div>

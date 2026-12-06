@@ -446,7 +446,7 @@ Source: The mill's weighbridge
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. The maintenance management system (equipment hierarchy) The maintenance management system The distributed control system and its historian The shift log Derived from the distributed control system and its historian The inspection and corrosion monitoring records The vibration monitoring system on the large compressors The laboratory system The turnaround planning system The restart agent's draft, confirmed by the shift superintendent Mill register The operator's central production record The mill's filings The authority's staff directory The mill's weighbridge §04 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, steel and fertilizer records stay with the operator, in Pakistan. These are the sources the designs above read from. The maintenance management system (equipment hierarchy) The maintenance management system The distributed control system and its historian The shift log Derived from the distributed control system and its historian The inspection and corrosion monitoring records The vibration monitoring system on the large compressors The laboratory system The turnaround planning system The restart agent's draft, confirmed by the shift superintendent Mill register The operator's central production record The mill's filings The authority's staff directory The mill's weighbridge §04 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -462,4 +462,6 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your steel and fertilizer ontology in house. Request a trial See Aineko work
+## Build your steel and fertilizer ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about steel and fertilizer stays with the operator, in Pakistan. Request a trial See Aineko work

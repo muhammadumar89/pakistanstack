@@ -424,7 +424,7 @@ Source: The adapter tier
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. Barrage and head regulator gauge records The telemetry system Gauge reader diaries Indent and release ledgers Rotation schedules per distributary The complaint register The revenue crop records The operator's farm register The operator's farm records The site sensor feeds The big data and analytics repository (BDAR) The operator's directory The dashboard's role-based access control The dashboard The adapter tier §04 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, agriculture and water records stay with the operator, in Pakistan. These are the sources the designs above read from. Barrage and head regulator gauge records The telemetry system Gauge reader diaries Indent and release ledgers Rotation schedules per distributary The complaint register The revenue crop records The operator's farm register The operator's farm records The site sensor feeds The big data and analytics repository (BDAR) The operator's directory The dashboard's role-based access control The dashboard The adapter tier §04 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -440,4 +440,6 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your agriculture and water ontology in house. Request a trial See Aineko work
+## Build your agriculture and water ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about agriculture and water stays with the operator, in Pakistan. Request a trial See Aineko work

@@ -8,15 +8,41 @@ AI that an institution owns end to end: open weight models, its own hardware, it
 
 ## Own the model, the data and what the system learns. 
 
-Sovereign AI is frontier open weight models hosted by the institution itself, in the country. Nothing about its customers, its network or its decisions reaches a foreign model service. §02 Why it matters 
+Sovereign AI is frontier open weight models hosted by the institution itself, in the country. Nothing about its customers, its network or its decisions reaches a foreign model service. §02 The parts of sovereignty 
+
+## Nine things a Pakistani institution holds. 
+
+Sovereignty is complete when each of these sits with the institution, inside Pakistan. 
+
+- Models Open weight models the institution holds and can inspect, served inside Pakistan. The endpoint, its price and its behaviour are the institution's own. 
+
+- Compute Hardware the institution or the country owns, on premises, and air gapped where the work requires it. 
+
+- Data The system is built so that records stay inside the institution and inside Pakistan, under Pakistani law. 
+
+- Meaning The ontology is the institution written down as code it owns. Ontology as Code, in its own repository. 
+
+- Decisions Agents act on rules the institution wrote. A named officer approves each consequential action. Every action is on the record. 
+
+- Memory and learning What the system learns stays with the institution and trains its own models. Skills go into the weights, knowledge stays in memory. 
+
+- Understanding The institution can read the ontology, the rules and the record of every run, and inspect the weights it holds. Holding the weights is the start. Understanding what runs is the larger part of ownership. 
+
+- Talent Built with Pakistani engineers, who own what is built and work with coding agents. The capacity stays in the country. 
+
+- Continuity There is no license to renew. A better model drops in underneath, and everything learned is kept. §03 The national interest 
+
+## The institutions that carry the fiscal burden decide faster, on the record. 
+
+State owned enterprises and public bodies make the decisions that shape the public accounts. When those decisions run on systems the country owns, the saving, the data and the skill all stay in Pakistan. §04 Why it matters 
 
 ## An AI you rent learns for its vendor. One you own learns for you. 
 
-Every run, outcome and correction stays in the institution's memory and makes the next run sharper. When a better model ships, the institution swaps the model and keeps everything it learned. §03 The four layers 
+Every run, outcome and correction stays in the institution's memory and makes the next run sharper. When a better model ships, the institution swaps the model and keeps everything it learned. §05 The four layers 
 
 ## Models, ontology, agents and memory. 
 
-Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on the ontology and Hyper Engram memory that learns from every run. See the four layers For 
+Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on the ontology and Hyper Engram memory that learns from every run. Each layer is held by the institution. See the four layers For 
 
 ### State owned enterprises → For 
 
@@ -26,7 +52,7 @@ Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on 
 
 ### Pragma and Engram → One problem at a time 
 
-### The blog → §04 The goal 
+### The blog → §06 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 

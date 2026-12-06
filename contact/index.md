@@ -4,7 +4,7 @@ Request a trial
 
 # Start with one operation. 
 
-Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial. §01 Talk to us 
+Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial. The trial runs inside your own walls. §01 Talk to us 
 
 ## One short form. A person reads it. 
 

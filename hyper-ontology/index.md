@@ -6,7 +6,7 @@ Swipe the drawing →
 
 # Every enterprise already has a twin. It is scattered across a dozen systems and a hundred heads. Hyper Ontology writes it down once. 
 
-Your team describes the business in its own words. Aineko writes it down as Ontology as Code: the meaning, the rules and the actions of your enterprise, held as code in your own repository. Every ontology is code, and every ontology carries its own application builder. 
+Your team describes the business in its own words. Aineko writes it down as Ontology as Code: the meaning, the rules and the actions of your enterprise, held as code in your own repository. It is the meaning of the institution, held as code it owns. Every ontology is code, and every ontology carries its own application builder. 
 
 OaC · Ontology as Code 
 
@@ -44,7 +44,7 @@ Every ontology ships with a gateway that tells agents what exists, what it means
 
 ## Plugs into the systems you already run. 
 
-The ontology sits on top of your systems of record and reads them where they are. Nothing is migrated, and nobody is asked to open another dashboard. SAP PM SAP EHS SAP QM SCADA historian Distributed control system Manufacturing execution system Quality management system Maintenance management Meter data management Customer information and billing Geographic information system Laboratory system Permit to work Equipment telematics Weighbridge Torque tool controllers 
+The ontology sits on top of your systems of record and reads them where they are. It is designed so that the records stay inside the institution. Nothing is migrated, and nobody is asked to open another dashboard. SAP PM SAP EHS SAP QM SCADA historian Distributed control system Manufacturing execution system Quality management system Maintenance management Meter data management Customer information and billing Geographic information system Laboratory system Permit to work Equipment telematics Weighbridge Torque tool controllers 
 
 Sources of record named in the published Pakistan reference designs Built by 
 

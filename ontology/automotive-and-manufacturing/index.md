@@ -8,7 +8,7 @@ Every body, weld and torque result traced from the station to the supplier lot. 
 
 Built from real operations in Pakistan 
 
-Do not start from an empty page. Start from an ontology your industry already uses. 1 reference designs 16 objects modelled 12 typed links between them 5 sources of record read §01 Reference design 
+Do not start from an empty page. Start from an ontology your industry already uses. 1 reference design 16 objects modelled 12 typed links between them 5 sources of record read §01 Reference design 
 
 ## Weld and assembly quality in a vehicle plant 
 
@@ -230,7 +230,7 @@ actor
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. Manufacturing execution system Robot and weld controller logs Torque tool controllers Supplier parts receiving records Quality management system §03 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, automotive and manufacturing records stay with the operator, in Pakistan. These are the sources the designs above read from. Manufacturing execution system Robot and weld controller logs Torque tool controllers Supplier parts receiving records Quality management system §03 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -246,4 +246,6 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your automotive and manufacturing ontology in house. Request a trial See Aineko work
+## Build your automotive and manufacturing ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about automotive and manufacturing stays with the operator, in Pakistan. Request a trial See Aineko work

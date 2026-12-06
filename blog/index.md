@@ -4,7 +4,7 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. 6 December 2026 · Canal irrigation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 6 December 2026 · Canal irrigation 
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 

@@ -598,7 +598,7 @@ record
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. SAP PM SAP EHS SAP SAP QM SCADA historian Raised by a detection model Raised by an agent The operator's identity provider Centralized gauging software Loop wiring records The service order Site hazardous-area register The integrity monitor The system of context The operator's procurement record The OEM The operator's HSE permit system The service provider's roster The operator's directory The direct current system's configuration record, read only The operator's data package, read only §05 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, oil and gas records stay with the operator, in Pakistan. These are the sources the designs above read from. SAP PM SAP EHS SAP SAP QM SCADA historian Raised by a detection model Raised by an agent The operator's identity provider Centralized gauging software Loop wiring records The service order Site hazardous-area register The integrity monitor The system of context The operator's procurement record The OEM The operator's HSE permit system The service provider's roster The operator's directory The direct current system's configuration record, read only The operator's data package, read only §05 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -614,4 +614,6 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your oil and gas ontology in house. Request a trial See Aineko work
+## Build your oil and gas ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about oil and gas stays with the operator, in Pakistan. Request a trial See Aineko work

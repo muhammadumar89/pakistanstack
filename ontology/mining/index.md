@@ -8,7 +8,7 @@ A remote site that keeps working when the link does not. Request a trial See Ain
 
 Built from real operations in Pakistan 
 
-Do not start from an empty page. Start from an ontology your industry already uses. 1 reference designs 15 objects modelled 13 typed links between them 7 sources of record read §01 Reference design 
+Do not start from an empty page. Start from an ontology your industry already uses. 1 reference design 15 objects modelled 13 typed links between them 7 sources of record read §01 Reference design 
 
 ## A remote mine on a satellite link 
 
@@ -224,7 +224,7 @@ Source: The site historian for power and water
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. The project controls system The construction management and permit to work system The camp and workforce management system The equipment telematics and maintenance system The supply and logistics tracking system The health, safety and environment system The site historian for power and water §03 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, mining records stay with the operator, in Pakistan. These are the sources the designs above read from. The project controls system The construction management and permit to work system The camp and workforce management system The equipment telematics and maintenance system The supply and logistics tracking system The health, safety and environment system The site historian for power and water §03 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -240,4 +240,6 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your mining ontology in house. Request a trial See Aineko work
+## Build your mining ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about mining stays with the operator, in Pakistan. Request a trial See Aineko work

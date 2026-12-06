@@ -8,7 +8,31 @@ Our ambitious goal is to save $2 billion in automated decision making.
 
 Sovereign models. Deployed inside your walls. Request a trial See Aineko work 
 
-Hover the graph · every point is an ontology object Scroll to explore ↓ 
+Hover the graph · every point is an ontology object Scroll to explore ↓ §01 Sovereignty 
+
+## Pakistan's institutions should own the AI that runs them. 
+
+Sovereignty in AI means the country holds every part of the system that decides for it. The models, the hardware, the records, the rules and the learning stay with the institution, inside Pakistan and under Pakistani law. Pakistan Stack is built so that each part is owned here. 
+
+What sovereignty means for Pakistan 
+
+01 Hold 
+
+### Models, compute and data, inside Pakistan 
+
+Open weight models the institution holds and can inspect, served from hardware it owns, on premises or air gapped. The system is built so that its records stay inside its walls, under Pakistani law. 
+
+02 Govern 
+
+### Meaning and decisions, written by the institution 
+
+The ontology is the institution written down as code it owns. Agents act on rules the institution wrote. A named officer approves each consequential action, and every action is on the record. 
+
+03 Keep 
+
+### Learning, talent and continuity, kept in the country 
+
+What the system learns stays with the institution and improves its own models. It is built with Pakistani engineers, who own it and can read all of it. There is no license to renew, and a better model drops in underneath. Sovereign AI for Pakistan The four sovereign layers 
 
 ## Why we are building Pakistan Stack. 
 
@@ -18,7 +42,7 @@ Meet Aineko
 
 ## Describe your operation. Aineko builds the ontology. 
 
-Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
+Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. The code it writes belongs to the institution. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
 
 Semantics Modelled Haul Truck, Shovel Loader, Fixed Camera and Maintenance Work Order, and linked each order to the equipment it affects. Meaning Recorded that your teams also say Repair Ticket and Service Order. Kinetics Wrote the lifecycle. Work can only start on an assigned order. Agents Opened the gateway, so other agents follow the same rule. Application Built the application from the ontology. Ready for your review. 
 
@@ -60,7 +84,7 @@ The idea
 
 What databases are to humans, ontologies are to agents. 
 
-A database stores rows for people who already know what they mean. An ontology holds the meaning itself: the things your business runs on, how they connect and what may be done to them. Give an agent a database and it guesses. Give it an ontology and it resolves. How it works Our point of view Ontologies by industry 11 reference designs for Pakistan 6 industries modelled 154 ontology objects published 11 papers, each with a DOI 
+A database stores rows for people who already know what they mean. An ontology holds the meaning itself: the things your business runs on, how they connect and what may be done to them. Give an agent a database and it guesses. Give it an ontology and it resolves. An institution that owns its ontology owns the meaning its agents work from. How it works Our point of view Ontologies by industry 11 reference designs for Pakistan 6 industries modelled 154 ontology objects published 11 papers, each with a DOI 
 
 Open research by CodeNinja Atoms. Open papers, open object models, open data. 
 
@@ -68,7 +92,7 @@ For enterprise engineering teams
 
 ## The foundation for your ontology factory. 
 
-Model, build, review and ship the software your operation runs on, with coding agents that work from your ontology. 
+Model, build, review and ship the software your operation runs on, with coding agents that work from your ontology. The capacity to build it stays in Pakistan. 
 
 01 Control 
 
@@ -86,11 +110,11 @@ Every action routes to a rule, a model or a person. Every change to the model is
 
 ### Software you own outright 
 
-What your team builds stays an asset on your books: the ontology, the applications and the memory. §01 The platform 
+What your team builds stays an asset on your books: the ontology, the applications and the memory. §02 The platform 
 
 ## One agent, one ontology, and everything built on it. 
 
-Each part has its own page. Start with Aineko to watch an ontology being built. The coding agent 
+Each part has its own page. Start with Aineko to watch an ontology being built. Each part serves one end: an institution that owns its AI. The coding agent 
 
 ### Aineko → The ontology 
 
@@ -106,7 +130,7 @@ What changes · State owned enterprises and government institutions
 
 ## Autonomy for every institution. Bureaucracy out of every decision. 
 
-One governed picture of the operation. Agents decide what the rules already cover. People decide the rest. 
+One governed picture of the operation. Agents decide what the rules already cover. People decide the rest. By design, that picture stays inside the institution, inside Pakistan. 
 
 A decision today Section Deputy Director Finance Audit Board Chair 
 
@@ -132,11 +156,11 @@ Automated decisions
 
 ### Millions of dollars, decided on the record 
 
-Procurement, billing, maintenance and losses decided by governed rules and agents, each traceable to the rule, the data and the person accountable. §02 Point of view 
+Procurement, billing, maintenance and losses decided by governed rules and agents, each traceable to the rule, the data and the person accountable. §03 Point of view 
 
 ## Enterprise software is not a coding problem. It is a meaning problem. 
 
-Agents can already write code faster than any team. What they cannot know is what an order, a meter or a work permit means inside your company. That knowledge is the real asset, and today it lives in vendor schemas and in people's heads. 
+Agents can already write code faster than any team. What they cannot know is what an order, a meter or a work permit means inside your company. That knowledge is the real asset, and today it lives in vendor schemas and in people's heads. It belongs with the institution, in Pakistan, as code it owns. 
 
 01 
 
@@ -154,15 +178,15 @@ Speed pointed at the wrong model only gets you to the wrong system sooner.
 
 ### The model of your business belongs on your balance sheet. 
 
-It should be an asset your engineers own and improve, never a license you renew. §03 Build, never rent 
+It should be an asset your engineers own and improve, never a license you renew. §04 Build, never rent 
 
 ## The software you buy was modelled on someone else's business. 
 
-An imported platform arrives with its own idea of an order, a customer and a shift. You pay to bend your company to fit it, then pay again every year to keep it. With coding agents, building your own model is now the cheaper path. Buying a platform Pakistan Stack Model The vendor's objects Your objects, your words Ownership A license you renew Ontology as Code, in your repository Talent Their consultants fly in Your engineers, with agents Data Leaves your perimeter Never leaves your walls Models A rented endpoint abroad Open weights on your hardware Change Wait for their roadmap Ship it this week §04 From the blog 
+An imported platform arrives with its own idea of an order, a customer and a shift. You pay to bend your company to fit it, then pay again every year to keep it. With coding agents, building your own model is now the cheaper path. Buying a platform Pakistan Stack Model The vendor's objects Your objects, your words Ownership A license you renew Ontology as Code, in your repository Talent Their consultants fly in Your engineers, with agents Data Leaves your perimeter Never leaves your walls Models A rented endpoint abroad Open weights on your hardware Learning Improves the vendor's product Stays in your memory and your models Change Wait for their roadmap Ship it this week Continuity Ends when the license ends A better model drops in, and the learning is kept §05 From the blog 
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Read the blog 6 December 2026 · Canal irrigation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 6 December 2026 · Canal irrigation 
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 
@@ -176,11 +200,11 @@ A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine 
 
 SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. → 
 
-§05 · Ontologies by industry 
+§06 · Ontologies by industry 
 
 ## An ontology for every industry that runs Pakistan. 
 
-Each one starts from a reference design built for a Pakistani operation and published in the open: what to sense, where each model runs, what the object model holds and who approves every action. 
+Each one starts from a reference design built for a Pakistani operation and published in the open: what to sense, where each model runs, what the object model holds and who approves every action. The institution takes the design and owns what it builds from it. 
 
 01 · Ontology for 
 

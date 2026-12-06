@@ -4,13 +4,13 @@ Aineko · The coding agent
 
 # Describe your operation. Aineko builds the ontology. 
 
-Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application. Request a trial See Aineko work 
+Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application. It runs on open weight models inside your institution. Request a trial See Aineko work 
 
 Meet Aineko 
 
 ## Describe your operation. Aineko builds the ontology. 
 
-Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
+Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. The code it writes belongs to the institution. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
 
 Semantics Modelled Haul Truck, Shovel Loader, Fixed Camera and Maintenance Work Order, and linked each order to the equipment it affects. Meaning Recorded that your teams also say Repair Ticket and Service Order. Kinetics Wrote the lifecycle. Work can only start on an assigned order. Agents Opened the gateway, so other agents follow the same rule. Application Built the application from the ontology. Ready for your review. 
 
@@ -50,7 +50,7 @@ Illustrative session · a mining safety ontology built on Hyper Ontology §01 Th
 
 ## Build your ontology factory. 
 
-Turn business intent and the systems you already run into validated production software. Agents plan, build and verify. Your team sets the goals and the policies. 
+Turn business intent and the systems you already run into validated production software. Agents plan, build and verify. Your team sets the goals and the policies. It owns what is built. 
 
 workOrderNumber orderStatus priorityLevel one shared model 
 

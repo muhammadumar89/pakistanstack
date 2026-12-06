@@ -82,7 +82,7 @@ def footer(active=""):
   <div class="foot-in">
     <div class="brand">
       <a class="logo" href="/">{MARK}<span>PAKISTAN <b>Stack</b></span></a>
-      <p>AI coding agents for enterprise ontologies.</p>
+      <p>AI coding agents for enterprise ontologies. Sovereign AI for Pakistan's institutions.</p>
     </div>
     <div><p class="mono">Platform</p><a href="/aineko/">Aineko</a><a href="/hyper-ontology/">Hyper Ontology</a><a href="/agents/#pragma">Hyper Pragma</a><a href="/agents/#engram">Hyper Engram</a><a href="/developers/">Developers</a><a href="/stack/#sovereign">Sovereign by design</a></div>
     <div><p class="mono">Ontology for</p>{inds}</div>
@@ -193,7 +193,7 @@ def page(slug, name, line, designs):
   <p class="mono">Built from real operations in Pakistan</p>
   <p class="big" data-type>Do not start from an empty page. <span class="soft">Start from an ontology your industry already uses.</span></p>
   <div class="nums" data-after>
-    <div><b data-count="{len(data)}">{len(data)}</b><span class="mono">reference designs</span></div>
+    <div><b data-count="{len(data)}">{len(data)}</b><span class="mono">reference design{"" if len(data) == 1 else "s"}</span></div>
     <div><b data-count="{n_obj}">{n_obj}</b><span class="mono">objects modelled</span></div>
     <div><b data-count="{n_link}">{n_link}</b><span class="mono">typed links between them</span></div>
     <div><b data-count="{len(systems)}">{len(systems)}</b><span class="mono">sources of record read</span></div>
@@ -206,7 +206,7 @@ def page(slug, name, line, designs):
   <div class="lab mono"><b>§{k:02d}</b> Systems of record <i></i></div>
   <div class="body">
     <h2 class="h" data-type>It reads the systems <em>you already run.</em></h2>
-    <p class="lead" data-after>The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from.</p>
+    <p class="lead" data-after>The ontology is a projection of your systems of record, never another copy. By design, {e(name.lower())} records stay with the operator, in Pakistan. These are the sources the designs above read from.</p>
     <div class="syschips" data-after>{sys_html}</div>
   </div>
 </section>
@@ -222,6 +222,7 @@ def page(slug, name, line, designs):
   <div class="inner">
     <p class="mono">Start here</p>
     <h2 data-type>Build your {e(name.lower())} ontology in house.</h2>
+    <p class="filmlead" data-after>Built with your engineers and owned by your institution. What it learns about {e(name.lower())} stays with the operator, in Pakistan.</p>
     <div class="cta" data-after>
       <a class="btn white" href="/contact/">Request a trial</a>
       <a class="btn line" href="/aineko/">See Aineko work</a>
@@ -289,9 +290,9 @@ GA = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}">
       f"gtag('js',new Date());gtag('config','{GA_ID}')</script>\n")
 ORG = {"@type": "Organization", "@id": "https://pakistanstack.com/#org", "name": "Pakistan Stack",
        "url": "https://pakistanstack.com/", "logo": "https://pakistanstack.com/brand/logo.png",
-       "description": "Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions with AI.",
+       "description": "Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions with AI. It is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan.",
        "sameAs": ["https://www.linkedin.com/showcase/pakistanstack", "https://codeatoms.ai"],
-       "parentOrganization": {"@type": "Organization", "name": "CodeNinja", "url": "https://codeatoms.ai"}}
+       "parentOrganization": {"@type": "Organization", "name": "CodeNinja Atoms", "url": "https://codeatoms.ai"}}
 
 
 def ld(obj):
@@ -303,16 +304,23 @@ FAQ = [
     ("What is Pakistan Stack?",
      "Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. "
      "It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. "
+     "By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. "
      "Our ambitious goal is to save $2 billion in automated decision making."),
+    ("What does sovereign AI mean for Pakistan?",
+     "It means Pakistan's institutions hold every part of the AI that decides for them. Open weight models run on hardware they own. "
+     "The system is built so that records stay in Pakistan, under Pakistani law. Agents act on an ontology and rules the institution wrote, and a named officer approves each consequential action. "
+     "What the system learns improves the institution's own models. It is built with the institution's own engineers, and there is no license to renew."),
     ("Who is building Pakistan Stack?",
      "Pakistan Stack is a CodeNinja Atoms product. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. "
      "Its home is pakistanstack.com."),
     ("How does Pakistan Stack use AI in state owned enterprises?",
      "It builds one governed model of the enterprise: every asset, account, contract and approval. Agents on that model draft routine decisions, "
-     "and a named officer approves each one. The system runs on open weight models and hardware the enterprise owns, inside Pakistan."),
+     "and a named officer approves each one. The system runs on open weight models and hardware the enterprise owns, inside Pakistan. "
+     "What it learns stays with the enterprise."),
     ("What does Pakistan Stack include?",
      "Four layers: sovereign open weight models, Hyper Ontology, Hyper Pragma for agents and Hyper Engram for memory. "
-     "It publishes open reference designs and ontologies for Pakistani industry, from power and gas to mining, agriculture and manufacturing."),
+     "It publishes open reference designs and ontologies for Pakistani industry, from power and gas to mining, agriculture and manufacturing. "
+     "Each layer is held by the institution and runs inside Pakistan."),
 ]
 
 
@@ -359,7 +367,7 @@ def meta_tags(path, title, desc, image=OG_IMAGE, kind="website"):
 # where each old one page anchor now lives
 ANCHORS = {"top": "/", "aineko": "/aineko/", "hyper": "/hyper-ontology/", "agents": "/agents/",
            "developers": "/developers/", "vision": "/stack/", "sovereign": "/stack/#sovereign", "about": "/about/",
-           "industries": "/#industries", "idea": "/#idea", "pov": "/#pov", "build": "/#build", "state": "/#state"}
+           "industries": "/#industries", "sovereignty": "/#sovereignty", "idea": "/#idea", "pov": "/#pov", "build": "/#build", "state": "/#state"}
 
 
 def blocks():
@@ -474,7 +482,7 @@ def site():
     announce = ('<a class="announce" href="/#industries">Eleven open reference designs for Pakistani industry. '
                 '<u>Explore the ontologies</u> <span>→</span></a>\n')
     products = sec("The platform", "One agent, one ontology, <em>and everything built on it.</em>",
-                   "Each part has its own page. Start with Aineko to watch an ontology being built.") + cards([
+                   "Each part has its own page. Start with Aineko to watch an ontology being built. Each part serves one end: an institution that owns its AI.") + cards([
         ("/aineko/", "The coding agent", "Aineko"), ("/hyper-ontology/", "The ontology", "Hyper Ontology"),
         ("/agents/", "Agents and memory", "Pragma and Engram"), ("/developers/", "For your engineers", "Developers"),
         ("/stack/", "The four layers", "The Stack")])
@@ -492,10 +500,10 @@ def site():
 </section>"""
     newest = posts()[:3]
     latest = (sec("From the blog", "One problem at a time, <em>solved in the open.</em>",
-                  "Each post takes one public problem at a Pakistani institution and shows the design that solves it.",
+                  "Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/blog/">Read the blog</a></div>', sid="blog")
               + post_cards(newest)) if newest else ""
-    home = "\n\n".join([B["HERO"], marquee(), founder, B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
+    home = "\n\n".join([B["HERO"], marquee(), B["SOVEREIGNTY"], founder, B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
                         B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True), latest,
                         B["INDUSTRIES"], cta])
     write("/", "Pakistan Stack | Transforming State Owned Enterprises with AI",
@@ -506,7 +514,7 @@ def site():
           "Aineko is the AI coding agent of Pakistan Stack. It turns a description of your operation into a governed ontology and a working application you own.",
           ("", "\n\n".join([
               hero("Aineko · The coding agent", "Describe your operation. Aineko builds the ontology.",
-                   "Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application."),
+                   "Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application. It runs on open weight models inside your institution."),
               B["AINEKO"], B["FACTORY"], cta])), "aineko")
 
     write("/hyper-ontology/", "Enterprise Ontology for Pakistan | Hyper Ontology by Pakistan Stack",
@@ -516,10 +524,10 @@ def site():
               ("/#industries", "Start from", "An industry ontology")]), cta])), "hyper-ontology")
 
     pragma = sec("Hyper Pragma", "Agents that run the operation, <em>on your rules.</em>",
-                 "Pragma puts agents on the ontology. They watch, triage, maintain and audit on a schedule. Every action routes to a rule, a model or a person, and a judge grades each run in plain words.",
+                 "Pragma puts agents on the ontology. They watch, triage, maintain and audit on a schedule. Every action routes to a rule, a model or a person, and a judge grades each run in plain words. The rules are the institution's own, and consequential actions wait for a named officer.",
                  sid="pragma")
     engram = sec("Hyper Engram", "Memory that makes the next run <em>better than the last.</em>",
-                 "Engram keeps what the agents learn. Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory.",
+                 "Engram keeps what the agents learn. Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory. The system is built so that this memory stays inside the institution.",
                  cls="tint", sid="engram")
     write("/agents/", "Agents | Hyper Pragma and Hyper Engram on Your Ontology",
           "Hyper Pragma runs AI agents on your ontology with a named person approving each action. Hyper Engram remembers what they learn, inside your institution.",
@@ -530,7 +538,7 @@ def site():
           "The studio, the repository and the gateway your engineers use to build ontologies in house. Ontology as Code, owned by your institution in Pakistan.",
           ("", "\n\n".join([
               hero("Developers", "Your engineers build it. Your institution owns it.",
-                   "A studio to model in, a repository to review in and a gateway your agents call. Ontology as Code, end to end."),
+                   "A studio to model in, a repository to review in and a gateway your agents call. Ontology as Code, end to end. The skill to build and run it stays with Pakistani engineers."),
               B["DEVELOPERS"], B["PLUGS IN"], cards([
                   ("/aineko/", "Watch", "Aineko at work"), ("/hyper-ontology/", "Read", "Ontology as Code"),
                   ("/#industries", "Start from", "A reference design")]), cta])), "developers")
@@ -539,8 +547,21 @@ def site():
           "Models, Hyper Ontology, Hyper Pragma and Hyper Engram. Four sovereign layers for Pakistani institutions, deployed inside your walls and owned by you.",
           ("", "\n\n".join([
               hero("The Stack", "Four layers. All of them yours.",
-                   "Sovereign models at the base, the ontology above them, agents on the ontology and memory that learns from every run.", cta=False),
-              B["VISION"], B["SOVEREIGN"], cta])), "stack")
+                   "Sovereign models at the base, the ontology above them, agents on the ontology and memory that learns from every run. Each layer is held by the institution and runs inside Pakistan.", cta=False),
+              B["VISION"],
+              sec("Sovereign layers", "What the institution holds, <em>layer by layer.</em>",
+                  "Each layer answers one question of sovereignty. Who holds the model, who owns the meaning, who decides and who keeps the learning.",
+                  extra='<ul class="checks" data-after>' + "".join(f"<li><b>{k}</b><span>{v}</span></li>" for k, v in [
+                      ("Models and compute", "Open weight models the institution holds and can inspect, on hardware it owns in Pakistan, air gapped where the work requires it."),
+                      ("Hyper Ontology", "The institution written down as code it owns. Ontology as Code, in its own repository, readable by its own engineers."),
+                      ("Hyper Pragma", "Agents act on rules the institution wrote. A named officer approves each consequential action, and every action is on the record."),
+                      ("Hyper Engram", "What the system learns stays with the institution and trains its own models. A better model drops in underneath, and the learning is kept."),
+                  ]) + "</ul>"),
+              B["SOVEREIGN"], cards([
+                  ("/sovereign-ai/", "The thesis", "Sovereign AI for Pakistan"),
+                  ("/ai-for-state-owned-enterprises/", "For", "State owned enterprises"),
+                  ("/ai-for-government/", "For", "Government institutions"),
+                  ("/aineko/", "Built by", "Aineko"), ("/developers/", "Built with", "Your engineers")]), cta])), "stack")
 
     write("/about/", "About Pakistan Stack | AI for Pakistan's Institutions",
           "About Pakistan Stack, built by CodeNinja Atoms to transform Pakistan's state owned enterprises and government institutions with AI, inside Pakistan.",
@@ -577,16 +598,29 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
           "Request a trial of Pakistan Stack for a state owned enterprise or government institution. One short form, read by a person, answered by email.",
           ("", "\n\n".join([
               hero("Request a trial", "Start with one operation.",
-                   "Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial.", cta=False),
+                   "Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial. The trial runs inside your own walls.", cta=False),
               sec("Talk to us", "One short form. <em>A person reads it.</em>",
                   "Our ambitious goal is to save $2 billion in automated decision making, one institution at a time.", extra=form, sid="form")])))
 
     # ---- one owning page per locked search term
     FIN = "https://www.finance.gov.pk/publications/FY_2026_SOE_Biannual_Report%20_6%20Months.pdf"
     PROFIT = "https://profit.pakistantoday.com.pk/2026/10/06/pakistans-loss-making-soes-bleed-rs3428-billion-as-debt-crosses-rs10-trillion"
+    NINE = '<ul class="checks" data-after>' + "".join(f"<li><b>{k}</b><span>{v}</span></li>" for k, v in [
+        ("Models", "Open weight models the institution holds and can inspect, served inside Pakistan. The endpoint, its price and its behaviour are the institution's own."),
+        ("Compute", "Hardware the institution or the country owns, on premises, and air gapped where the work requires it."),
+        ("Data", "The system is built so that records stay inside the institution and inside Pakistan, under Pakistani law."),
+        ("Meaning", "The ontology is the institution written down as code it owns. Ontology as Code, in its own repository."),
+        ("Decisions", "Agents act on rules the institution wrote. A named officer approves each consequential action. Every action is on the record."),
+        ("Memory and learning", "What the system learns stays with the institution and trains its own models. Skills go into the weights, knowledge stays in memory."),
+        ("Understanding", "The institution can read the ontology, the rules and the record of every run, and inspect the weights it holds. Holding the weights is the start. Understanding what runs is the larger part of ownership."),
+        ("Talent", "Built with Pakistani engineers, who own what is built and work with coding agents. The capacity stays in the country."),
+        ("Continuity", "There is no license to renew. A better model drops in underneath, and everything learned is kept."),
+    ]) + "</ul>"
     sovereign = sec("Sovereign by design", "It runs inside the institution, <em>inside Pakistan.</em>",
                     "Open weight models on hardware the institution owns, air gapped where it needs to be. "
-                    "The records never leave, and what the system learns stays with the institution.")
+                    "The records never leave, and what the system learns stays with the institution. "
+                    "It is built with the institution's own engineers, and there is no license to renew.",
+                    extra='<div class="cta" data-after><a class="btn dark" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>')
     goal = sec("The goal", "Our ambitious goal is to save <em>$2 billion</em> in automated decision making.",
                "One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision.",
                cls="tint")
@@ -595,10 +629,10 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
           "Our ambitious goal is to save $2 billion.",
           ("", "\n\n".join([
               hero("State owned enterprises", "AI for Pakistan's state owned enterprises.",
-                   "Pakistan Stack puts an ontology and AI agents inside each enterprise, so routine decisions run on rules the enterprise owns, with a named officer approving each one."),
+                   "Pakistan Stack puts an ontology and AI agents inside each enterprise, so routine decisions run on rules the enterprise owns, with a named officer approving each one. By design, the models, the records and the learning stay in Pakistan."),
               sec("The current state", "The losses are public. <em>The decisions behind them sit in separate systems.</em>",
                   f'In the six months to December 2025, 23 loss making federal enterprises lost Rs342.8 billion, the <a href="{FIN}">Finance Division reported</a>. '
-                  f'The report places the heaviest share in power distribution, as <a href="{PROFIT}">Profit also reported</a> on 6 October 2026.'),
+                  f'The report names power distribution, transport and infrastructure as its most significant pressure points, and <a href="{PROFIT}">Profit covered it</a> on 6 October 2026.'),
               sec("How", "One model of the enterprise, <em>built in house.</em>",
                   "Aineko, our coding agent, turns a description of the operation into an ontology: every asset, account, contract and approval in one governed model. "
                   "It reads the systems the enterprise already runs and replaces none of them.", cls="tint"),
@@ -609,12 +643,15 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                      ("/ontology/power-and-utilities/", "Ontology for", "Power and Utilities"),
                      ("/ontology/oil-and-gas/", "Ontology for", "Oil and Gas"),
                      ("/aineko/", "Built by", "Aineko"), ("/stack/", "Deployed as", "Four sovereign layers")]),
+              sec("The national interest", "The saving stays in Pakistan. <em>So does the system that found it.</em>",
+                  "The enterprises that carry the fiscal burden decide faster, and on the record. "
+                  "Each one holds its own models, its own ontology and its own memory, so every year of work makes its own system better.", cls="tint"),
               sovereign, goal, cta])))
     write("/ai-for-government/", "AI for Government in Pakistan | Pakistan Stack",
           "AI for government in Pakistan: an ontology of each institution's own work and agents that run on it, inside its own walls.",
           ("", "\n\n".join([
               hero("Government institutions", "AI for government in Pakistan.",
-                   "Pakistan Stack gives ministries, regulators and public bodies an ontology of their own work and AI agents that run on it, inside their own walls."),
+                   "Pakistan Stack gives ministries, regulators and public bodies an ontology of their own work and AI agents that run on it, inside their own walls. It is designed so that every record stays in Pakistan, under Pakistani law."),
               sec("The current state", "Every decision crosses many offices. <em>Each one keeps its own record.</em>",
                   "A tender, a budget release, a licence or a pension case moves through several offices before it is settled. "
                   "Each office holds its part, and no one system shows the whole case."),
@@ -628,6 +665,9 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                      ("/hyper-ontology/", "The ontology", "Hyper Ontology"), ("/agents/", "Agents and memory", "Pragma and Engram"),
                      ("/ai-for-state-owned-enterprises/", "Also for", "State owned enterprises"),
                      ("/sovereign-ai/", "Deployed as", "Sovereign AI")]),
+              sec("The national interest", "Public decisions on systems <em>the state itself holds.</em>",
+                  "The rules are the institution's own, written down as code it owns. "
+                  "The models run on its own hardware, its engineers build alongside ours, and the system is designed so that the record of every decision stays with the institution.", cls="tint"),
               sovereign, goal, cta])))
     write("/sovereign-ai/", "Sovereign AI in Pakistan | Pakistan Stack",
           "Sovereign AI for Pakistan: open weight models, your own hardware, your own ontology and memory, running inside the country.",
@@ -637,11 +677,17 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               sec("What sovereign means", "Own the model, the data <em>and what the system learns.</em>",
                   "Sovereign AI is frontier open weight models hosted by the institution itself, in the country. "
                   "Nothing about its customers, its network or its decisions reaches a foreign model service."),
+              sec("The parts of sovereignty", "Nine things <em>a Pakistani institution holds.</em>",
+                  "Sovereignty is complete when each of these sits with the institution, inside Pakistan.",
+                  extra=NINE, cls="tint"),
+              sec("The national interest", "The institutions that carry the fiscal burden <em>decide faster, on the record.</em>",
+                  "State owned enterprises and public bodies make the decisions that shape the public accounts. "
+                  "When those decisions run on systems the country owns, the saving, the data and the skill all stay in Pakistan."),
               sec("Why it matters", "An AI you rent learns for its vendor. <em>One you own learns for you.</em>",
                   "Every run, outcome and correction stays in the institution's memory and makes the next run sharper. "
                   "When a better model ships, the institution swaps the model and keeps everything it learned.", cls="tint"),
               sec("The four layers", "Models, ontology, agents <em>and memory.</em>",
-                  "Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on the ontology and Hyper Engram memory that learns from every run.",
+                  "Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on the ontology and Hyper Engram memory that learns from every run. Each layer is held by the institution.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/stack/">See the four layers</a></div>'),
               cards([("/ai-for-state-owned-enterprises/", "For", "State owned enterprises"), ("/ai-for-government/", "For", "Government institutions"),
                      ("/hyper-ontology/", "The ontology", "Hyper Ontology"), ("/agents/", "Agents and memory", "Pragma and Engram"),
@@ -745,7 +791,7 @@ def blog(cta):
     <p class="mono by">{e(nice_date(m["date"]))} · Muhammad Umar · Cofounder, Pakistan Stack</p>
 {md(m["body"])}
     <div class="cta">{links}</div>
-    <p class="mono more">More from Pakistan Stack: <a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a></p>
+    <p class="mono more">More from Pakistan Stack: <a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a></p>
   </article>
 </section>""", cta])
         write(f'/blog/{m["slug"]}/', f'{m.get("seo_title") or m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)
@@ -754,7 +800,7 @@ def blog(cta):
                     f'Canonical: {url}\n\n{m["body"]}\n')
     index = "\n\n".join([
         hero("Blog", "One problem at a time, solved in the open.",
-             "Each post takes one public problem at a Pakistani institution and shows the design that solves it.", cta=False),
+             "Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own.", cta=False),
         post_cards(ps), cta])
     write("/blog/", "Blog | AI for Pakistan's State Owned Enterprises | Pakistan Stack",
           "One public problem at a Pakistani institution in every post, and the AI design that solves it. "
@@ -838,6 +884,7 @@ def llms():
     order = sorted(TITLES, key=lambda p: (p != "/", p.startswith("/blog/"), p.startswith("/ontology/"), p))
     lines = ["# Pakistan Stack", "",
              "> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. "
+             "The system is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan. "
              "Our ambitious goal is to save $2 billion in automated decision making. Pakistan Stack is a CodeNinja Atoms product.",
              ""]
     for q, a in FAQ:

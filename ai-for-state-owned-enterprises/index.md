@@ -4,11 +4,11 @@ State owned enterprises
 
 # AI for Pakistan's state owned enterprises. 
 
-Pakistan Stack puts an ontology and AI agents inside each enterprise, so routine decisions run on rules the enterprise owns, with a named officer approving each one. Request a trial See Aineko work §01 The current state 
+Pakistan Stack puts an ontology and AI agents inside each enterprise, so routine decisions run on rules the enterprise owns, with a named officer approving each one. By design, the models, the records and the learning stay in Pakistan. Request a trial See Aineko work §01 The current state 
 
 ## The losses are public. The decisions behind them sit in separate systems. 
 
-In the six months to December 2025, 23 loss making federal enterprises lost Rs342.8 billion, the Finance Division reported . The report places the heaviest share in power distribution, as Profit also reported on 6 October 2026. §02 How 
+In the six months to December 2025, 23 loss making federal enterprises lost Rs342.8 billion, the Finance Division reported . The report names power distribution, transport and infrastructure as its most significant pressure points, and Profit covered it on 6 October 2026. §02 How 
 
 ## One model of the enterprise, built in house. 
 
@@ -26,11 +26,15 @@ Agents on the ontology match what was sent with what was billed, rank the cases 
 
 ### Aineko → Deployed as 
 
-### Four sovereign layers → §04 Sovereign by design 
+### Four sovereign layers → §04 The national interest 
+
+## The saving stays in Pakistan. So does the system that found it. 
+
+The enterprises that carry the fiscal burden decide faster, and on the record. Each one holds its own models, its own ontology and its own memory, so every year of work makes its own system better. §05 Sovereign by design 
 
 ## It runs inside the institution, inside Pakistan. 
 
-Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. §05 The goal 
+Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. It is built with the institution's own engineers, and there is no license to renew. What sovereign AI means for Pakistan §06 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 

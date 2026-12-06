@@ -1,10 +1,14 @@
 # Pakistan Stack
 
-> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. Our ambitious goal is to save $2 billion in automated decision making. Pakistan Stack is a CodeNinja Atoms product.
+> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. The system is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making. Pakistan Stack is a CodeNinja Atoms product.
 
 ## What is Pakistan Stack?
 
-Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. Our ambitious goal is to save $2 billion in automated decision making.
+Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making.
+
+## What does sovereign AI mean for Pakistan?
+
+It means Pakistan's institutions hold every part of the AI that decides for them. Open weight models run on hardware they own. The system is built so that records stay in Pakistan, under Pakistani law. Agents act on an ontology and rules the institution wrote, and a named officer approves each consequential action. What the system learns improves the institution's own models. It is built with the institution's own engineers, and there is no license to renew.
 
 ## Who is building Pakistan Stack?
 
@@ -12,11 +16,11 @@ Pakistan Stack is a CodeNinja Atoms product. Its leadership is Muhammad Umar, Mu
 
 ## How does Pakistan Stack use AI in state owned enterprises?
 
-It builds one governed model of the enterprise: every asset, account, contract and approval. Agents on that model draft routine decisions, and a named officer approves each one. The system runs on open weight models and hardware the enterprise owns, inside Pakistan.
+It builds one governed model of the enterprise: every asset, account, contract and approval. Agents on that model draft routine decisions, and a named officer approves each one. The system runs on open weight models and hardware the enterprise owns, inside Pakistan. What it learns stays with the enterprise.
 
 ## What does Pakistan Stack include?
 
-Four layers: sovereign open weight models, Hyper Ontology, Hyper Pragma for agents and Hyper Engram for memory. It publishes open reference designs and ontologies for Pakistani industry, from power and gas to mining, agriculture and manufacturing.
+Four layers: sovereign open weight models, Hyper Ontology, Hyper Pragma for agents and Hyper Engram for memory. It publishes open reference designs and ontologies for Pakistani industry, from power and gas to mining, agriculture and manufacturing. Each layer is held by the institution and runs inside Pakistan.
 
 
 ---
@@ -31,7 +35,31 @@ Our ambitious goal is to save $2 billion in automated decision making.
 
 Sovereign models. Deployed inside your walls. Request a trial See Aineko work 
 
-Hover the graph · every point is an ontology object Scroll to explore ↓ 
+Hover the graph · every point is an ontology object Scroll to explore ↓ §01 Sovereignty 
+
+## Pakistan's institutions should own the AI that runs them. 
+
+Sovereignty in AI means the country holds every part of the system that decides for it. The models, the hardware, the records, the rules and the learning stay with the institution, inside Pakistan and under Pakistani law. Pakistan Stack is built so that each part is owned here. 
+
+What sovereignty means for Pakistan 
+
+01 Hold 
+
+### Models, compute and data, inside Pakistan 
+
+Open weight models the institution holds and can inspect, served from hardware it owns, on premises or air gapped. The system is built so that its records stay inside its walls, under Pakistani law. 
+
+02 Govern 
+
+### Meaning and decisions, written by the institution 
+
+The ontology is the institution written down as code it owns. Agents act on rules the institution wrote. A named officer approves each consequential action, and every action is on the record. 
+
+03 Keep 
+
+### Learning, talent and continuity, kept in the country 
+
+What the system learns stays with the institution and improves its own models. It is built with Pakistani engineers, who own it and can read all of it. There is no license to renew, and a better model drops in underneath. Sovereign AI for Pakistan The four sovereign layers 
 
 ## Why we are building Pakistan Stack. 
 
@@ -41,7 +69,7 @@ Meet Aineko
 
 ## Describe your operation. Aineko builds the ontology. 
 
-Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
+Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. The code it writes belongs to the institution. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
 
 Semantics Modelled Haul Truck, Shovel Loader, Fixed Camera and Maintenance Work Order, and linked each order to the equipment it affects. Meaning Recorded that your teams also say Repair Ticket and Service Order. Kinetics Wrote the lifecycle. Work can only start on an assigned order. Agents Opened the gateway, so other agents follow the same rule. Application Built the application from the ontology. Ready for your review. 
 
@@ -83,7 +111,7 @@ The idea
 
 What databases are to humans, ontologies are to agents. 
 
-A database stores rows for people who already know what they mean. An ontology holds the meaning itself: the things your business runs on, how they connect and what may be done to them. Give an agent a database and it guesses. Give it an ontology and it resolves. How it works Our point of view Ontologies by industry 11 reference designs for Pakistan 6 industries modelled 154 ontology objects published 11 papers, each with a DOI 
+A database stores rows for people who already know what they mean. An ontology holds the meaning itself: the things your business runs on, how they connect and what may be done to them. Give an agent a database and it guesses. Give it an ontology and it resolves. An institution that owns its ontology owns the meaning its agents work from. How it works Our point of view Ontologies by industry 11 reference designs for Pakistan 6 industries modelled 154 ontology objects published 11 papers, each with a DOI 
 
 Open research by CodeNinja Atoms. Open papers, open object models, open data. 
 
@@ -91,7 +119,7 @@ For enterprise engineering teams
 
 ## The foundation for your ontology factory. 
 
-Model, build, review and ship the software your operation runs on, with coding agents that work from your ontology. 
+Model, build, review and ship the software your operation runs on, with coding agents that work from your ontology. The capacity to build it stays in Pakistan. 
 
 01 Control 
 
@@ -109,11 +137,11 @@ Every action routes to a rule, a model or a person. Every change to the model is
 
 ### Software you own outright 
 
-What your team builds stays an asset on your books: the ontology, the applications and the memory. §01 The platform 
+What your team builds stays an asset on your books: the ontology, the applications and the memory. §02 The platform 
 
 ## One agent, one ontology, and everything built on it. 
 
-Each part has its own page. Start with Aineko to watch an ontology being built. The coding agent 
+Each part has its own page. Start with Aineko to watch an ontology being built. Each part serves one end: an institution that owns its AI. The coding agent 
 
 ### Aineko → The ontology 
 
@@ -129,7 +157,7 @@ What changes · State owned enterprises and government institutions
 
 ## Autonomy for every institution. Bureaucracy out of every decision. 
 
-One governed picture of the operation. Agents decide what the rules already cover. People decide the rest. 
+One governed picture of the operation. Agents decide what the rules already cover. People decide the rest. By design, that picture stays inside the institution, inside Pakistan. 
 
 A decision today Section Deputy Director Finance Audit Board Chair 
 
@@ -155,11 +183,11 @@ Automated decisions
 
 ### Millions of dollars, decided on the record 
 
-Procurement, billing, maintenance and losses decided by governed rules and agents, each traceable to the rule, the data and the person accountable. §02 Point of view 
+Procurement, billing, maintenance and losses decided by governed rules and agents, each traceable to the rule, the data and the person accountable. §03 Point of view 
 
 ## Enterprise software is not a coding problem. It is a meaning problem. 
 
-Agents can already write code faster than any team. What they cannot know is what an order, a meter or a work permit means inside your company. That knowledge is the real asset, and today it lives in vendor schemas and in people's heads. 
+Agents can already write code faster than any team. What they cannot know is what an order, a meter or a work permit means inside your company. That knowledge is the real asset, and today it lives in vendor schemas and in people's heads. It belongs with the institution, in Pakistan, as code it owns. 
 
 01 
 
@@ -177,15 +205,15 @@ Speed pointed at the wrong model only gets you to the wrong system sooner.
 
 ### The model of your business belongs on your balance sheet. 
 
-It should be an asset your engineers own and improve, never a license you renew. §03 Build, never rent 
+It should be an asset your engineers own and improve, never a license you renew. §04 Build, never rent 
 
 ## The software you buy was modelled on someone else's business. 
 
-An imported platform arrives with its own idea of an order, a customer and a shift. You pay to bend your company to fit it, then pay again every year to keep it. With coding agents, building your own model is now the cheaper path. Buying a platform Pakistan Stack Model The vendor's objects Your objects, your words Ownership A license you renew Ontology as Code, in your repository Talent Their consultants fly in Your engineers, with agents Data Leaves your perimeter Never leaves your walls Models A rented endpoint abroad Open weights on your hardware Change Wait for their roadmap Ship it this week §04 From the blog 
+An imported platform arrives with its own idea of an order, a customer and a shift. You pay to bend your company to fit it, then pay again every year to keep it. With coding agents, building your own model is now the cheaper path. Buying a platform Pakistan Stack Model The vendor's objects Your objects, your words Ownership A license you renew Ontology as Code, in your repository Talent Their consultants fly in Your engineers, with agents Data Leaves your perimeter Never leaves your walls Models A rented endpoint abroad Open weights on your hardware Learning Improves the vendor's product Stays in your memory and your models Change Wait for their roadmap Ship it this week Continuity Ends when the license ends A better model drops in, and the learning is kept §05 From the blog 
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Read the blog 6 December 2026 · Canal irrigation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 6 December 2026 · Canal irrigation 
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 
@@ -199,11 +227,11 @@ A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine 
 
 SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. → 
 
-§05 · Ontologies by industry 
+§06 · Ontologies by industry 
 
 ## An ontology for every industry that runs Pakistan. 
 
-Each one starts from a reference design built for a Pakistani operation and published in the open: what to sense, where each model runs, what the object model holds and who approves every action. 
+Each one starts from a reference design built for a Pakistani operation and published in the open: what to sense, where each model runs, what the object model holds and who approves every action. The institution takes the design and owns what it builds from it. 
 
 01 · Ontology for 
 
@@ -283,7 +311,11 @@ Our ambitious goal is to save $2 billion in automated decision making across Pak
 
 ## What is Pakistan Stack? 
 
-Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. Our ambitious goal is to save $2 billion in automated decision making. 
+Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making. 
+
+### What does sovereign AI mean for Pakistan? 
+
+It means Pakistan's institutions hold every part of the AI that decides for them. Open weight models run on hardware they own. The system is built so that records stay in Pakistan, under Pakistani law. Agents act on an ontology and rules the institution wrote, and a named officer approves each consequential action. What the system learns improves the institution's own models. It is built with the institution's own engineers, and there is no license to renew. 
 
 ### Who is building Pakistan Stack? 
 
@@ -291,11 +323,11 @@ Pakistan Stack is a CodeNinja Atoms product. Its leadership is Muhammad Umar, Mu
 
 ### How does Pakistan Stack use AI in state owned enterprises? 
 
-It builds one governed model of the enterprise: every asset, account, contract and approval. Agents on that model draft routine decisions, and a named officer approves each one. The system runs on open weight models and hardware the enterprise owns, inside Pakistan. 
+It builds one governed model of the enterprise: every asset, account, contract and approval. Agents on that model draft routine decisions, and a named officer approves each one. The system runs on open weight models and hardware the enterprise owns, inside Pakistan. What it learns stays with the enterprise. 
 
 ### What does Pakistan Stack include? 
 
-Four layers: sovereign open weight models, Hyper Ontology, Hyper Pragma for agents and Hyper Engram for memory. It publishes open reference designs and ontologies for Pakistani industry, from power and gas to mining, agriculture and manufacturing. §02 About 
+Four layers: sovereign open weight models, Hyper Ontology, Hyper Pragma for agents and Hyper Engram for memory. It publishes open reference designs and ontologies for Pakistani industry, from power and gas to mining, agriculture and manufacturing. Each layer is held by the institution and runs inside Pakistan. §02 About 
 
 ## About Pakistan Stack 
 
@@ -304,6 +336,8 @@ Our mission
 The most important institutions of Pakistan, its banks, its grids, its mills, its ports and its mines, run on software that was designed somewhere else, for someone else, and is rented back to them every year. 
 
 We are passionate about what AI can do for these institutions. But the operating model of a country's enterprises cannot be outsourced to a handful of distant vendors and one or two centralized AI companies. 
+
+The operating model of a country's institutions is a national asset. It belongs in the country, with the people who answer for it: its own models, its own data, its own rules and its own engineers. 
 
 The way forward is for Pakistani enterprises to build their own, on rails the country shares and on AI it controls. That is the mission of Pakistan Stack. 
 
@@ -345,21 +379,21 @@ Hyper Pragma
 
 ### Agents that run the operation 
 
-Scheduled agents watch, triage, maintain and audit. Each action routes to a rule, a model or a person, and a judge grades every run in plain words. 
+Scheduled agents watch, triage, maintain and audit. Each action routes to a rule, a model or a person, and a judge grades every run in plain words. The rules are the institution's own. 
 
 Hyper Engram 
 
 ### Memory that trains your models 
 
-Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory. §02 Hyper Pragma 
+Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory. The models it trains are the institution's own. §02 Hyper Pragma 
 
 ## Agents that run the operation, on your rules. 
 
-Pragma puts agents on the ontology. They watch, triage, maintain and audit on a schedule. Every action routes to a rule, a model or a person, and a judge grades each run in plain words. §03 Hyper Engram 
+Pragma puts agents on the ontology. They watch, triage, maintain and audit on a schedule. Every action routes to a rule, a model or a person, and a judge grades each run in plain words. The rules are the institution's own, and consequential actions wait for a named officer. §03 Hyper Engram 
 
 ## Memory that makes the next run better than the last. 
 
-Engram keeps what the agents learn. Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory. §04 Sovereign by design 
+Engram keeps what the agents learn. Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory. The system is built so that this memory stays inside the institution. §04 Sovereign by design 
 
 ## Inside your walls. Under your law. 
 
@@ -375,6 +409,12 @@ Pakistan Stack is deployed inside your perimeter by engineers who work beside yo
 
 - Yours to keep The ontology, the code and the lessons stay with you. 
 
+- Under Pakistani law The system is built so that records stay inside the institution and inside Pakistan. 
+
+- Built with your engineers Our engineers work beside your team. Your team owns what is built and can read every line. 
+
+- Continuity A better model drops in underneath, and everything learned is kept. 
+
 Start here 
 
 ## Bring one operation and one team. Ship your first ontology. 
@@ -389,7 +429,7 @@ Government institutions
 
 # AI for government in Pakistan. 
 
-Pakistan Stack gives ministries, regulators and public bodies an ontology of their own work and AI agents that run on it, inside their own walls. Request a trial See Aineko work §01 The current state 
+Pakistan Stack gives ministries, regulators and public bodies an ontology of their own work and AI agents that run on it, inside their own walls. It is designed so that every record stays in Pakistan, under Pakistani law. Request a trial See Aineko work §01 The current state 
 
 ## Every decision crosses many offices. Each one keeps its own record. 
 
@@ -411,11 +451,15 @@ Agents check each case against the rules, draft the next step and route it to th
 
 ### State owned enterprises → Deployed as 
 
-### Sovereign AI → §04 Sovereign by design 
+### Sovereign AI → §04 The national interest 
+
+## Public decisions on systems the state itself holds. 
+
+The rules are the institution's own, written down as code it owns. The models run on its own hardware, its engineers build alongside ours, and the system is designed so that the record of every decision stays with the institution. §05 Sovereign by design 
 
 ## It runs inside the institution, inside Pakistan. 
 
-Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. §05 The goal 
+Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. It is built with the institution's own engineers, and there is no license to renew. What sovereign AI means for Pakistan §06 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 
@@ -435,11 +479,11 @@ State owned enterprises
 
 # AI for Pakistan's state owned enterprises. 
 
-Pakistan Stack puts an ontology and AI agents inside each enterprise, so routine decisions run on rules the enterprise owns, with a named officer approving each one. Request a trial See Aineko work §01 The current state 
+Pakistan Stack puts an ontology and AI agents inside each enterprise, so routine decisions run on rules the enterprise owns, with a named officer approving each one. By design, the models, the records and the learning stay in Pakistan. Request a trial See Aineko work §01 The current state 
 
 ## The losses are public. The decisions behind them sit in separate systems. 
 
-In the six months to December 2025, 23 loss making federal enterprises lost Rs342.8 billion, the Finance Division reported . The report places the heaviest share in power distribution, as Profit also reported on 6 October 2026. §02 How 
+In the six months to December 2025, 23 loss making federal enterprises lost Rs342.8 billion, the Finance Division reported . The report names power distribution, transport and infrastructure as its most significant pressure points, and Profit covered it on 6 October 2026. §02 How 
 
 ## One model of the enterprise, built in house. 
 
@@ -457,11 +501,15 @@ Agents on the ontology match what was sent with what was billed, rank the cases 
 
 ### Aineko → Deployed as 
 
-### Four sovereign layers → §04 Sovereign by design 
+### Four sovereign layers → §04 The national interest 
+
+## The saving stays in Pakistan. So does the system that found it. 
+
+The enterprises that carry the fiscal burden decide faster, and on the record. Each one holds its own models, its own ontology and its own memory, so every year of work makes its own system better. §05 Sovereign by design 
 
 ## It runs inside the institution, inside Pakistan. 
 
-Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. §05 The goal 
+Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. It is built with the institution's own engineers, and there is no license to renew. What sovereign AI means for Pakistan §06 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 
@@ -481,13 +529,13 @@ Aineko · The coding agent
 
 # Describe your operation. Aineko builds the ontology. 
 
-Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application. Request a trial See Aineko work 
+Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application. It runs on open weight models inside your institution. Request a trial See Aineko work 
 
 Meet Aineko 
 
 ## Describe your operation. Aineko builds the ontology. 
 
-Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
+Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. The code it writes belongs to the institution. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
 
 Semantics Modelled Haul Truck, Shovel Loader, Fixed Camera and Maintenance Work Order, and linked each order to the equipment it affects. Meaning Recorded that your teams also say Repair Ticket and Service Order. Kinetics Wrote the lifecycle. Work can only start on an assigned order. Agents Opened the gateway, so other agents follow the same rule. Application Built the application from the ontology. Ready for your review. 
 
@@ -527,7 +575,7 @@ Illustrative session · a mining safety ontology built on Hyper Ontology §01 Th
 
 ## Build your ontology factory. 
 
-Turn business intent and the systems you already run into validated production software. Agents plan, build and verify. Your team sets the goals and the policies. 
+Turn business intent and the systems you already run into validated production software. Agents plan, build and verify. Your team sets the goals and the policies. It owns what is built. 
 
 workOrderNumber orderStatus priorityLevel one shared model 
 
@@ -591,7 +639,7 @@ Request a trial
 
 # Start with one operation. 
 
-Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial. §01 Talk to us 
+Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial. The trial runs inside your own walls. §01 Talk to us 
 
 ## One short form. A person reads it. 
 
@@ -607,11 +655,11 @@ Developers
 
 # Your engineers build it. Your institution owns it. 
 
-A studio to model in, a repository to review in and a gateway your agents call. Ontology as Code, end to end. Request a trial See Aineko work §01 Developers 
+A studio to model in, a repository to review in and a gateway your agents call. Ontology as Code, end to end. The skill to build and run it stays with Pakistani engineers. Request a trial See Aineko work §01 Developers 
 
 ## Built for the engineers inside your enterprise. 
 
-Your developers stay in charge. They model in the studio, keep the ontology in their own repository and connect the coding agent they already use. 
+Your developers stay in charge. They model in the studio, keep the ontology in their own repository and connect the coding agent they already use. What they build, and the skill to build it, stays in Pakistan. 
 
 Studio 
 
@@ -633,7 +681,7 @@ A governed gateway lets coding agents read the ontology and act through it, unde
 
 ## Plugs into the systems you already run. 
 
-The ontology sits on top of your systems of record and reads them where they are. Nothing is migrated, and nobody is asked to open another dashboard. SAP PM SAP EHS SAP QM SCADA historian Distributed control system Manufacturing execution system Quality management system Maintenance management Meter data management Customer information and billing Geographic information system Laboratory system Permit to work Equipment telematics Weighbridge Torque tool controllers 
+The ontology sits on top of your systems of record and reads them where they are. It is designed so that the records stay inside the institution. Nothing is migrated, and nobody is asked to open another dashboard. SAP PM SAP EHS SAP QM SCADA historian Distributed control system Manufacturing execution system Quality management system Maintenance management Meter data management Customer information and billing Geographic information system Laboratory system Permit to work Equipment telematics Weighbridge Torque tool controllers 
 
 Sources of record named in the published Pakistan reference designs Watch 
 
@@ -659,7 +707,7 @@ Swipe the drawing →
 
 # Every enterprise already has a twin. It is scattered across a dozen systems and a hundred heads. Hyper Ontology writes it down once. 
 
-Your team describes the business in its own words. Aineko writes it down as Ontology as Code: the meaning, the rules and the actions of your enterprise, held as code in your own repository. Every ontology is code, and every ontology carries its own application builder. 
+Your team describes the business in its own words. Aineko writes it down as Ontology as Code: the meaning, the rules and the actions of your enterprise, held as code in your own repository. It is the meaning of the institution, held as code it owns. Every ontology is code, and every ontology carries its own application builder. 
 
 OaC · Ontology as Code 
 
@@ -697,7 +745,7 @@ Every ontology ships with a gateway that tells agents what exists, what it means
 
 ## Plugs into the systems you already run. 
 
-The ontology sits on top of your systems of record and reads them where they are. Nothing is migrated, and nobody is asked to open another dashboard. SAP PM SAP EHS SAP QM SCADA historian Distributed control system Manufacturing execution system Quality management system Maintenance management Meter data management Customer information and billing Geographic information system Laboratory system Permit to work Equipment telematics Weighbridge Torque tool controllers 
+The ontology sits on top of your systems of record and reads them where they are. It is designed so that the records stay inside the institution. Nothing is migrated, and nobody is asked to open another dashboard. SAP PM SAP EHS SAP QM SCADA historian Distributed control system Manufacturing execution system Quality management system Maintenance management Meter data management Customer information and billing Geographic information system Laboratory system Permit to work Equipment telematics Weighbridge Torque tool controllers 
 
 Sources of record named in the published Pakistan reference designs Built by 
 
@@ -725,15 +773,41 @@ AI that an institution owns end to end: open weight models, its own hardware, it
 
 ## Own the model, the data and what the system learns. 
 
-Sovereign AI is frontier open weight models hosted by the institution itself, in the country. Nothing about its customers, its network or its decisions reaches a foreign model service. §02 Why it matters 
+Sovereign AI is frontier open weight models hosted by the institution itself, in the country. Nothing about its customers, its network or its decisions reaches a foreign model service. §02 The parts of sovereignty 
+
+## Nine things a Pakistani institution holds. 
+
+Sovereignty is complete when each of these sits with the institution, inside Pakistan. 
+
+- Models Open weight models the institution holds and can inspect, served inside Pakistan. The endpoint, its price and its behaviour are the institution's own. 
+
+- Compute Hardware the institution or the country owns, on premises, and air gapped where the work requires it. 
+
+- Data The system is built so that records stay inside the institution and inside Pakistan, under Pakistani law. 
+
+- Meaning The ontology is the institution written down as code it owns. Ontology as Code, in its own repository. 
+
+- Decisions Agents act on rules the institution wrote. A named officer approves each consequential action. Every action is on the record. 
+
+- Memory and learning What the system learns stays with the institution and trains its own models. Skills go into the weights, knowledge stays in memory. 
+
+- Understanding The institution can read the ontology, the rules and the record of every run, and inspect the weights it holds. Holding the weights is the start. Understanding what runs is the larger part of ownership. 
+
+- Talent Built with Pakistani engineers, who own what is built and work with coding agents. The capacity stays in the country. 
+
+- Continuity There is no license to renew. A better model drops in underneath, and everything learned is kept. §03 The national interest 
+
+## The institutions that carry the fiscal burden decide faster, on the record. 
+
+State owned enterprises and public bodies make the decisions that shape the public accounts. When those decisions run on systems the country owns, the saving, the data and the skill all stay in Pakistan. §04 Why it matters 
 
 ## An AI you rent learns for its vendor. One you own learns for you. 
 
-Every run, outcome and correction stays in the institution's memory and makes the next run sharper. When a better model ships, the institution swaps the model and keeps everything it learned. §03 The four layers 
+Every run, outcome and correction stays in the institution's memory and makes the next run sharper. When a better model ships, the institution swaps the model and keeps everything it learned. §05 The four layers 
 
 ## Models, ontology, agents and memory. 
 
-Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on the ontology and Hyper Engram memory that learns from every run. See the four layers For 
+Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on the ontology and Hyper Engram memory that learns from every run. Each layer is held by the institution. See the four layers For 
 
 ### State owned enterprises → For 
 
@@ -743,7 +817,7 @@ Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on 
 
 ### Pragma and Engram → One problem at a time 
 
-### The blog → §04 The goal 
+### The blog → §06 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 
@@ -763,11 +837,11 @@ The Stack
 
 # Four layers. All of them yours. 
 
-Sovereign models at the base, the ontology above them, agents on the ontology and memory that learns from every run. §01 The Pakistan Stack 
+Sovereign models at the base, the ontology above them, agents on the ontology and memory that learns from every run. Each layer is held by the institution and runs inside Pakistan. §01 The Pakistan Stack 
 
 ## Shared rails for building, owned in Pakistan. 
 
-A country moves faster when its enterprises stop rebuilding the same foundations. Pakistan Stack is four shared layers for building enterprise software, each one running inside the country. 
+A country moves faster when its enterprises stop rebuilding the same foundations. Pakistan Stack is four shared layers for building enterprise software, each one running inside the country. Each layer is sovereign: held by the institution, under Pakistani law. 
 
 Four layers · one stack 
 
@@ -777,7 +851,19 @@ Four layers · one stack
 
 - 03 Hyper Pragma Agents that build on the ontology and run the operation 
 
-- 04 Hyper Engram Memory and training that improve with every run §02 Sovereign by design 
+- 04 Hyper Engram Memory and training that improve with every run §02 Sovereign layers 
+
+## What the institution holds, layer by layer. 
+
+Each layer answers one question of sovereignty. Who holds the model, who owns the meaning, who decides and who keeps the learning. 
+
+- Models and compute Open weight models the institution holds and can inspect, on hardware it owns in Pakistan, air gapped where the work requires it. 
+
+- Hyper Ontology The institution written down as code it owns. Ontology as Code, in its own repository, readable by its own engineers. 
+
+- Hyper Pragma Agents act on rules the institution wrote. A named officer approves each consequential action, and every action is on the record. 
+
+- Hyper Engram What the system learns stays with the institution and trains its own models. A better model drops in underneath, and the learning is kept. §03 Sovereign by design 
 
 ## Inside your walls. Under your law. 
 
@@ -792,6 +878,22 @@ Pakistan Stack is deployed inside your perimeter by engineers who work beside yo
 - A record of every action Who or what did it, on which object, and why. 
 
 - Yours to keep The ontology, the code and the lessons stay with you. 
+
+- Under Pakistani law The system is built so that records stay inside the institution and inside Pakistan. 
+
+- Built with your engineers Our engineers work beside your team. Your team owns what is built and can read every line. 
+
+- Continuity A better model drops in underneath, and everything learned is kept. The thesis 
+
+### Sovereign AI for Pakistan → For 
+
+### State owned enterprises → For 
+
+### Government institutions → Built by 
+
+### Aineko → Built with 
+
+### Your engineers → 
 
 Start here 
 
@@ -1227,7 +1329,7 @@ Source: The adapter tier
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. Barrage and head regulator gauge records The telemetry system Gauge reader diaries Indent and release ledgers Rotation schedules per distributary The complaint register The revenue crop records The operator's farm register The operator's farm records The site sensor feeds The big data and analytics repository (BDAR) The operator's directory The dashboard's role-based access control The dashboard The adapter tier §04 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, agriculture and water records stay with the operator, in Pakistan. These are the sources the designs above read from. Barrage and head regulator gauge records The telemetry system Gauge reader diaries Indent and release ledgers Rotation schedules per distributary The complaint register The revenue crop records The operator's farm register The operator's farm records The site sensor feeds The big data and analytics repository (BDAR) The operator's directory The dashboard's role-based access control The dashboard The adapter tier §04 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -1243,7 +1345,9 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your agriculture and water ontology in house. Request a trial See Aineko work
+## Build your agriculture and water ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about agriculture and water stays with the operator, in Pakistan. Request a trial See Aineko work
 
 ---
 
@@ -1257,7 +1361,7 @@ Every body, weld and torque result traced from the station to the supplier lot. 
 
 Built from real operations in Pakistan 
 
-Do not start from an empty page. Start from an ontology your industry already uses. 1 reference designs 16 objects modelled 12 typed links between them 5 sources of record read §01 Reference design 
+Do not start from an empty page. Start from an ontology your industry already uses. 1 reference design 16 objects modelled 12 typed links between them 5 sources of record read §01 Reference design 
 
 ## Weld and assembly quality in a vehicle plant 
 
@@ -1479,7 +1583,7 @@ actor
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. Manufacturing execution system Robot and weld controller logs Torque tool controllers Supplier parts receiving records Quality management system §03 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, automotive and manufacturing records stay with the operator, in Pakistan. These are the sources the designs above read from. Manufacturing execution system Robot and weld controller logs Torque tool controllers Supplier parts receiving records Quality management system §03 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -1495,7 +1599,9 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your automotive and manufacturing ontology in house. Request a trial See Aineko work
+## Build your automotive and manufacturing ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about automotive and manufacturing stays with the operator, in Pakistan. Request a trial See Aineko work
 
 ---
 
@@ -1509,7 +1615,7 @@ A remote site that keeps working when the link does not. Request a trial See Ain
 
 Built from real operations in Pakistan 
 
-Do not start from an empty page. Start from an ontology your industry already uses. 1 reference designs 15 objects modelled 13 typed links between them 7 sources of record read §01 Reference design 
+Do not start from an empty page. Start from an ontology your industry already uses. 1 reference design 15 objects modelled 13 typed links between them 7 sources of record read §01 Reference design 
 
 ## A remote mine on a satellite link 
 
@@ -1725,7 +1831,7 @@ Source: The site historian for power and water
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. The project controls system The construction management and permit to work system The camp and workforce management system The equipment telematics and maintenance system The supply and logistics tracking system The health, safety and environment system The site historian for power and water §03 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, mining records stay with the operator, in Pakistan. These are the sources the designs above read from. The project controls system The construction management and permit to work system The camp and workforce management system The equipment telematics and maintenance system The supply and logistics tracking system The health, safety and environment system The site historian for power and water §03 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -1741,7 +1847,9 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your mining ontology in house. Request a trial See Aineko work
+## Build your mining ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about mining stays with the operator, in Pakistan. Request a trial See Aineko work
 
 ---
 
@@ -2345,7 +2453,7 @@ record
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. SAP PM SAP EHS SAP SAP QM SCADA historian Raised by a detection model Raised by an agent The operator's identity provider Centralized gauging software Loop wiring records The service order Site hazardous-area register The integrity monitor The system of context The operator's procurement record The OEM The operator's HSE permit system The service provider's roster The operator's directory The direct current system's configuration record, read only The operator's data package, read only §05 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, oil and gas records stay with the operator, in Pakistan. These are the sources the designs above read from. SAP PM SAP EHS SAP SAP QM SCADA historian Raised by a detection model Raised by an agent The operator's identity provider Centralized gauging software Loop wiring records The service order Site hazardous-area register The integrity monitor The system of context The operator's procurement record The OEM The operator's HSE permit system The service provider's roster The operator's directory The direct current system's configuration record, read only The operator's data package, read only §05 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -2361,7 +2469,9 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your oil and gas ontology in house. Request a trial See Aineko work
+## Build your oil and gas ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about oil and gas stays with the operator, in Pakistan. Request a trial See Aineko work
 
 ---
 
@@ -2757,7 +2867,7 @@ Source: The DCS
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. The geographic information system of the network The energy audit records per feeder and transformer The customer information and billing system The meter data management system The meter reading and inspection app The theft case register The DCS Hyper Ontology Document Management System §04 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, power and utilities records stay with the operator, in Pakistan. These are the sources the designs above read from. The geographic information system of the network The energy audit records per feeder and transformer The customer information and billing system The meter data management system The meter reading and inspection app The theft case register The DCS Hyper Ontology Document Management System §04 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -2773,7 +2883,9 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your power and utilities ontology in house. Request a trial See Aineko work
+## Build your power and utilities ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about power and utilities stays with the operator, in Pakistan. Request a trial See Aineko work
 
 ---
 
@@ -3225,7 +3337,7 @@ Source: The mill's weighbridge
 
 ## It reads the systems you already run. 
 
-The ontology is a projection of your systems of record, never another copy. These are the sources the designs above read from. The maintenance management system (equipment hierarchy) The maintenance management system The distributed control system and its historian The shift log Derived from the distributed control system and its historian The inspection and corrosion monitoring records The vibration monitoring system on the large compressors The laboratory system The turnaround planning system The restart agent's draft, confirmed by the shift superintendent Mill register The operator's central production record The mill's filings The authority's staff directory The mill's weighbridge §04 Other industries 
+The ontology is a projection of your systems of record, never another copy. By design, steel and fertilizer records stay with the operator, in Pakistan. These are the sources the designs above read from. The maintenance management system (equipment hierarchy) The maintenance management system The distributed control system and its historian The shift log Derived from the distributed control system and its historian The inspection and corrosion monitoring records The vibration monitoring system on the large compressors The laboratory system The turnaround planning system The restart agent's draft, confirmed by the shift superintendent Mill register The operator's central production record The mill's filings The authority's staff directory The mill's weighbridge §04 Other industries 
 
 ## An ontology for every industry that runs Pakistan. Ontology for 
 
@@ -3241,7 +3353,9 @@ The ontology is a projection of your systems of record, never another copy. Thes
 
 Start here 
 
-## Build your steel and fertilizer ontology in house. Request a trial See Aineko work
+## Build your steel and fertilizer ontology in house. 
+
+Built with your engineers and owned by your institution. What it learns about steel and fertilizer stays with the operator, in Pakistan. Request a trial See Aineko work
 
 ---
 
@@ -3251,7 +3365,7 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. 6 December 2026 · Canal irrigation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 6 December 2026 · Canal irrigation 
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 
@@ -3379,7 +3493,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
 
 Start here 
 
@@ -3475,7 +3589,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
 
 Start here 
 
@@ -3579,7 +3693,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
 
 Start here 
 
@@ -3679,7 +3793,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
 
 Start here 
 
