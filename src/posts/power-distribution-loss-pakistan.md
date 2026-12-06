@@ -1,5 +1,6 @@
 ---
 title: Find the loss, not the village: AI for power distribution losses in Pakistan
+seo_title: AI for Power Distribution Losses in Pakistan
 subtitle: A transformer cannot tell who paid. An AI the distribution company owns can.
 date: 2026-12-03
 institution: Power distribution

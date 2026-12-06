@@ -117,6 +117,17 @@ def object_card(o, labels):
     return "".join(out)
 
 
+def ont_desc(name, line):
+    """Meta description for an industry ontology page: at least 120 characters, never over 160."""
+    d = f"An ontology for {name.lower()} in Pakistan. {line}"
+    for tail in (" Built on open reference designs and owned by the institution, inside Pakistan.",
+                 " Built on open reference designs and owned by the institution.",
+                 " Owned by the institution, inside Pakistan."):
+        if len(d) < 125 and len(d + tail) <= 158:
+            return d + tail
+    return d
+
+
 def page(slug, name, line, designs):
     data = [(s, t, load(s)) for s, t in designs]
     n_obj = sum(len(d["objects"]) for _, _, d in data)
@@ -153,9 +164,9 @@ def page(slug, name, line, designs):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ontology for {e(name)} in Pakistan | Pakistan Stack</title>
-<meta name="description" content="An ontology for {e(name.lower())} in Pakistan. {e(line)}">
+<meta name="description" content="{e(ont_desc(name, line))}">
 <link rel="canonical" href="https://pakistanstack.com/ontology/{slug}/">
-{meta_tags(f"/ontology/{slug}/", f"Ontology for {name} in Pakistan | Pakistan Stack", f"An ontology for {name.lower()} in Pakistan. {line}")}<script>document.documentElement.className='js'</script>
+{meta_tags(f"/ontology/{slug}/", f"Ontology for {name} in Pakistan | Pakistan Stack", ont_desc(name, line))}<script>document.documentElement.className='js'</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Geist+Mono:wght@400&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
@@ -487,12 +498,12 @@ def site():
     home = "\n\n".join([B["HERO"], marquee(), founder, B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
                         B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True), latest,
                         B["INDUSTRIES"], cta])
-    write("/", "Pakistan Stack | Transforming Pakistan's State Owned Enterprises with AI",
+    write("/", "Pakistan Stack | Transforming State Owned Enterprises with AI",
           "Pakistan Stack transforms Pakistan's state owned enterprises and government with AI. "
           "Our ambitious goal is to save $2 billion in automated decision making.", (announce, home), cls="", graph=True)
 
     write("/aineko/", "Aineko | The AI Coding Agent for Enterprise Ontologies",
-          "Aineko turns a description of your operation into a governed ontology and a working application.",
+          "Aineko is the AI coding agent of Pakistan Stack. It turns a description of your operation into a governed ontology and a working application you own.",
           ("", "\n\n".join([
               hero("Aineko · The coding agent", "Describe your operation. Aineko builds the ontology.",
                    "Aineko is our AI coding agent. It turns a plain description of how you work into a governed ontology and a working application."),
@@ -511,12 +522,12 @@ def site():
                  "Engram keeps what the agents learn. Runs, outcomes and corrections become training signal. Many observations compress into one principle. Skills go into the weights, knowledge stays in memory.",
                  cls="tint", sid="engram")
     write("/agents/", "Agents | Hyper Pragma and Hyper Engram on Your Ontology",
-          "Hyper Pragma runs agents on your ontology. Hyper Engram remembers what they learn.",
+          "Hyper Pragma runs AI agents on your ontology with a named person approving each action. Hyper Engram remembers what they learn, inside your institution.",
           ("", "\n\n".join([B["AGENTS FILM"].replace("<h2 data-type>", "<h1 data-type>").replace("</h2>", "</h1>", 1),
                             pragma, engram, B["SOVEREIGN"].replace('id="sovereign"', ""), cta])), "agents")
 
     write("/developers/", "Developers | Build Ontologies in House with Pakistan Stack",
-          "The studio, the repository and the gateway your engineers use to build ontologies in house.",
+          "The studio, the repository and the gateway your engineers use to build ontologies in house. Ontology as Code, owned by your institution in Pakistan.",
           ("", "\n\n".join([
               hero("Developers", "Your engineers build it. Your institution owns it.",
                    "A studio to model in, a repository to review in and a gateway your agents call. Ontology as Code, end to end."),
@@ -525,14 +536,14 @@ def site():
                   ("/#industries", "Start from", "A reference design")]), cta])), "developers")
 
     write("/stack/", "The Stack | Four Sovereign Layers for Pakistan",
-          "Models, Hyper Ontology, Hyper Pragma and Hyper Engram. Four sovereign layers deployed inside your walls.",
+          "Models, Hyper Ontology, Hyper Pragma and Hyper Engram. Four sovereign layers for Pakistani institutions, deployed inside your walls and owned by you.",
           ("", "\n\n".join([
               hero("The Stack", "Four layers. All of them yours.",
                    "Sovereign models at the base, the ontology above them, agents on the ontology and memory that learns from every run.", cta=False),
               B["VISION"], B["SOVEREIGN"], cta])), "stack")
 
-    write("/about/", "About | Pakistan Stack",
-          "Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI.",
+    write("/about/", "About Pakistan Stack | AI for Pakistan's Institutions",
+          "About Pakistan Stack, built by CodeNinja Atoms to transform Pakistan's state owned enterprises and government institutions with AI, inside Pakistan.",
           ("", "\n\n".join([
               hero("About", "Transforming Pakistan with AI.",
                    "Our ambitious goal is to save $2 billion in automated decision making across Pakistan's state owned enterprises and government institutions.", cta=False),
@@ -737,7 +748,7 @@ def blog(cta):
     <p class="mono more">More from Pakistan Stack: <a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a></p>
   </article>
 </section>""", cta])
-        write(f'/blog/{m["slug"]}/', f'{m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)
+        write(f'/blog/{m["slug"]}/', f'{m.get("seo_title") or m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)
         with open(os.path.join(HERE, "blog", m["slug"], "index.md"), "w") as f:
             f.write(f'# {m["title"]}\n\n{m["subtitle"]}\n\n{nice_date(m["date"])} · Muhammad Umar · Cofounder, Pakistan Stack\n\n'
                     f'Canonical: {url}\n\n{m["body"]}\n')
@@ -859,7 +870,7 @@ def main():
         os.makedirs(out, exist_ok=True)
         with open(os.path.join(out, "index.html"), "w") as f:
             f.write(page(slug, name, line, designs))
-        TITLES[f"/ontology/{slug}/"] = (f"Ontology for {name} in Pakistan | Pakistan Stack", f"An ontology for {name.lower()} in Pakistan. {line}")
+        TITLES[f"/ontology/{slug}/"] = (f"Ontology for {name} in Pakistan | Pakistan Stack", ont_desc(name, line))
         total += 1
     print(f"built {total} industry pages")
     site()

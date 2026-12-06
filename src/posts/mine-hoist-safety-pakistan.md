@@ -1,5 +1,6 @@
 ---
 title: Read the hoist before the shift: AI for mine safety in Pakistan
+seo_title: AI for Mine Safety in Pakistan
 subtitle: A lift cable wears out slowly. An AI the mine owns can read the wear before the next shift goes down.
 date: 2026-12-05
 institution: Mining

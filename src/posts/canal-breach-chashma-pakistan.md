@@ -1,5 +1,6 @@
 ---
 title: Find the weak reach first: AI for canal irrigation in Pakistan
+seo_title: AI for Canal Irrigation in Pakistan
 subtitle: A canal lining wears out slowly. An AI the department owns can read the wear in every reach before the bank gives way.
 date: 2026-12-06
 institution: Canal irrigation

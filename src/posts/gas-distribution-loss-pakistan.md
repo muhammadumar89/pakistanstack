@@ -1,5 +1,6 @@
 ---
 title: Find the leak, not the street: AI for gas distribution losses in Pakistan
+seo_title: AI for Gas Distribution Losses in Pakistan
 subtitle: A leak and a theft look the same on paper. An AI the gas company owns can tell them apart.
 date: 2026-12-04
 institution: Gas distribution
