@@ -517,8 +517,8 @@ def site():
                   "Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/blog/">Read the blog</a></div>', sid="blog")
               + post_cards(newest)) if newest else ""
-    home = "\n\n".join([B["HERO"], marquee(), B["SOVEREIGNTY"], founder, B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
-                        B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True), latest,
+    home = "\n\n".join([B["HERO"], marquee(), B["SOVEREIGNTY"], founder, latest, B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
+                        B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True),
                         B["INDUSTRIES"], cta])
     write("/", "Pakistan Stack | Transforming State Owned Enterprises with AI",
           "Pakistan Stack transforms Pakistan's state owned enterprises and government with AI. "

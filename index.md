@@ -36,7 +36,23 @@ What the system learns stays with the institution and improves its own models. I
 
 ## Why we are building Pakistan Stack. 
 
-Muhammad Umar · Cofounder, Pakistan Stack 
+Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog 
+
+## One problem at a time, solved in the open. 
+
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 6 December 2026 · Canal irrigation 
+
+### Find the weak reach first: AI for canal irrigation in Pakistan 
+
+The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. → 5 December 2026 · Mining 
+
+### Read the hoist before the shift: AI for mine safety in Pakistan 
+
+A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. → 4 December 2026 · Gas distribution 
+
+### Find the leak, not the street: AI for gas distribution losses in Pakistan 
+
+SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. → 
 
 Meet Aineko 
 
@@ -110,7 +126,7 @@ Every action routes to a rule, a model or a person. Every change to the model is
 
 ### Software you own outright 
 
-What your team builds stays an asset on your books: the ontology, the applications and the memory. §02 The platform 
+What your team builds stays an asset on your books: the ontology, the applications and the memory. §03 The platform 
 
 ## One agent, one ontology, and everything built on it. 
 
@@ -156,7 +172,7 @@ Automated decisions
 
 ### Millions of dollars, decided on the record 
 
-Procurement, billing, maintenance and losses decided by governed rules and agents, each traceable to the rule, the data and the person accountable. §03 Point of view 
+Procurement, billing, maintenance and losses decided by governed rules and agents, each traceable to the rule, the data and the person accountable. §04 Point of view 
 
 ## Enterprise software is not a coding problem. It is a meaning problem. 
 
@@ -178,27 +194,11 @@ Speed pointed at the wrong model only gets you to the wrong system sooner.
 
 ### The model of your business belongs on your balance sheet. 
 
-It should be an asset your engineers own and improve, never a license you renew. §04 Build, never rent 
+It should be an asset your engineers own and improve, never a license you renew. §05 Build, never rent 
 
 ## The software you buy was modelled on someone else's business. 
 
-An imported platform arrives with its own idea of an order, a customer and a shift. You pay to bend your company to fit it, then pay again every year to keep it. With coding agents, building your own model is now the cheaper path. Buying a platform Pakistan Stack Model The vendor's objects Your objects, your words Ownership A license you renew Ontology as Code, in your repository Talent Their consultants fly in Your engineers, with agents Data Leaves your perimeter Never leaves your walls Models A rented endpoint abroad Open weights on your hardware Learning Improves the vendor's product Stays in your memory and your models Change Wait for their roadmap Ship it this week Continuity Ends when the license ends A better model drops in, and the learning is kept §05 From the blog 
-
-## One problem at a time, solved in the open. 
-
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 6 December 2026 · Canal irrigation 
-
-### Find the weak reach first: AI for canal irrigation in Pakistan 
-
-The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. → 5 December 2026 · Mining 
-
-### Read the hoist before the shift: AI for mine safety in Pakistan 
-
-A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. → 4 December 2026 · Gas distribution 
-
-### Find the leak, not the street: AI for gas distribution losses in Pakistan 
-
-SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. → 
+An imported platform arrives with its own idea of an order, a customer and a shift. You pay to bend your company to fit it, then pay again every year to keep it. With coding agents, building your own model is now the cheaper path. Buying a platform Pakistan Stack Model The vendor's objects Your objects, your words Ownership A license you renew Ontology as Code, in your repository Talent Their consultants fly in Your engineers, with agents Data Leaves your perimeter Never leaves your walls Models A rented endpoint abroad Open weights on your hardware Learning Improves the vendor's product Stays in your memory and your models Change Wait for their roadmap Ship it this week Continuity Ends when the license ends A better model drops in, and the learning is kept 
 
 §06 · Ontologies by industry 
 
