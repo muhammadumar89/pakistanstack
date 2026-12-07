@@ -46,6 +46,7 @@ Four layers: sovereign open weight models, Hyper Ontology, Hyper Pragma for agen
 - [AI for Gas Distribution Losses in Pakistan](https://pakistanstack.com/blog/gas-distribution-loss-pakistan/index.md): SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day.
 - [AI for Mine Safety in Pakistan](https://pakistanstack.com/blog/mine-hoist-safety-pakistan/index.md): A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift.
 - [AI for Power Distribution Losses in Pakistan](https://pakistanstack.com/blog/power-distribution-loss-pakistan/index.md): Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit.
+- [AI for Production Monitoring in Pakistan](https://pakistanstack.com/blog/steel-production-count-pakistan/index.md): On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer.
 
 ## Contact
 

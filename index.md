@@ -40,7 +40,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 6 December 2026 · Canal irrigation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 7 December 2026 · Tax administration 
+
+### Count every billet: AI for production monitoring in Pakistan 
+
+On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. → 6 December 2026 · Canal irrigation 
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 
@@ -48,11 +52,7 @@ The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks.
 
 ### Read the hoist before the shift: AI for mine safety in Pakistan 
 
-A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. → 4 December 2026 · Gas distribution 
-
-### Find the leak, not the street: AI for gas distribution losses in Pakistan 
-
-SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. → 
+A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. → 
 
 Meet Aineko 
 

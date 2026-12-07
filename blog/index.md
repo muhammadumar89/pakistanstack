@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 6 December 2026 · Canal irrigation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 7 December 2026 · Tax administration 
+
+### Count every billet: AI for production monitoring in Pakistan 
+
+On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. → 6 December 2026 · Canal irrigation 
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 

@@ -681,7 +681,9 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               sec("The value", "Rules decide the routine. <em>Officers decide the rest.</em>",
                   "Agents check each case against the rules, draft the next step and route it to the officer who must approve it. "
                   "Every approval carries the role, the time and a written reason."),
-              cards([("/#state", "The public sector", "Government and public finance"),
+              cards([("/blog/steel-production-count-pakistan/", "Tax administration", "Count every billet"),
+                     ("/blog/canal-breach-chashma-pakistan/", "Canal irrigation", "Find the weak reach first"),
+                     ("/#state", "The public sector", "Government and public finance"),
                      ("/hyper-ontology/", "The ontology", "Hyper Ontology"), ("/agents/", "Agents and memory", "Pragma and Engram"),
                      ("/ai-for-state-owned-enterprises/", "Also for", "State owned enterprises"),
                      ("/sovereign-ai/", "Deployed as", "Sovereign AI")]),

@@ -67,7 +67,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 6 December 2026 · Canal irrigation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 7 December 2026 · Tax administration 
+
+### Count every billet: AI for production monitoring in Pakistan 
+
+On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. → 6 December 2026 · Canal irrigation 
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 
@@ -75,11 +79,7 @@ The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks.
 
 ### Read the hoist before the shift: AI for mine safety in Pakistan 
 
-A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. → 4 December 2026 · Gas distribution 
-
-### Find the leak, not the street: AI for gas distribution losses in Pakistan 
-
-SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. → 
+A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. → 
 
 Meet Aineko 
 
@@ -441,7 +441,11 @@ The ontology holds the tender, the bid evaluation, the contract award, the payme
 
 ## Rules decide the routine. Officers decide the rest. 
 
-Agents check each case against the rules, draft the next step and route it to the officer who must approve it. Every approval carries the role, the time and a written reason. The public sector 
+Agents check each case against the rules, draft the next step and route it to the officer who must approve it. Every approval carries the role, the time and a written reason. Tax administration 
+
+### Count every billet → Canal irrigation 
+
+### Find the weak reach first → The public sector 
 
 ### Government and public finance → The ontology 
 
@@ -3381,7 +3385,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 6 December 2026 · Canal irrigation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 7 December 2026 · Tax administration 
+
+### Count every billet: AI for production monitoring in Pakistan 
+
+On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. → 6 December 2026 · Canal irrigation 
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 
@@ -3806,6 +3814,124 @@ This piece is written from public reports and that open design.
 ## The goal 
 
 This is one problem in one industry. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
+
+Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
+
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/blog/steel-production-count-pakistan/
+
+Blog · Tax administration 
+
+# Count every billet: AI for production monitoring in Pakistan 
+
+Cameras on a mill line produce footage. An AI the tax authority owns turns that footage into a count, a match and a case an officer can decide. 
+
+Photo: Breezy Border, Faisalabad · Pexels 
+
+7 December 2026 · Muhammad Umar · Cofounder, Pakistan Stack 
+
+On Nov 30, Pakistan's tax authority decided to build a Central Control Unit to watch production at factories and act on every alert. 
+
+Steel mills had been ordered to put cameras on their lines to count every billet and bar they make. 
+
+The aim is to close the gap between what a mill makes and what it declares. 
+
+Every ton that leaves a mill undeclared is sales tax Pakistan never collects. 
+
+Today, officers check output against returns, invoices and weighbridge slips. 
+
+Cameras alone do not close the gap. Someone still has to read what they see, line by line. 
+
+This is work AI can do. 
+
+It can count every billet at the caster and every bar at the cooling bed, and match the count to the weighbridge. 
+
+When counted and declared do not match, it builds the case with the footage behind it. 
+
+A named Inland Revenue officer reviews every case and decides what goes to the mill. 
+
+The counting rules live in OaC, Ontology as Code, that the authority owns and can test. 
+
+The records stay inside the authority and inside Pakistan. An AI you rent learns for its vendor. An AI you own learns for you. 
+
+Pakistan Stack is transforming Pakistan's state owned enterprises and government institutions with AI, to save $2 billion in automated decision making. 
+
+Those are the lines of our film on this problem. What follows is the problem, how it runs today, and the design that solves it. 
+
+## The problem 
+
+On Monday 30 November 2026, the Federal Board of Revenue decided to establish a Central Control Unit, as Business Recorder reported on 1 December. The unit will view and analyse the electronic monitoring of production and respond to the alerts the system raises. 
+
+The decision came through SRO 2328(I)/2026, which amends the Sales Tax Rules, 2006. By the same report, the unit will have its own servers and data storage, display screens and the software to keep a daily record of the goods it monitors. 
+
+Steel was already on the list. On 27 October, The Standard reported that iron and steel manufacturers were ordered to install production monitoring on every active line by 30 December 2026. 
+
+That order describes the count in detail. Billets and ingots are counted at the caster or the cooling area, finished bars are counted at the cooling bed, and the dispatch weighbridge records what leaves the gate. 
+
+The system then compares the weight that left with the production it counted, and flags a gap beyond the tolerance the Board sets. All of it is sent to the Central Control Unit as it happens. 
+
+Steel is one sector of several. On 3 December, Business Recorder reported the same kind of order for edible oil and ghee plants, with video analytics counting every filled unit. 
+
+## How it runs today 
+
+A production count is only useful when it meets the other records. The count comes from the line, the weight comes from the weighbridge, and the declared figure comes from the sales tax return. 
+
+Each record is kept for its own purpose. An officer who wants the whole picture for one mill and one month has to bring the three together by hand. 
+
+The new rules add a great deal of evidence. Every line in every mill will send counts, footage, events and alerts to one room. 
+
+That is the right step. The question it raises is who reads all of it, every day, for every mill, and turns an alert into a case that stands. 
+
+## What the AI does 
+
+It keeps one record for every mill, line and shift. Into that record go the count at the caster, the count at the cooling bed, the weighbridge weights and the figures the mill declares. 
+
+It reads them together, all the time. When counted and declared do not match, it works out where the gap opens: at the line, at the gate or in the return. 
+
+Then it builds the case. The case names the mill, the line, the period and the size of the gap, with the footage and the weighbridge entries behind each number. 
+
+It also watches the monitoring itself. A stoppage, a gap in the data or a camera that has been blocked is raised with the time it began and what the line was making. 
+
+The officer sees a short ranked list, with the strongest case at the top. It makes no claim about any one mill, and it treats every alert as a question until a person has looked. 
+
+## How it is deployed 
+
+The system runs inside the authority, on the servers the Central Control Unit already plans to have. It reads the counts, footage and returns and changes none of them. 
+
+Agents draft and people decide, by name. An Inland Revenue officer reviews each case, and the Commissioner Inland Revenue decides what goes to the mill, after the hearing the rules give every manufacturer. 
+
+Every decision is recorded with the role, the time and a written reason. So the next officer inherits the reasoning, and the system learns which cases held. 
+
+The counting rules are written as OaC, Ontology as Code. The authority can read them, test them against a controlled sample from a real line, and change a tolerance without waiting for a vendor. 
+
+## Why the authority owns it 
+
+These records show what every mill in the country makes, hour by hour. They stay inside the authority and inside Pakistan. 
+
+An AI you rent learns for its vendor. One you own learns for you, and every decided case makes it sharper. 
+
+So the system runs inside the authority, air gapped where it needs to be, on open weight models and software it owns. That is what sovereign AI for Pakistan means in practice. 
+
+## The reference design 
+
+Our open design for this problem is Steel Count Ledger: Independently Counted Production for Every Steel Mill in Pakistan . It covers one production ontology, counting at the line, reasoning at the centre, and named people who approve. 
+
+The object model it draws on is the Pakistan Stack ontology for Steel and Fertilizer . The same pattern serves every government institution that has to turn a stream of alerts into decisions. 
+
+This piece is written from public news reports and that open design. 
+
+## The goal 
+
+This is one problem in one institution. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
 
 Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
 

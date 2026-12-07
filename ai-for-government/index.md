@@ -16,7 +16,11 @@ The ontology holds the tender, the bid evaluation, the contract award, the payme
 
 ## Rules decide the routine. Officers decide the rest. 
 
-Agents check each case against the rules, draft the next step and route it to the officer who must approve it. Every approval carries the role, the time and a written reason. The public sector 
+Agents check each case against the rules, draft the next step and route it to the officer who must approve it. Every approval carries the role, the time and a written reason. Tax administration 
+
+### Count every billet → Canal irrigation 
+
+### Find the weak reach first → The public sector 
 
 ### Government and public finance → The ontology 
 
