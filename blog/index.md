@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 7 December 2026 · Tax administration 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 7 December 2026 · National airline 
+
+### Recover the day: AI for flight disruption recovery at PIA 
+
+On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → 7 December 2026 · Tax administration 
 
 ### Count every billet: AI for production monitoring in Pakistan 
 

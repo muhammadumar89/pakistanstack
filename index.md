@@ -40,7 +40,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 7 December 2026 · Tax administration 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 7 December 2026 · National airline 
+
+### Recover the day: AI for flight disruption recovery at PIA 
+
+On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → 7 December 2026 · Tax administration 
 
 ### Count every billet: AI for production monitoring in Pakistan 
 
@@ -48,11 +52,7 @@ On 30 November the Federal Board of Revenue decided to build a Central Control U
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 
-The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. → 5 December 2026 · Mining 
-
-### Read the hoist before the shift: AI for mine safety in Pakistan 
-
-A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. → 
+The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. → 
 
 Meet Aineko 
 

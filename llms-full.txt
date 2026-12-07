@@ -67,7 +67,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 7 December 2026 · Tax administration 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 7 December 2026 · National airline 
+
+### Recover the day: AI for flight disruption recovery at PIA 
+
+On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → 7 December 2026 · Tax administration 
 
 ### Count every billet: AI for production monitoring in Pakistan 
 
@@ -75,11 +79,7 @@ On 30 November the Federal Board of Revenue decided to build a Central Control U
 
 ### Find the weak reach first: AI for canal irrigation in Pakistan 
 
-The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. → 5 December 2026 · Mining 
-
-### Read the hoist before the shift: AI for mine safety in Pakistan 
-
-A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. → 
+The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. → 
 
 Meet Aineko 
 
@@ -3385,7 +3385,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 7 December 2026 · Tax administration 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 7 December 2026 · National airline 
+
+### Recover the day: AI for flight disruption recovery at PIA 
+
+On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → 7 December 2026 · Tax administration 
 
 ### Count every billet: AI for production monitoring in Pakistan 
 
@@ -3516,6 +3520,88 @@ This piece is written from public news reports and that open design.
 This is one problem in one industry. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
 
 Our ambitious goal is to save $2 billion in automated decision making. Read the reference design Open the ontology 
+
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/blog/flight-disruption-recovery-pia-pakistan/
+
+Blog · National airline 
+
+# Recover the day: AI for flight disruption recovery at PIA 
+
+Fog closes five airports at once. An AI the airline owns drafts the recovery plan in minutes, and the duty manager decides. 
+
+Photo: Sultan Ali, Lahore · Pexels 
+
+7 December 2026 · Muhammad Umar · Cofounder, Pakistan Stack 
+
+## The problem 
+
+On Friday 5 December 2026, Pakistan International Airlines announced that heavy fog and low visibility had affected its flights at five airports: Lahore, Sialkot, Multan, Faisalabad and Islamabad. Dawn reported it that day, with the airline asking passengers to confirm their schedules before leaving for the airport. 
+
+Three flights changed destination. By Dawn's account, flight PK740 from Jeddah to Multan was diverted to Islamabad, and so were one flight from Lahore and one from Faisalabad. 
+
+The next day the fog held. The Express Tribune reported on 6 December that flights at Lahore, Islamabad and Karachi were disrupted and five motorway sections were closed. 
+
+The airline carries this season on a thin margin. On 4 December, Business Recorder reported that PIA Holding Company, the state owned holding company created for the airline's restructuring, posted a nine month loss of Rs99.5 billion, a figure Profit carried the same day. 
+
+Every hour an aircraft sits at the wrong airport is money the airline does not have. The fog is seasonal; the question is how fast the day is recovered once it lifts. 
+
+## How it runs today 
+
+A diversion is never one problem. The aircraft is at Islamabad, its crew's duty clock is running, its next rotation was planned from Multan, and its passengers are in the wrong city. 
+
+The answers to those four questions live in four systems. Flight operations holds the rotations, crew scheduling holds the duty limits, maintenance holds the next check, and the passenger system holds the bookings. 
+
+When five airports fog over together, operations control re plans by hand, across all four, under the clock. Each person solves their own piece, and the whole plan is settled late, after the fog has already lifted. 
+
+So an aircraft that could have flown at noon flies at four. The crew runs out of hours, the evening wave slips, and the day is lost twice. 
+
+## What the AI does 
+
+It keeps one record of every aircraft, every crew, every rotation and every booking, in the airline's own words. The ontology writes down what a rotation, a duty period, a check and a connection mean at this airline. 
+
+When a diversion lands, it drafts the recovery within minutes. Which aircraft takes which rotation, which crew is still legal, which check can wait and which cannot, and which passengers are rebooked where. 
+
+It drafts more than one plan and shows the cost of each. Aircraft hours, crew hours, passengers delayed and the first wave that runs on time again. 
+
+The duty manager at operations control sees the plans side by side, with the evidence behind each line. No plan moves an aircraft or a crew until that person chooses it. 
+
+## How it is deployed 
+
+The system runs inside the airline, over the four systems it already has. It reads the rotations, duty records, checks and bookings and changes none of them. 
+
+Agents draft and people decide, by name. The duty manager approves the recovery plan, the crew controller confirms each crew change, and maintenance control confirms each deferred check. 
+
+Every approval is recorded with the role, the time and a written reason. So the next fog season starts from the record of this one, and the system learns which plans held. 
+
+## Why the airline owns it 
+
+Those records show where every aircraft and every crew of the national airline is, hour by hour. They stay inside the airline and inside Pakistan. 
+
+An AI you rent learns for its vendor. One you own learns for you, and every recovered day makes it sharper. 
+
+So the system runs inside the airline, air gapped where it needs to be, on open weight models and software it owns. That is what sovereign AI for Pakistan means on a foggy morning. 
+
+## The reference design 
+
+CodeNinja Atoms has not yet published an airline design for Pakistan. The nearest open design is Sovereign AI Reference Architectures for Passenger Rail Fleet Maintenance in Saudi Arabia : one fleet ontology, agents that draft, named people who approve, open weights in country. 
+
+The recovery system described here applies that pattern to an airline's rotations, crews and checks. This piece is written from public news reports and that open design; it describes a design, not a deployment. 
+
+## The goal 
+
+This is one problem in one enterprise. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
+
+Our ambitious goal is to save $2 billion in automated decision making. Read the reference design 
 
 More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
 
