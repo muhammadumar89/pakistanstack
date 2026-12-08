@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 7 December 2026 · National airline 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 8 December 2026 · Provincial labour inspection 
+
+### Inspect the riskiest factory first: AI for labour inspection in Pakistan 
+
+On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. → 7 December 2026 · National airline 
 
 ### Recover the day: AI for flight disruption recovery at PIA 
 

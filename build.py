@@ -4,7 +4,7 @@
 Reads each design's ontology/objects.json from the research repository and writes
 ontology/<industry>/index.html. Run again whenever a design is added:  python3 build.py
 """
-import datetime, html, json, os, re, subprocess, sys
+import datetime, html, json, os, re, subprocess, sys, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RESEARCH = os.environ.get("RESEARCH_DIR", os.path.expanduser("~/codeninja-research"))
@@ -604,6 +604,7 @@ def site():
 </form>
 <script>
 (function(){var f=document.getElementById('trial-form');if(!f)return;var t0=Date.now(),s=f.querySelector('.status'),b=f.querySelector('button');
+try{var st=new URLSearchParams(location.search).get('start');if(st&&!f.message.value)f.message.value='I would like to start with: '+st.slice(0,200)}catch(x){}
 var from='';try{var r=document.referrer?new URL(document.referrer):null;if(r&&r.hostname.indexOf('pakistanstack.com')>-1)from=r.pathname}catch(x){}
 f.addEventListener('submit',function(e){e.preventDefault();
 var d={name:f.fullname.value,email:f.email.value,company:f.org.value,role:f.role.value,message:'[Pakistan Stack] '+f.message.value+(from?' (from page '+from+')':''),website:f.website.value,elapsed:Date.now()-t0,page:location.origin+location.pathname+(from?' from '+from:'')};
@@ -802,7 +803,8 @@ def blog(cta):
             {"@type": "ListItem", "position": 1, "name": "Pakistan Stack", "item": ORIGIN + "/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": ORIGIN + "/blog/"},
             {"@type": "ListItem", "position": 3, "name": m["title"], "item": url}]})
-        links = f'<a class="btn dark" href="{e(m["architecture_url"])}">Read the reference design</a>'
+        links = f'<a class="btn dark" href="/contact/?start={urllib.parse.quote(m["title"])}">Request a trial for this problem</a>'
+        links += f'<a class="btn out" href="{e(m["architecture_url"])}">Read the reference design</a>'
         if m.get("ontology_url"):
             links += f'<a class="btn out" href="{e(m["ontology_url"])}">Open the ontology</a>'
         body = "\n\n".join([
