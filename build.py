@@ -86,7 +86,7 @@ def footer(active=""):
     </div>
     <div><p class="mono">Platform</p><a href="/aineko/">Aineko</a><a href="/hyper-ontology/">Hyper Ontology</a><a href="/agents/#pragma">Hyper Pragma</a><a href="/agents/#engram">Hyper Engram</a><a href="/developers/">Developers</a><a href="/stack/#sovereign">Sovereign by design</a></div>
     <div><p class="mono">Ontology for</p>{inds}</div>
-    <div><p class="mono">The Stack</p><a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a><a href="/ai-for-government/">AI for government</a><a href="/sovereign-ai/">Sovereign AI in Pakistan</a><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
+    <div><p class="mono">The Stack</p><a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a><a href="/ai-for-government/">AI for government</a><a href="/sovereign-ai/">Sovereign AI in Pakistan</a><a href="/aviation/">AI for airlines</a><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
     <div><p class="mono">Company</p><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
   </div>
   <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
@@ -717,6 +717,31 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                      ("/hyper-ontology/", "The ontology", "Hyper Ontology"), ("/agents/", "Agents and memory", "Pragma and Engram"),
                      ("/blog/", "One problem at a time", "The blog")]),
               goal, cta])), head=sov_head())
+    air = [m for m in posts() if "airline" in m["institution"].lower() or "pia" in m["title"].lower()]
+    write("/aviation/", "AI for Airlines in Pakistan | Pakistan Stack",
+          "AI for a national airline in Pakistan: disruption recovery, aircraft availability and crew rostering on an ontology the airline owns.",
+          ("", "\n\n".join([
+              hero("Aviation", "AI for airlines in Pakistan.",
+                   "A national carrier runs thousands of decisions a day: which aircraft flies, which crew is legal, which passengers move when the weather closes an airport. Pakistan Stack puts those decisions on one ontology the airline owns, with a named manager approving each one."),
+              sec("The decisions", "Three decisions <em>an airline runs every day.</em>",
+                  "Each one crosses operations control, engineering, crew and reservations. "
+                  "Each one is made today across separate systems, under time pressure."),
+              cards([("/blog/flight-disruption-recovery-pia-pakistan/", "Disruption recovery", "Fog closes five airports at once: re plan aircraft, crew and passengers in minutes"),
+                     ("/contact/?start=" + urllib.parse.quote("AI for aircraft availability at a national airline"), "Aircraft availability", "Know which aircraft can fly tomorrow, and why the rest cannot"),
+                     ("/contact/?start=" + urllib.parse.quote("AI for crew rostering at a national airline"), "Crew rostering", "Keep every roster legal when the schedule moves")]),
+              sec("How", "One model of the airline, <em>built in house.</em>",
+                  "Aineko, our coding agent, turns the operation into an ontology: every aircraft, rotation, crew pairing, slot and booking as linked objects. "
+                  "It reads the systems the airline already runs and replaces none of them.", cls="tint"),
+              sec("The value", "Agents draft the plan. <em>The duty manager decides.</em>",
+                  "When the day breaks, agents draft the recovery: which flights to swap, which crew to call, which passengers to rebook. "
+                  "Every change routes to a named approver and stays on the record."),
+              sec("From the blog", "Airline problems, <em>solved in the open.</em>",
+                  "Each post takes one public problem and shows the design an airline could build and own.", cls="tint"),
+              post_cards(air) if air else "",
+              sec("Sovereign by design", "The airline owns it, <em>inside Pakistan.</em>",
+                  "Open weight models on hardware the airline holds. The operational record and what the system learns stay with the airline.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("AI for a national airline") + '">Request a trial for an airline</a><a class="btn out" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>'),
+              goal, cta])))
     print("built home and 9 pages")
     ps = blog(cta)
     sitemap(ps)
@@ -816,7 +841,7 @@ def blog(cta):
     <p class="mono by">{e(nice_date(m["date"]))} · Muhammad Umar · Cofounder, Pakistan Stack</p>
 {md(m["body"])}
     <div class="cta">{links}</div>
-    <p class="mono more">More from Pakistan Stack: <a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a></p>
+    <p class="mono more">More from Pakistan Stack: {'<a href="/aviation/">AI for airlines in Pakistan</a> · ' if ("airline" in m["institution"].lower() or "pia" in m["title"].lower()) else ''}<a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a></p>
   </article>
 </section>""", cta])
         write(f'/blog/{m["slug"]}/', f'{m.get("seo_title") or m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)

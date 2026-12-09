@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 8 December 2026 · Provincial labour inspection 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 9 December 2026 · Urea plant 
+
+### Restart safely when gas returns: AI for urea plants in Pakistan 
+
+Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. → 8 December 2026 · Provincial labour inspection 
 
 ### Inspect the riskiest factory first: AI for labour inspection in Pakistan 
 

@@ -67,7 +67,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 8 December 2026 · Provincial labour inspection 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 9 December 2026 · Urea plant 
+
+### Restart safely when gas returns: AI for urea plants in Pakistan 
+
+Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. → 8 December 2026 · Provincial labour inspection 
 
 ### Inspect the riskiest factory first: AI for labour inspection in Pakistan 
 
@@ -75,11 +79,7 @@ On 30 November a fireworks factory exploded in Okara. An AI the labour departmen
 
 ### Recover the day: AI for flight disruption recovery at PIA 
 
-On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → 7 December 2026 · Tax administration 
-
-### Count every billet: AI for production monitoring in Pakistan 
-
-On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. → 
+On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → 
 
 Meet Aineko 
 
@@ -628,6 +628,56 @@ describe search invoke governed
 ### Agent Gateway 
 
 The door agents come through. It tells them what exists and holds them to the same rules as people. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/aviation/
+
+Aviation 
+
+# AI for airlines in Pakistan. 
+
+A national carrier runs thousands of decisions a day: which aircraft flies, which crew is legal, which passengers move when the weather closes an airport. Pakistan Stack puts those decisions on one ontology the airline owns, with a named manager approving each one. Request a trial See Aineko work §01 The decisions 
+
+## Three decisions an airline runs every day. 
+
+Each one crosses operations control, engineering, crew and reservations. Each one is made today across separate systems, under time pressure. Disruption recovery 
+
+### Fog closes five airports at once: re plan aircraft, crew and passengers in minutes → Aircraft availability 
+
+### Know which aircraft can fly tomorrow, and why the rest cannot → Crew rostering 
+
+### Keep every roster legal when the schedule moves → §02 How 
+
+## One model of the airline, built in house. 
+
+Aineko, our coding agent, turns the operation into an ontology: every aircraft, rotation, crew pairing, slot and booking as linked objects. It reads the systems the airline already runs and replaces none of them. §03 The value 
+
+## Agents draft the plan. The duty manager decides. 
+
+When the day breaks, agents draft the recovery: which flights to swap, which crew to call, which passengers to rebook. Every change routes to a named approver and stays on the record. §04 From the blog 
+
+## Airline problems, solved in the open. 
+
+Each post takes one public problem and shows the design an airline could build and own. 7 December 2026 · National airline 
+
+### Recover the day: AI for flight disruption recovery at PIA 
+
+On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → §05 Sovereign by design 
+
+## The airline owns it, inside Pakistan. 
+
+Open weight models on hardware the airline holds. The operational record and what the system learns stay with the airline. Request a trial for an airline What sovereign AI means for Pakistan §06 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
 
 Start here 
 
@@ -3385,7 +3435,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 8 December 2026 · Provincial labour inspection 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 9 December 2026 · Urea plant 
+
+### Restart safely when gas returns: AI for urea plants in Pakistan 
+
+Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. → 8 December 2026 · Provincial labour inspection 
 
 ### Inspect the riskiest factory first: AI for labour inspection in Pakistan 
 
@@ -3717,7 +3771,7 @@ This is one problem in one enterprise. Pakistan Stack exists to transform Pakist
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
+More from Pakistan Stack: AI for airlines in Pakistan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
 
 Start here 
 
@@ -4132,6 +4186,114 @@ This piece is written from public news reports and that open design.
 ## The goal 
 
 This is one problem in one institution. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
+
+Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
+
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/blog/urea-plant-restart-pakistan/
+
+Blog · Urea plant 
+
+# Restart safely when gas returns: AI for urea plants in Pakistan 
+
+Wheat farmers need urea most in these months. When gas comes back, an AI the plant owns drafts the restart plan from its own history, and a named shift superintendent decides. 
+
+Photo: Kashif Shah, rural Punjab · Pexels 
+
+9 December 2026 · Muhammad Umar · Cofounder, Pakistan Stack 
+
+Pakistan's wheat farmers are entering the months when they need urea the most. 
+
+On Dec 1, Business Recorder reported urea stock was expected to fall by 197,000 tons in November, to about 523,000 tons. 
+
+So every day a urea plant runs now matters to the wheat crop. 
+
+A urea plant is built to run steadily for a year. Each stop and restart puts its machines at risk. 
+
+Today, engineers rebuild each restart plan by hand, with the plant's history spread across many systems. 
+
+This is work AI can do. 
+
+When the gas returns, it reads the plant's history, inspections and vibration readings together. 
+
+It drafts the restart plan from the last restarts, and flags the machine most likely to fail before the start. 
+
+A named shift superintendent approves every step before anything moves. 
+
+The AI reads the control system through a one way link, so the plant stays air gapped. 
+
+The restart rules live in OaC, Ontology as Code, that the plant owns and can test. 
+
+The records stay inside the company and inside Pakistan. An AI you rent learns for its vendor. An AI you own learns for you. 
+
+Pakistan Stack is transforming Pakistan's state owned enterprises and government institutions with AI, to save $2 billion in automated decision making. 
+
+Those are the lines of our film on this problem. What follows is the problem, how it runs today, and the design that solves it. 
+
+## The problem 
+
+On 1 December 2026, Business Recorder reported a Topline Research estimate of November urea sales. Sales were expected to rise 57 percent from October to 767,000 tons, on seasonal demand. 
+
+Industry urea inventory was expected to fall to about 523,000 tons in November, from 720,000 tons in October. ProPakistani carried the same figures the same day, calling it peak season demand. 
+
+Stock is falling just as farmers buy. So every day a urea plant runs steadily now matters to the wheat crop. 
+
+## How it runs today 
+
+A urea plant is built to run for a year without stopping. Its compressors, turbines and reactors are happiest at a steady load. 
+
+When gas supply is cut and then restored, the plant has to come back up. Each stop and restart puts its machines at risk. 
+
+The plan for that restart is rebuilt by hand. The last restarts, the open inspection findings and the vibration trends of each machine sit in separate systems, read by people under time pressure. 
+
+## What the AI does 
+
+It keeps one model of the plant. Every machine, every past restart, every inspection and every reading is a linked object in it. 
+
+When the gas returns, it reads them together. It drafts the restart sequence from the restarts that went well, and marks the steps that went wrong before. 
+
+It ranks the machines by risk before the start. A compressor whose vibration has been climbing since the last stop comes first on the list, with the reason beside it. 
+
+It makes no claim the engineers cannot check. Every flag shows the readings and the history behind it. 
+
+## How it is deployed 
+
+The system runs inside the plant. It reads the control system through a one way link, so nothing can write back to the plant floor, and the plant stays air gapped. 
+
+Agents draft and people decide, by name. A named shift superintendent approves every step of the restart before anything moves. 
+
+Every decision is recorded with the role, the time and a written reason. So the next shift inherits the reasoning, and each restart teaches the system something. 
+
+The restart rules are written as OaC, Ontology as Code. The plant's engineers can read them, test them against past restarts and change them without waiting for a vendor. 
+
+## Why the plant owns it 
+
+These records describe how a national asset runs, machine by machine. They stay inside the company and inside Pakistan. 
+
+An AI you rent learns for its vendor. One you own learns for you, and every restart makes it sharper. 
+
+So the system runs on open weight models and software the plant owns, on its own hardware. That is what sovereign AI for Pakistan means in practice. 
+
+## The reference design 
+
+Our open design for this problem is Fertilizer Plant Reliability for Pakistan . It draws the machines, the restarts and the approvals as one governed model. 
+
+The object model it draws on is the Pakistan Stack ontology for Steel and Fertilizer . The same pattern serves every state owned enterprise whose plant has to stop and start safely. 
+
+This piece is written from public news reports and that open design. 
+
+## The goal 
+
+This is one problem in one kind of plant. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 

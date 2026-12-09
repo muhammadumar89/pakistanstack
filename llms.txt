@@ -30,6 +30,7 @@ Four layers: sovereign open weight models, Hyper Ontology, Hyper Pragma for agen
 - [AI for Government in Pakistan](https://pakistanstack.com/ai-for-government/index.md): AI for government in Pakistan: an ontology of each institution's own work and agents that run on it, inside its own walls.
 - [AI for State Owned Enterprises in Pakistan](https://pakistanstack.com/ai-for-state-owned-enterprises/index.md): AI for Pakistan's state owned enterprises: an ontology and agents inside each enterprise. Our ambitious goal is to save $2 billion.
 - [Aineko](https://pakistanstack.com/aineko/index.md): Aineko is the AI coding agent of Pakistan Stack. It turns a description of your operation into a governed ontology and a working application you own.
+- [AI for Airlines in Pakistan](https://pakistanstack.com/aviation/index.md): AI for a national airline in Pakistan: disruption recovery, aircraft availability and crew rostering on an ontology the airline owns.
 - [Request a Trial](https://pakistanstack.com/contact/index.md): Request a trial of Pakistan Stack for a state owned enterprise or government institution. One short form, read by a person, answered by email.
 - [Developers](https://pakistanstack.com/developers/index.md): The studio, the repository and the gateway your engineers use to build ontologies in house. Ontology as Code, owned by your institution in Pakistan.
 - [Enterprise Ontology for Pakistan](https://pakistanstack.com/hyper-ontology/index.md): Hyper Ontology is the enterprise ontology for Pakistani institutions: semantics, kinetics, applications and agents. Ontology as Code.
@@ -49,6 +50,7 @@ Four layers: sovereign open weight models, Hyper Ontology, Hyper Pragma for agen
 - [AI for Mine Safety in Pakistan](https://pakistanstack.com/blog/mine-hoist-safety-pakistan/index.md): A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift.
 - [AI for Power Distribution Losses in Pakistan](https://pakistanstack.com/blog/power-distribution-loss-pakistan/index.md): Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit.
 - [AI for Production Monitoring in Pakistan](https://pakistanstack.com/blog/steel-production-count-pakistan/index.md): On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer.
+- [AI for Urea Plant Restarts in Pakistan](https://pakistanstack.com/blog/urea-plant-restart-pakistan/index.md): Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves.
 
 ## Contact
 

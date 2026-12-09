@@ -40,7 +40,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 8 December 2026 · Provincial labour inspection 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 9 December 2026 · Urea plant 
+
+### Restart safely when gas returns: AI for urea plants in Pakistan 
+
+Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. → 8 December 2026 · Provincial labour inspection 
 
 ### Inspect the riskiest factory first: AI for labour inspection in Pakistan 
 
@@ -48,11 +52,7 @@ On 30 November a fireworks factory exploded in Okara. An AI the labour departmen
 
 ### Recover the day: AI for flight disruption recovery at PIA 
 
-On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → 7 December 2026 · Tax administration 
-
-### Count every billet: AI for production monitoring in Pakistan 
-
-On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. → 
+On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → 
 
 Meet Aineko 
 
