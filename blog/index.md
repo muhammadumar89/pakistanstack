@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 9 December 2026 · Urea plant 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 9 December 2026 · National airline 
+
+### Bring the fleet back: AI for aircraft availability at PIA 
+
+On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. → 9 December 2026 · Urea plant 
 
 ### Restart safely when gas returns: AI for urea plants in Pakistan 
 

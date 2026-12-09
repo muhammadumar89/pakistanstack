@@ -728,7 +728,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                   "Each one crosses operations control, engineering, crew and reservations. "
                   "Each one is made today across separate systems, under time pressure."),
               cards([("/blog/flight-disruption-recovery-pia-pakistan/", "Disruption recovery", "Fog closes five airports at once: re plan aircraft, crew and passengers in minutes"),
-                     ("/contact/?start=" + urllib.parse.quote("AI for aircraft availability at a national airline"), "Aircraft availability", "Know which aircraft can fly tomorrow, and why the rest cannot"),
+                     ("/blog/aircraft-availability-pia-pakistan/", "Aircraft availability", "Know which aircraft can fly tomorrow, and why the rest cannot"),
                      ("/contact/?start=" + urllib.parse.quote("AI for crew rostering at a national airline"), "Crew rostering", "Keep every roster legal when the schedule moves")]),
               sec("How", "One model of the airline, <em>built in house.</em>",
                   "Aineko, our coding agent, turns the operation into an ontology: every aircraft, rotation, crew pairing, slot and booking as linked objects. "

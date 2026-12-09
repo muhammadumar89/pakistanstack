@@ -26,7 +26,11 @@ When the day breaks, agents draft the recovery: which flights to swap, which cre
 
 ## Airline problems, solved in the open. 
 
-Each post takes one public problem and shows the design an airline could build and own. 7 December 2026 · National airline 
+Each post takes one public problem and shows the design an airline could build and own. 9 December 2026 · National airline 
+
+### Bring the fleet back: AI for aircraft availability at PIA 
+
+On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. → 7 December 2026 · National airline 
 
 ### Recover the day: AI for flight disruption recovery at PIA 
 

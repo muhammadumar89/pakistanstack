@@ -67,7 +67,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 9 December 2026 · Urea plant 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 9 December 2026 · National airline 
+
+### Bring the fleet back: AI for aircraft availability at PIA 
+
+On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. → 9 December 2026 · Urea plant 
 
 ### Restart safely when gas returns: AI for urea plants in Pakistan 
 
@@ -75,11 +79,7 @@ Urea stock was expected to fall to 523,000 tons in November. An AI the plant own
 
 ### Inspect the riskiest factory first: AI for labour inspection in Pakistan 
 
-On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. → 7 December 2026 · National airline 
-
-### Recover the day: AI for flight disruption recovery at PIA 
-
-On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. → 
+On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. → 
 
 Meet Aineko 
 
@@ -723,7 +723,11 @@ When the day breaks, agents draft the recovery: which flights to swap, which cre
 
 ## Airline problems, solved in the open. 
 
-Each post takes one public problem and shows the design an airline could build and own. 7 December 2026 · National airline 
+Each post takes one public problem and shows the design an airline could build and own. 9 December 2026 · National airline 
+
+### Bring the fleet back: AI for aircraft availability at PIA 
+
+On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. → 7 December 2026 · National airline 
 
 ### Recover the day: AI for flight disruption recovery at PIA 
 
@@ -3495,7 +3499,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 9 December 2026 · Urea plant 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 9 December 2026 · National airline 
+
+### Bring the fleet back: AI for aircraft availability at PIA 
+
+On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. → 9 December 2026 · Urea plant 
 
 ### Restart safely when gas returns: AI for urea plants in Pakistan 
 
@@ -3528,6 +3536,86 @@ SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company
 ### Find the loss, not the village: AI for power distribution losses in Pakistan 
 
 Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. → 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/blog/aircraft-availability-pia-pakistan/
+
+Blog · National airline 
+
+# Bring the fleet back: AI for aircraft availability at PIA 
+
+Fourteen aircraft wait for engines and parts. An AI the airline owns ranks which one can fly first, and the head of engineering decides. 
+
+Photo: Taha Elahi, Karachi · Pexels 
+
+9 December 2026 · Muhammad Umar · Cofounder, Pakistan Stack 
+
+## The problem 
+
+On 5 November 2026, Business Recorder reported a PIA general manager's briefing to the National Assembly Standing Committee on Privatisation. When the airline was privatised, 15 aircraft were flying and 16 were grounded. 
+
+Now 17 to 18 aircraft fly and 14 remain on the ground. They will return, he said, as engines and other parts arrive from international suppliers. 
+
+ProPakistani carried the same figures the same day. Every aircraft that returns is a route flown, a schedule kept and seats sold. 
+
+## How it runs today 
+
+A grounded aircraft waits on several things at once. An engine, a part on order, a check that must be finished, a certificate that must be signed. 
+
+Each of those lives in its own place. Engineering tracks the checks, stores track the parts, the engine shop tracks the engines and planning tracks the schedule. 
+
+So the question every morning is hard to answer quickly. Of the aircraft on the ground, which one can fly first, and what single thing is holding it back? 
+
+## What the AI does 
+
+It keeps one model of the fleet. Every aircraft, engine, part on order, open task and certificate is a linked object in it. 
+
+It reads them together and ranks the grounded aircraft by how close each one is to flying. Beside each one it shows the one thing still missing, and the date that thing is due. 
+
+When a shipment slips, the ranking moves. If one engine could return two aircraft to service in a different order, it says so, with the reason. 
+
+It makes no claim the engineers cannot check. Every ranking shows the records behind it. 
+
+## How it is deployed 
+
+The system runs inside the airline. It reads the engineering, stores and planning systems and changes none of them. 
+
+Agents draft and people decide, by name. The head of engineering approves which aircraft gets the next engine, and every release to service is signed by the licensed engineer it always was. 
+
+Every decision is recorded with the role, the time and a written reason. So the next shift inherits the reasoning, and the system learns which delays really mattered. 
+
+The rules are written as OaC, Ontology as Code. The airline's engineers can read them, test them against past returns to service and change them without waiting for a vendor. 
+
+## Why the airline owns it 
+
+These records describe a national carrier's fleet, aircraft by aircraft. They stay inside the airline and inside Pakistan. 
+
+An AI you rent learns for its vendor. One you own learns for you, and every aircraft returned makes it sharper. 
+
+So the system runs on open weight models and software the airline owns, on its own hardware. That is what sovereign AI for Pakistan means in practice. 
+
+## The reference design 
+
+CodeNinja Atoms has not yet published an airline design for Pakistan. The nearest open design is the Industrial AI Reference Architecture for an Engine MRO Shop Floor : engines, tasks, parts and approvals as one governed model. 
+
+The availability system described here applies that pattern to an airline's grounded aircraft. More airline problems are gathered on AI for airlines in Pakistan . 
+
+This piece is written from public news reports and that open design; it describes a design, not a deployment. 
+
+## The goal 
+
+This is one problem in one institution. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
+
+Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
+
+More from Pakistan Stack: AI for airlines in Pakistan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan 
 
 Start here 
 
