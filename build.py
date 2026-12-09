@@ -86,7 +86,7 @@ def footer(active=""):
     </div>
     <div><p class="mono">Platform</p><a href="/aineko/">Aineko</a><a href="/hyper-ontology/">Hyper Ontology</a><a href="/agents/#pragma">Hyper Pragma</a><a href="/agents/#engram">Hyper Engram</a><a href="/developers/">Developers</a><a href="/stack/#sovereign">Sovereign by design</a></div>
     <div><p class="mono">Ontology for</p>{inds}</div>
-    <div><p class="mono">The Stack</p><a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a><a href="/ai-for-government/">AI for government</a><a href="/sovereign-ai/">Sovereign AI in Pakistan</a><a href="/aviation/">AI for airlines</a><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
+    <div><p class="mono">The Stack</p><a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a><a href="/ai-for-government/">AI for government</a><a href="/sovereign-ai/">Sovereign AI in Pakistan</a><a href="/aviation/">AI for airlines</a><a href="/air-gapped-ai-pakistan/">Air gapped AI</a><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
     <div><p class="mono">Company</p><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
   </div>
   <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
@@ -715,6 +715,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               sov_qa(),
               cards([("/ai-for-state-owned-enterprises/", "For", "State owned enterprises"), ("/ai-for-government/", "For", "Government institutions"),
                      ("/hyper-ontology/", "The ontology", "Hyper Ontology"), ("/agents/", "Agents and memory", "Pragma and Engram"),
+                     ("/air-gapped-ai-pakistan/", "Deployed", "Air gapped, inside the plant"),
                      ("/blog/", "One problem at a time", "The blog")]),
               goal, cta])), head=sov_head())
     air = [m for m in posts() if "airline" in m["institution"].lower() or "pia" in m["title"].lower()]
@@ -741,6 +742,30 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               sec("Sovereign by design", "The airline owns it, <em>inside Pakistan.</em>",
                   "Open weight models on hardware the airline holds. The operational record and what the system learns stay with the airline.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("AI for a national airline") + '">Request a trial for an airline</a><a class="btn out" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>'),
+              goal, cta])))
+    write("/air-gapped-ai-pakistan/", "Air Gapped AI for Pakistan's Plants and Utilities | Pakistan Stack",
+          "Air gapped AI for Pakistan's plants and utilities: one way reads, an offline model registry and a named approver, with nothing leaving the site.",
+          ("", "\n\n".join([
+              hero("Air gapped AI", "Air gapped AI for Pakistan's plants and utilities.",
+                   "A fertilizer plant, a grid control room or a refinery will not open a network path to the outside. Pakistan Stack is designed to run AI inside that perimeter, with no connection out."),
+              sec("How it runs", "Nothing leaves the site. <em>Nothing writes back by accident.</em>",
+                  "The AI reads the control system through a one way link, so it can see the plant but never change it. "
+                  "Models arrive through an offline registry the plant controls, and the last approved version stays in service if an update fails.",
+                  extra='<div class="faq" data-after><h3>One way read</h3><p>Plant data flows out of the control network into the AI. Nothing flows back.</p>'
+                        '<h3>Offline model registry</h3><p>New open weight models are checked and loaded by the plant\'s own engineers, with no internet connection.</p>'
+                        '<h3>Last approved version kept</h3><p>If an update fails its tests, the plant keeps running on the version it already trusts.</p>'
+                        '<h3>A named approver</h3><p>Agents draft. A named shift superintendent or control engineer approves every step, on the record.</p></div>'),
+              sec("Where it fits", "The plants that carry <em>the national load.</em>",
+                  "Urea plants restarting after a gas cut, power distribution companies tracing losses, and oil and gas sites watching safety. "
+                  "Each runs on an ontology of its own operation.", cls="tint"),
+              cards([("/blog/urea-plant-restart-pakistan/", "Urea plants", "Restart safely when gas returns"),
+                     ("/ontology/steel-and-fertilizer/", "Ontology for", "Steel and Fertilizer"),
+                     ("/ontology/power-and-utilities/", "Ontology for", "Power and Utilities"),
+                     ("/ontology/oil-and-gas/", "Ontology for", "Oil and Gas"),
+                     ("https://codeatoms.ai/air-gapped-ai/", "From CodeNinja Atoms", "Air gapped AI, in depth")]),
+              sec("Sovereign by design", "Air gapped is <em>sovereignty you can test.</em>",
+                  "The models, the records and what the system learns stay with the institution, inside Pakistan.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("Air gapped AI for a plant") + '">Request a trial for a plant</a><a class="btn out" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>'),
               goal, cta])))
     print("built home and 9 pages")
     ps = blog(cta)

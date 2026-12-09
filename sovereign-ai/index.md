@@ -66,7 +66,9 @@ Pakistan Stack, built by CodeNinja Atoms, brings sovereign AI to Pakistan's stat
 
 ### Hyper Ontology → Agents and memory 
 
-### Pragma and Engram → One problem at a time 
+### Pragma and Engram → Deployed 
+
+### Air gapped, inside the plant → One problem at a time 
 
 ### The blog → §07 The goal 
 
