@@ -18,7 +18,11 @@ Aineko, our coding agent, turns a description of the operation into an ontology:
 
 Agents on the ontology match what was sent with what was billed, rank the cases worth an inspection and draft the correction. Every action routes to a rule, a model or a person, and every approval is on the record. Power distribution 
 
-### Find the loss, not the village → Ontology for 
+### Find the loss, not the village → Railways 
+
+### Find the weak point first → National airline 
+
+### AI for airlines in Pakistan → Ontology for 
 
 ### Power and Utilities → Ontology for 
 

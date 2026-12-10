@@ -40,7 +40,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 9 December 2026 · National airline 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 10 December 2026 · National railway (public reports) 
+
+### Find the weak point first: AI for railway derailments in Pakistan 
+
+The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. → 9 December 2026 · National airline 
 
 ### Bring the fleet back: AI for aircraft availability at PIA 
 
@@ -48,11 +52,7 @@ On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. 
 
 ### Restart safely when gas returns: AI for urea plants in Pakistan 
 
-Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. → 8 December 2026 · Provincial labour inspection 
-
-### Inspect the riskiest factory first: AI for labour inspection in Pakistan 
-
-On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. → 
+Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. → 
 
 Meet Aineko 
 

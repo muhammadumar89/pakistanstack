@@ -661,6 +661,8 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                   "Agents on the ontology match what was sent with what was billed, rank the cases worth an inspection and draft the correction. "
                   "Every action routes to a rule, a model or a person, and every approval is on the record."),
               cards([("/blog/power-distribution-loss-pakistan/", "Power distribution", "Find the loss, not the village"),
+                     ("/blog/railway-derailments-pakistan/", "Railways", "Find the weak point first"),
+                     ("/aviation/", "National airline", "AI for airlines in Pakistan"),
                      ("/ontology/power-and-utilities/", "Ontology for", "Power and Utilities"),
                      ("/ontology/oil-and-gas/", "Ontology for", "Oil and Gas"),
                      ("/aineko/", "Built by", "Aineko"), ("/stack/", "Deployed as", "Four sovereign layers")]),

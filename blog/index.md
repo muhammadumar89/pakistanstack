@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 9 December 2026 · National airline 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 10 December 2026 · National railway (public reports) 
+
+### Find the weak point first: AI for railway derailments in Pakistan 
+
+The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. → 9 December 2026 · National airline 
 
 ### Bring the fleet back: AI for aircraft availability at PIA 
 
