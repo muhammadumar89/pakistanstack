@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 10 December 2026 · National railway (public reports) 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 11 December 2026 · Power generation 
+
+### Check every instruction: AI for power plant cyber defense in Pakistan 
+
+On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. → 10 December 2026 · National railway (public reports) 
 
 ### Find the weak point first: AI for railway derailments in Pakistan 
 
@@ -45,6 +49,8 @@ SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company
 ### Find the loss, not the village: AI for power distribution losses in Pakistan 
 
 Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. → 
+
+Every incident in these posts, with its two sources, is in one table: the incident register (CSV and JSON). 
 
 Start here 
 

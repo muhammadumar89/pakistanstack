@@ -663,6 +663,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               cards([("/blog/power-distribution-loss-pakistan/", "Power distribution", "Find the loss, not the village"),
                      ("/blog/railway-derailments-pakistan/", "Railways", "Find the weak point first"),
                      ("/aviation/", "National airline", "AI for airlines in Pakistan"),
+                     ("/pakistan-public-asset-incidents/", "The data", "Public asset incidents, a dated register"),
                      ("/ontology/power-and-utilities/", "Ontology for", "Power and Utilities"),
                      ("/ontology/oil-and-gas/", "Ontology for", "Oil and Gas"),
                      ("/aineko/", "Built by", "Aineko"), ("/stack/", "Deployed as", "Four sovereign layers")]),
@@ -771,6 +772,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               goal, cta])))
     print("built home and 9 pages")
     ps = blog(cta)
+    register(ps, cta, goal)
     sitemap(ps)
     llms()
 
@@ -868,7 +870,7 @@ def blog(cta):
     <p class="mono by">{e(nice_date(m["date"]))} · Muhammad Umar · Cofounder, Pakistan Stack</p>
 {md(m["body"])}
     <div class="cta">{links}</div>
-    <p class="mono more">More from Pakistan Stack: {'<a href="/aviation/">AI for airlines in Pakistan</a> · ' if ("airline" in m["institution"].lower() or "pia" in m["title"].lower()) else ''}<a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a></p>
+    <p class="mono more">More from Pakistan Stack: {'<a href="/aviation/">AI for airlines in Pakistan</a> · ' if ("airline" in m["institution"].lower() or "pia" in m["title"].lower()) else ''}<a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a> · <a href="/pakistan-public-asset-incidents/">The incident register</a></p>
   </article>
 </section>""", cta])
         write(f'/blog/{m["slug"]}/', f'{m.get("seo_title") or m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)
@@ -878,12 +880,59 @@ def blog(cta):
     index = "\n\n".join([
         hero("Blog", "One problem at a time, solved in the open.",
              "Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own.", cta=False),
-        post_cards(ps), cta])
+        post_cards(ps),
+        '<section class="wide"><p class="mono">Every incident in these posts, with its two sources, is in one table: <a href="/pakistan-public-asset-incidents/">the incident register</a> (CSV and JSON).</p></section>',
+        cta])
     write("/blog/", "Blog | AI for Pakistan's State Owned Enterprises | Pakistan Stack",
           "One public problem at a Pakistani institution in every post, and the AI design that solves it. "
           "Our ambitious goal is to save $2 billion.", ("", index), "blog")
     print(f"built blog index and {len(ps)} posts")
     return ps
+
+
+def register(ps, cta, goal):
+    """Move 7 (11 Dec 2026): a dated register of the public incidents our posts covered, with CSV and JSON beside it."""
+    import csv
+    cols = ["post_date", "institution", "what_happened", "what_goes_wrong", "source_url", "corroboration_url", "design_url", "post_url"]
+    recs = [dict(zip(cols, [m["date"], m["institution"], m["description"], m["problem"], m["source_url"], m["corroboration_url"],
+                             m["architecture_url"], f'{ORIGIN}/blog/{m["slug"]}/'])) for m in ps]
+    with open(os.path.join(HERE, "pakistan-public-asset-incidents.csv"), "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=cols); w.writeheader(); w.writerows(recs)
+    newest = max(m["date"] for m in ps)
+    with open(os.path.join(HERE, "pakistan-public-asset-incidents.json"), "w") as fh:
+        json.dump({"name": "Public asset incidents in Pakistan, a dated register", "url": ORIGIN + "/pakistan-public-asset-incidents/",
+                   "as_of": newest, "source": "each row restates only what two published outlets reported, as linked in the row",
+                   "license": "CC BY 4.0", "publisher": "Pakistan Stack, a CodeNinja Atoms product", "incidents": recs}, fh, indent=1, ensure_ascii=False)
+    host = lambda u: urllib.parse.urlparse(u).netloc.replace("www.", "")
+    rows = "".join(f'<tr><td class="mono">{e(nice_date(m["date"]))}</td><td>{e(m["institution"])}</td><td>{e(m["description"])}</td>'
+                   f'<td><a href="{e(m["source_url"])}">{e(host(m["source_url"]))}</a><br><a href="{e(m["corroboration_url"])}">{e(host(m["corroboration_url"]))}</a></td>'
+                   f'<td><a href="/blog/{m["slug"]}/">{e(m["title"].split(":")[0])}</a></td></tr>' for m in ps)
+    table = ('<section class="wide"><div class="reg"><table><thead><tr><th>Post</th><th>Institution</th><th>What happened</th>'
+             '<th>Two sources</th><th>The design</th></tr></thead><tbody>' + rows + '</tbody></table>'
+             f'<p class="mono">As of {nice_date(newest)}. Each row restates only what two published outlets reported, linked in the row. The date is when our post was published.</p>'
+             '<p class="mono">Download the data: <a href="/pakistan-public-asset-incidents.csv">CSV</a> · <a href="/pakistan-public-asset-incidents.json">JSON</a>. '
+             f'Free to reuse under CC BY 4.0. Cite as: Pakistan Stack, Public asset incidents in Pakistan, {nice_date(newest)}, pakistanstack.com.</p></div></section>')
+    dataset = ld({"@context": "https://schema.org", "@type": "Dataset", "name": "Public asset incidents in Pakistan, a dated register",
+                  "description": "Public incidents at Pakistani state owned enterprises and public institutions, each with two published sources and the AI design that answers it.",
+                  "url": ORIGIN + "/pakistan-public-asset-incidents/", "dateModified": newest, "creator": {"@type": "Organization", "name": "Pakistan Stack", "url": ORIGIN},
+                  "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by/4.0/", "spatialCoverage": "Pakistan",
+                  "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": ORIGIN + "/pakistan-public-asset-incidents.csv"},
+                                   {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": ORIGIN + "/pakistan-public-asset-incidents.json"}],
+                  "variableMeasured": cols})
+    write("/pakistan-public-asset-incidents/", "Public Asset Incidents in Pakistan, a Dated Register | Pakistan Stack",
+          "A dated register of public incidents at Pakistan's state owned enterprises and institutions, each with two sources and the AI design that answers it.",
+          ("", "\n\n".join([
+              hero("The register", "Public asset incidents in Pakistan, in one table.",
+                   "Every public incident our posts have covered: a derailment, a canal breach, a gas loss, a grounded fleet. Each row has two published sources and the design that would answer it.", cta=False),
+              table,
+              sec("How to read it", "One incident, <em>one design that answers it.</em>",
+                  "Each row links the two outlets that reported the facts and the post that shows how an institution would solve the problem with AI it owns. "
+                  "The register grows by one row with every post.", cls="tint"),
+              sec("Why it matters", "Every incident is a decision <em>that can be made earlier.</em>",
+                  "When the records an institution already holds sit on one ontology, the warning shows before the next incident. "
+                  "A named officer approves every action, on the record.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("A problem from the incident register") + '">Request a trial for one of these problems</a><a class="btn out" href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a></div>'),
+              goal, cta])), head=dataset)
 
 
 def lastmod(*files):

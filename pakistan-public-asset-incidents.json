@@ -1,0 +1,120 @@
+{
+ "name": "Public asset incidents in Pakistan, a dated register",
+ "url": "https://pakistanstack.com/pakistan-public-asset-incidents/",
+ "as_of": "2026-12-11",
+ "source": "each row restates only what two published outlets reported, as linked in the row",
+ "license": "CC BY 4.0",
+ "publisher": "Pakistan Stack, a CodeNinja Atoms product",
+ "incidents": [
+  {
+   "post_date": "2026-12-11",
+   "institution": "Power generation",
+   "what_happened": "On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines.",
+   "what_goes_wrong": "Turbine readings, work orders and emails sit in separate systems, so a forged instruction cannot be told from a real one until the machines show it",
+   "source_url": "https://www.dawn.com/news/2050232/n-cert-warns-of-microsoft-exchange-spoofing-flaw",
+   "corroboration_url": "https://itinsider.pk/national-cert-exchange-advisory/",
+   "design_url": "https://codeatoms.ai/steam-turbine-condition-monitoring-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/power-plant-cyber-defense-pakistan/"
+  },
+  {
+   "post_date": "2026-12-10",
+   "institution": "National railway (public reports)",
+   "what_happened": "The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train.",
+   "what_goes_wrong": "Each derailment gets its own inquiry, while track, coach and train records sit with separate teams, so no one sees what the derailments share",
+   "source_url": "https://www.dawn.com/news/2048865",
+   "corroboration_url": "https://www.express.pk/story/2847523/shalimar-express-derails-for-third-time-in-11-days-at-lahore-railway-station-2847523",
+   "design_url": "https://codeatoms.ai/rail-fleet-condition-monitoring-us/",
+   "post_url": "https://pakistanstack.com/blog/railway-derailments-pakistan/"
+  },
+  {
+   "post_date": "2026-12-09",
+   "institution": "National airline",
+   "what_happened": "On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first.",
+   "what_goes_wrong": "Grounded aircraft return to service one by one as engines and parts arrive, and no single view shows which aircraft can fly soonest",
+   "source_url": "https://www.brecorder.com/news/40447489",
+   "corroboration_url": "https://propakistani.pk/2026/11/05/pia-reveals-when-karachi-to-london-flights-will-start/",
+   "design_url": "https://codeatoms.ai/engine-mro-shop-us/",
+   "post_url": "https://pakistanstack.com/blog/aircraft-availability-pia-pakistan/"
+  },
+  {
+   "post_date": "2026-12-09",
+   "institution": "Urea plant",
+   "what_happened": "Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves.",
+   "what_goes_wrong": "Each restart after a gas cut is planned by hand, with the plant's history, inspections and vibration readings spread across many systems",
+   "source_url": "https://www.brecorder.com/news/40451695/urea-sales-likely-to-rise-57pc-mom",
+   "corroboration_url": "https://propakistani.pk/2026/12/01/urea-sales-fall-despite-peak-season-demand/",
+   "design_url": "https://codeatoms.ai/fertilizer-plant-reliability-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/urea-plant-restart-pakistan/"
+  },
+  {
+   "post_date": "2026-12-08",
+   "institution": "Provincial labour inspection",
+   "what_happened": "On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first.",
+   "what_goes_wrong": "An inspector picks which factories to visit from memory, because licences, inspections, complaints and past accidents are never read together",
+   "source_url": "https://www.dawn.com/news/2047957/one-worker-killed-seven-injured-in-okara-fireworks-factory-explosion",
+   "corroboration_url": "https://english.news.cn/20261130/3089a26be12e4abd8137f49f901c2b7d/c.html",
+   "design_url": "https://codeatoms.ai/sovereign-hse-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/factory-safety-inspection-pakistan/"
+  },
+  {
+   "post_date": "2026-12-07",
+   "institution": "National airline",
+   "what_happened": "On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides.",
+   "what_goes_wrong": "When fog hits several airports together, aircraft, crew and passengers are re planned by hand across separate systems, so the day is recovered slowly",
+   "source_url": "https://www.dawn.com/news/2049141",
+   "corroboration_url": "https://tribune.com.pk/story/2644120/fog-delays-flights-shuts-motorways",
+   "design_url": "https://codeatoms.ai/passenger-rail-fleet-saudi-arabia/",
+   "post_url": "https://pakistanstack.com/blog/flight-disruption-recovery-pia-pakistan/"
+  },
+  {
+   "post_date": "2026-12-07",
+   "institution": "Tax administration",
+   "what_happened": "On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer.",
+   "what_goes_wrong": "Production counts, weighbridge weights and sales tax returns are read apart, so the gap between what a mill makes and what it declares is found late",
+   "source_url": "https://www.brecorder.com/news/40451473/specified-goods-fbr-to-set-up-ccu-for-production-e-monitoring",
+   "corroboration_url": "https://thestandard.com.pk/fbr-directs-iron-steel-manufacturers-to-install-monitoring-systems/",
+   "design_url": "https://codeatoms.ai/steel-production-count-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/steel-production-count-pakistan/"
+  },
+  {
+   "post_date": "2026-12-06",
+   "institution": "Canal irrigation",
+   "what_happened": "The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails.",
+   "what_goes_wrong": "Water levels, lining checks and past repairs sit in separate systems, so a weak section of canal is found when it fails",
+   "source_url": "https://www.dawn.com/news/2047716",
+   "corroboration_url": "https://www.brecorder.com/news/40451325",
+   "design_url": "https://codeatoms.ai/canal-irrigation-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/canal-breach-chashma-pakistan/"
+  },
+  {
+   "post_date": "2026-12-05",
+   "institution": "Mining",
+   "what_happened": "A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift.",
+   "what_goes_wrong": "A hoist cable's loads, run hours and inspections sit in separate records, so no one sees it wearing out",
+   "source_url": "https://www.thenews.pk/print/1452263-another-shangla-miner-killed-in-darra-adamkhel",
+   "corroboration_url": "https://www.nation.com.pk/04-Dec-2026/miner-killed-two-injured-coal-mine-accident",
+   "design_url": "https://codeatoms.ai/remote-mine-satellite-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/mine-hoist-safety-pakistan/"
+  },
+  {
+   "post_date": "2026-12-04",
+   "institution": "Gas distribution",
+   "what_happened": "SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day.",
+   "what_goes_wrong": "Gas bought and gas billed do not match, and the gap is found drive by drive across a whole network",
+   "source_url": "https://dps.psx.com.pk/download/document/290308.pdf",
+   "corroboration_url": "https://pakera.pk/ufg-gas-losses-sngpl-ssgc-who-pays-pakistan-2026/",
+   "design_url": "https://codeatoms.ai/dc-interference-gas-pipelines-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/gas-distribution-loss-pakistan/"
+  },
+  {
+   "post_date": "2026-12-03",
+   "institution": "Power distribution",
+   "what_happened": "Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit.",
+   "what_goes_wrong": "Power sent into a feeder and power billed do not match, and a recovery drive reaches every consumer on a transformer",
+   "source_url": "https://www.dawn.com/news/2047043/power-supply-to-71-transformers-in-dir-disconnected-over-unpaid-bills",
+   "corroboration_url": "https://247news.pk/2026/11/26/pesco-disconnects-71-transformers-over-unpaid-bills-in-dir/",
+   "design_url": "https://codeatoms.ai/distribution-loss-theft-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/power-distribution-loss-pakistan/"
+  }
+ ]
+}

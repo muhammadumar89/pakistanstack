@@ -22,7 +22,9 @@ Agents on the ontology match what was sent with what was billed, rank the cases 
 
 ### Find the weak point first → National airline 
 
-### AI for airlines in Pakistan → Ontology for 
+### AI for airlines in Pakistan → The data 
+
+### Public asset incidents, a dated register → Ontology for 
 
 ### Power and Utilities → Ontology for 
 
