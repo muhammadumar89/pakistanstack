@@ -67,7 +67,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 11 December 2026 · Power generation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 12 December 2026 · National airline 
+
+### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
+
+On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. → 11 December 2026 · Power generation 
 
 ### Check every instruction: AI for power plant cyber defense in Pakistan 
 
@@ -75,11 +79,7 @@ On 9 December Pakistan's National CERT warned of an email flaw being exploited. 
 
 ### Find the weak point first: AI for railway derailments in Pakistan 
 
-The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. → 9 December 2026 · National airline 
-
-### Bring the fleet back: AI for aircraft availability at PIA 
-
-On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. → 
+The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. → 
 
 Meet Aineko 
 
@@ -729,7 +729,11 @@ When the day breaks, agents draft the recovery: which flights to swap, which cre
 
 ## Airline problems, solved in the open. 
 
-Each post takes one public problem and shows the design an airline could build and own. 9 December 2026 · National airline 
+Each post takes one public problem and shows the design an airline could build and own. 12 December 2026 · National airline 
+
+### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
+
+On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. → 9 December 2026 · National airline 
 
 ### Bring the fleet back: AI for aircraft availability at PIA 
 
@@ -767,7 +771,9 @@ Tell us the institution and the decision you want to run on rules you own. We re
 
 Our ambitious goal is to save $2 billion in automated decision making, one institution at a time. Name Work email Institution Your role Which operation would you like to start with? 
 
-A person reads every request and replies by email. Nothing is published.
+A person reads every request and replies by email. Nothing is published. 
+
+What happens next: the ninety day trial plan , week by week.
 
 ---
 
@@ -891,11 +897,11 @@ The register
 
 # Public asset incidents in Pakistan, in one table. 
 
-Every public incident our posts have covered: a derailment, a canal breach, a gas loss, a grounded fleet. Each row has two published sources and the design that would answer it. Post Institution What happened Two sources The design 11 December 2026 Power generation On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. dawn.com itinsider.pk Check every instruction 10 December 2026 National railway (public reports) The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. dawn.com express.pk Find the weak point first 9 December 2026 National airline On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. brecorder.com propakistani.pk Bring the fleet back 9 December 2026 Urea plant Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. brecorder.com propakistani.pk Restart safely when gas returns 8 December 2026 Provincial labour inspection On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. dawn.com english.news.cn Inspect the riskiest factory first 7 December 2026 National airline On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. dawn.com tribune.com.pk Recover the day 7 December 2026 Tax administration On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. brecorder.com thestandard.com.pk Count every billet 6 December 2026 Canal irrigation The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. dawn.com brecorder.com Find the weak reach first 5 December 2026 Mining A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. thenews.pk nation.com.pk Read the hoist before the shift 4 December 2026 Gas distribution SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. dps.psx.com.pk pakera.pk Find the leak, not the street 3 December 2026 Power distribution Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. dawn.com 247news.pk Find the loss, not the village 
+Every public incident our posts have covered: a derailment, a canal breach, a gas loss, a grounded fleet. Each row has two published sources and the design that would answer it. Post Institution What happened Two sources The design 12 December 2026 National airline On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. dawn.com arabnews.pk Cover a lost aircraft overnight 11 December 2026 Power generation On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. dawn.com itinsider.pk Check every instruction 10 December 2026 National railway (public reports) The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. dawn.com express.pk Find the weak point first 9 December 2026 National airline On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. brecorder.com propakistani.pk Bring the fleet back 9 December 2026 Urea plant Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. brecorder.com propakistani.pk Restart safely when gas returns 8 December 2026 Provincial labour inspection On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. dawn.com english.news.cn Inspect the riskiest factory first 7 December 2026 National airline On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. dawn.com tribune.com.pk Recover the day 7 December 2026 Tax administration On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. brecorder.com thestandard.com.pk Count every billet 6 December 2026 Canal irrigation The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. dawn.com brecorder.com Find the weak reach first 5 December 2026 Mining A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. thenews.pk nation.com.pk Read the hoist before the shift 4 December 2026 Gas distribution SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. dps.psx.com.pk pakera.pk Find the leak, not the street 3 December 2026 Power distribution Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. dawn.com 247news.pk Find the loss, not the village 
 
-As of 11 December 2026. Each row restates only what two published outlets reported, linked in the row. The date is when our post was published. 
+As of 12 December 2026. Each row restates only what two published outlets reported, linked in the row. The date is when our post was published. 
 
-Download the data: CSV · JSON . Free to reuse under CC BY 4.0. Cite as: Pakistan Stack, Public asset incidents in Pakistan, 11 December 2026, pakistanstack.com. §01 How to read it 
+Download the data: CSV · JSON . Free to reuse under CC BY 4.0. Cite as: Pakistan Stack, Public asset incidents in Pakistan, 12 December 2026, pakistanstack.com. §01 How to read it 
 
 ## One incident, one design that answers it. 
 
@@ -903,7 +909,7 @@ Each row links the two outlets that reported the facts and the post that shows h
 
 ## Every incident is a decision that can be made earlier. 
 
-When the records an institution already holds sit on one ontology, the warning shows before the next incident. A named officer approves every action, on the record. Request a trial for one of these problems AI for state owned enterprises §03 The goal 
+When the records an institution already holds sit on one ontology, the warning shows before the next incident. A named officer approves every action, on the record. Request a trial for one of these problems The ninety day trial plan §03 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 
@@ -1066,6 +1072,82 @@ Pakistan Stack is deployed inside your perimeter by engineers who work beside yo
 ### Aineko → Built with 
 
 ### Your engineers → 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/trial-plan/
+
+The trial plan 
+
+# A ninety day AI trial, week by week. 
+
+One operation at a state owned enterprise or government institution, run on rules the institution owns. This page is written to be printed and forwarded to the person who decides. §01 Three phases 
+
+## Thirteen weeks, one operation. 
+
+Each phase ends with something the institution can see and keep. 
+
+- 
+
+Weeks 1 to 3 
+
+### One operation, modelled. 
+
+Our engineers sit with the institution's own people and write one operation down as an ontology with Aineko: the assets, the people, the rules and the decisions. The records the institution already holds are connected where they sit, inside its walls. 
+
+- 
+
+Weeks 4 to 8 
+
+### Agents draft, an officer approves. 
+
+Agents run on the institution's own rules and draft each decision in that operation. The named approving officer accepts, changes or rejects every draft, and every action is on the record. 
+
+- 
+
+Weeks 9 to 13 
+
+### Measured against its own baseline. 
+
+The institution measures the operation against the baseline it recorded in week one, with its own numbers. The sponsor decides what comes next on that record. §02 Four roles 
+
+## The institution names four people. 
+
+A sponsor, an approving officer and two engineers. Our team works beside them. 
+
+- Sponsor A senior leader who owns the operation and decides at day ninety. 
+
+- Approving officer The named officer who approves every consequential action the agents draft. 
+
+- Two engineers The institution's own engineers, who build with ours and own what is built. §03 Day ninety 
+
+## What the institution owns on day ninety. 
+
+Everything built in the trial stays with the institution, inside Pakistan. 
+
+- Owned The ontology of the operation, as code in the institution's own repository (Ontology as Code) 
+
+- Owned The rules the agents follow, written by the institution 
+
+- Owned The record of every draft, approval and action in the trial 
+
+- Owned The models and everything they learned, inside the institution and inside Pakistan 
+
+- Owned The baseline and the measurement, in the institution's own numbers §04 Start 
+
+## Forward this page, or request the trial. 
+
+Tell us the institution and the operation. A person reads every request and replies by email. Request a ninety day trial See the problems in the register §05 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
 
 Start here 
 
@@ -3537,7 +3619,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 11 December 2026 · Power generation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 12 December 2026 · National airline 
+
+### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
+
+On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. → 11 December 2026 · Power generation 
 
 ### Check every instruction: AI for power plant cyber defense in Pakistan 
 
@@ -3663,7 +3749,7 @@ This is one problem in one institution. Pakistan Stack exists to transform Pakis
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for airlines in Pakistan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for airlines in Pakistan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -3775,7 +3861,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -3885,7 +3971,87 @@ This is one problem in one institution. Pakistan Stack exists to transform Pakis
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/blog/fleet-reassignment-pia-pakistan/
+
+Blog · National airline 
+
+# Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
+
+Two leased aircraft stopped flying without notice. An AI the airline owns shows, within minutes, which aircraft can cover which route, and the head of operations decides. 
+
+Photo: freestockpro, Karachi · Pexels 
+
+12 December 2026 · Muhammad Umar · Cofounder, Pakistan Stack 
+
+## The problem 
+
+On 26 November 2026, Dawn reported that PIA's wet lease partner had suspended operations without warning. Two flights were cancelled as passengers prepared to board, from London Heathrow and from Manchester. 
+
+PIA said it would fly its UK routes on its own Boeing 777s from the next day. Arab News reported on 28 November how the airline freed those aircraft. 
+
+It chartered three aircraft for fifteen days to fly its Jeddah and Madinah routes, under a temporary permission from the Civil Aviation Authority. Its spokesperson gave the fleet as 31 aircraft: 12 Boeing 777s, 16 Airbus A320s and three ATRs. 
+
+## How it runs today 
+
+Losing two aircraft overnight is not one decision. It is dozens, made at once, by people in different rooms. 
+
+Which 777 can take the London rotation without breaking its next check? Which crews are qualified and rested, which routes give up an aircraft, and which permits are needed for a charter? 
+
+Each answer lives in its own system. Maintenance planning, crew scheduling, network planning and the regulator's letters are read one by one, by phone and by spreadsheet, through the night. 
+
+## What the AI does 
+
+It keeps one model of the airline's operation. Every aircraft, route, rotation, crew member, maintenance due date and permit is a linked object in it. 
+
+When an aircraft drops out, it shows the options within minutes. Each option lists which aircraft moves, which route it leaves, which crews can fly it and what check or permit stands in the way. 
+
+It ranks the options by passengers protected and by the risk each one carries into the next week. And it flags what a charter would need before anyone calls the regulator. 
+
+It makes no claim the planners cannot check. Every option shows the records behind it. 
+
+## How it is deployed 
+
+The system runs inside the airline. It reads the maintenance, crew and network systems and changes none of them. 
+
+Agents draft and people decide, by name. The head of operations approves which aircraft moves where, and the crew controller confirms every crew change. 
+
+Every decision is recorded with the role, the time and a written reason. So the next disruption starts from the last one, and the system learns which options held. 
+
+The rules are written as OaC, Ontology as Code. The airline's own engineers can read them, test them against past disruptions and change them without waiting for a vendor. 
+
+## Why the airline owns it 
+
+These records describe a national carrier's fleet, crews and network, night by night. They stay inside the airline and inside Pakistan. 
+
+An AI you rent learns for its vendor. One you own learns for you, and every disruption it handles makes it sharper. 
+
+So the system runs on open weight models and software the airline owns, on its own hardware. That is what sovereign AI for Pakistan means in practice. 
+
+## The reference design 
+
+CodeNinja Atoms has not yet published an airline design for Pakistan. The nearest open design is the passenger rail fleet design for Saudi Arabia : vehicles, rotations, crews and maintenance as one governed model. 
+
+The reassignment system described here applies that pattern to an airline's aircraft. More airline problems are gathered on AI for airlines in Pakistan , and the ninety day trial plan shows how one would start. 
+
+This piece is written from public news reports and that open design; it describes a design, not a deployment. 
+
+## The goal 
+
+This is one problem in one institution. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
+
+Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
+
+More from Pakistan Stack: AI for airlines in Pakistan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -3967,7 +4133,7 @@ This is one problem in one enterprise. Pakistan Stack exists to transform Pakist
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for airlines in Pakistan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for airlines in Pakistan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -4063,7 +4229,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -4167,7 +4333,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -4267,7 +4433,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -4371,7 +4537,7 @@ This is one problem in one kind of institution. Pakistan Stack exists to transfo
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -4481,7 +4647,7 @@ This is one problem in one kind of institution. Pakistan Stack exists to transfo
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -4599,7 +4765,7 @@ This is one problem in one institution. Pakistan Stack exists to transform Pakis
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 
@@ -4707,7 +4873,7 @@ This is one problem in one kind of plant. Pakistan Stack exists to transform Pak
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 

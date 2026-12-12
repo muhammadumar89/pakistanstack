@@ -26,7 +26,11 @@ When the day breaks, agents draft the recovery: which flights to swap, which cre
 
 ## Airline problems, solved in the open. 
 
-Each post takes one public problem and shows the design an airline could build and own. 9 December 2026 · National airline 
+Each post takes one public problem and shows the design an airline could build and own. 12 December 2026 · National airline 
+
+### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
+
+On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. → 9 December 2026 · National airline 
 
 ### Bring the fleet back: AI for aircraft availability at PIA 
 

@@ -40,7 +40,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 11 December 2026 · Power generation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 12 December 2026 · National airline 
+
+### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
+
+On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. → 11 December 2026 · Power generation 
 
 ### Check every instruction: AI for power plant cyber defense in Pakistan 
 
@@ -48,11 +52,7 @@ On 9 December Pakistan's National CERT warned of an email flaw being exploited. 
 
 ### Find the weak point first: AI for railway derailments in Pakistan 
 
-The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. → 9 December 2026 · National airline 
-
-### Bring the fleet back: AI for aircraft availability at PIA 
-
-On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. → 
+The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. → 
 
 Meet Aineko 
 

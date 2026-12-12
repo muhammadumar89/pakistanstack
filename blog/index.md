@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 11 December 2026 · Power generation 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 12 December 2026 · National airline 
+
+### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
+
+On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. → 11 December 2026 · Power generation 
 
 ### Check every instruction: AI for power plant cyber defense in Pakistan 
 

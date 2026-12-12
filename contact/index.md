@@ -10,4 +10,6 @@ Tell us the institution and the decision you want to run on rules you own. We re
 
 Our ambitious goal is to save $2 billion in automated decision making, one institution at a time. Name Work email Institution Your role Which operation would you like to start with? 
 
-A person reads every request and replies by email. Nothing is published.
+A person reads every request and replies by email. Nothing is published. 
+
+What happens next: the ninety day trial plan , week by week.

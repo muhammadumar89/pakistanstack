@@ -621,7 +621,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               hero("Request a trial", "Start with one operation.",
                    "Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial. The trial runs inside your own walls.", cta=False),
               sec("Talk to us", "One short form. <em>A person reads it.</em>",
-                  "Our ambitious goal is to save $2 billion in automated decision making, one institution at a time.", extra=form, sid="form")])))
+                  "Our ambitious goal is to save $2 billion in automated decision making, one institution at a time.", extra=form + '<p class="mono">What happens next: <a href="/trial-plan/">the ninety day trial plan</a>, week by week.</p>', sid="form")])))
 
     # ---- one owning page per locked search term
     FIN = "https://www.finance.gov.pk/publications/FY_2026_SOE_Biannual_Report%20_6%20Months.pdf"
@@ -773,6 +773,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
     print("built home and 9 pages")
     ps = blog(cta)
     register(ps, cta, goal)
+    trial_plan(cta, goal)
     sitemap(ps)
     llms()
 
@@ -870,7 +871,7 @@ def blog(cta):
     <p class="mono by">{e(nice_date(m["date"]))} · Muhammad Umar · Cofounder, Pakistan Stack</p>
 {md(m["body"])}
     <div class="cta">{links}</div>
-    <p class="mono more">More from Pakistan Stack: {'<a href="/aviation/">AI for airlines in Pakistan</a> · ' if ("airline" in m["institution"].lower() or "pia" in m["title"].lower()) else ''}<a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a> · <a href="/pakistan-public-asset-incidents/">The incident register</a></p>
+    <p class="mono more">More from Pakistan Stack: {'<a href="/aviation/">AI for airlines in Pakistan</a> · ' if ("airline" in m["institution"].lower() or "pia" in m["title"].lower()) else ''}<a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a> · <a href="/pakistan-public-asset-incidents/">The incident register</a> · <a href="/trial-plan/">The ninety day trial plan</a></p>
   </article>
 </section>""", cta])
         write(f'/blog/{m["slug"]}/', f'{m.get("seo_title") or m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)
@@ -931,8 +932,44 @@ def register(ps, cta, goal):
               sec("Why it matters", "Every incident is a decision <em>that can be made earlier.</em>",
                   "When the records an institution already holds sit on one ontology, the warning shows before the next incident. "
                   "A named officer approves every action, on the record.",
-                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("A problem from the incident register") + '">Request a trial for one of these problems</a><a class="btn out" href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a></div>'),
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("A problem from the incident register") + '">Request a trial for one of these problems</a><a class="btn out" href="/trial-plan/">The ninety day trial plan</a></div>'),
               goal, cta])), head=dataset)
+
+
+def trial_plan(cta, goal):
+    """Move 10 (12 Dec 2026): what a ninety day trial at a Pakistani institution looks like, printable, for a sponsor to forward."""
+    phases = [
+        ("Weeks 1 to 3", "One operation, modelled.", "Our engineers sit with the institution's own people and write one operation down as an ontology with Aineko: the assets, the people, the rules and the decisions. The records the institution already holds are connected where they sit, inside its walls."),
+        ("Weeks 4 to 8", "Agents draft, an officer approves.", "Agents run on the institution's own rules and draft each decision in that operation. The named approving officer accepts, changes or rejects every draft, and every action is on the record."),
+        ("Weeks 9 to 13", "Measured against its own baseline.", "The institution measures the operation against the baseline it recorded in week one, with its own numbers. The sponsor decides what comes next on that record."),
+    ]
+    roles = [("Sponsor", "A senior leader who owns the operation and decides at day ninety."),
+             ("Approving officer", "The named officer who approves every consequential action the agents draft."),
+             ("Two engineers", "The institution's own engineers, who build with ours and own what is built.")]
+    owns = ["The ontology of the operation, as code in the institution's own repository (Ontology as Code)",
+            "The rules the agents follow, written by the institution",
+            "The record of every draft, approval and action in the trial",
+            "The models and everything they learned, inside the institution and inside Pakistan",
+            "The baseline and the measurement, in the institution's own numbers"]
+    ph = '<ol class="steps" data-after>' + "".join(f"<li><p class=\"mono\">{e(w)}</p><h3>{e(t)}</h3><p>{e(d)}</p></li>" for w, t, d in phases) + "</ol>"
+    rl = '<ul class="checks" data-after>' + "".join(f"<li><b>{e(k)}</b><span>{e(v)}</span></li>" for k, v in roles) + "</ul>"
+    ow = '<ul class="checks" data-after>' + "".join(f"<li><b>Owned</b><span>{e(x)}</span></li>" for x in owns) + "</ul>"
+    start = urllib.parse.quote("Ninety day trial")
+    howto = ld({"@context": "https://schema.org", "@type": "HowTo", "name": "A ninety day AI trial at a Pakistani institution",
+                "totalTime": "P13W", "url": ORIGIN + "/trial-plan/",
+                "step": [{"@type": "HowToStep", "position": i + 1, "name": f"{w}: {t}", "text": d} for i, (w, t, d) in enumerate(phases)]})
+    write("/trial-plan/", "A Ninety Day AI Trial for a Pakistani Institution | Pakistan Stack",
+          "What a ninety day Pakistan Stack trial at a state owned enterprise looks like: three phases, four named roles, and what the institution owns on day ninety.",
+          ("", "\n\n".join([
+              hero("The trial plan", "A ninety day AI trial, week by week.",
+                   "One operation at a state owned enterprise or government institution, run on rules the institution owns. This page is written to be printed and forwarded to the person who decides.", cta=False),
+              sec("Three phases", "Thirteen weeks, <em>one operation.</em>", "Each phase ends with something the institution can see and keep.", extra=ph),
+              sec("Four roles", "The institution names <em>four people.</em>", "A sponsor, an approving officer and two engineers. Our team works beside them.", extra=rl, cls="tint"),
+              sec("Day ninety", "What the institution <em>owns on day ninety.</em>", "Everything built in the trial stays with the institution, inside Pakistan.", extra=ow),
+              sec("Start", "Forward this page, <em>or request the trial.</em>",
+                  "Tell us the institution and the operation. A person reads every request and replies by email.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request a ninety day trial</a><a class="btn out" href="/pakistan-public-asset-incidents/">See the problems in the register</a></div>'),
+              goal, cta])), head=howto)
 
 
 def lastmod(*files):

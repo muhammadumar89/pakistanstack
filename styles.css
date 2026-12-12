@@ -546,3 +546,12 @@ body.sub main>section.aineko:first-of-type{padding-top:40px}
 .reg th,.reg td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid rgba(0,0,0,.12)}
 .reg th{font-weight:600;white-space:nowrap}
 .reg p.mono{margin-top:14px;font-size:12px;opacity:.75}
+/* trial plan (12 Dec 2026) */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:56px auto 0;max-width:1200px;padding:0;border-top:1px solid rgba(0,0,0,.12)}
+.steps li{padding:22px 24px 8px;border-left:1px solid rgba(0,0,0,.12)}
+.steps li:first-child{border-left:0;padding-left:0}
+.steps .mono{color:var(--green);margin-bottom:18px}
+.steps h3{font-size:24px;font-weight:300;letter-spacing:-.02em}
+.steps p:last-child{font-size:16px;margin-top:10px;opacity:.8}
+@media (max-width:760px){.steps{grid-template-columns:1fr}.steps li{border-left:0;padding-left:0;border-top:1px solid rgba(0,0,0,.12)}.steps li:first-child{border-top:0}}
+@media print{nav,header .nav,.marquee,footer,.cta,canvas,video{display:none!important}body{background:#fff;color:#000}section{padding:18px 0!important;min-height:0!important}}

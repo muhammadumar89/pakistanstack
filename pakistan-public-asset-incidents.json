@@ -1,11 +1,21 @@
 {
  "name": "Public asset incidents in Pakistan, a dated register",
  "url": "https://pakistanstack.com/pakistan-public-asset-incidents/",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "source": "each row restates only what two published outlets reported, as linked in the row",
  "license": "CC BY 4.0",
  "publisher": "Pakistan Stack, a CodeNinja Atoms product",
  "incidents": [
+  {
+   "post_date": "2026-12-12",
+   "institution": "National airline",
+   "what_happened": "On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route.",
+   "what_goes_wrong": "When a leased aircraft is withdrawn without notice, the airline must plan again which of its own aircraft fly which routes overnight, across crews, maintenance and permits",
+   "source_url": "https://www.dawn.com/news/2047053",
+   "corroboration_url": "https://www.arabnews.pk/pakistan/pakistan-airline-may-extend-saudi-aircraft-charter-deal-after-uk-flight-disruption-3008308",
+   "design_url": "https://codeatoms.ai/passenger-rail-fleet-saudi-arabia/",
+   "post_url": "https://pakistanstack.com/blog/fleet-reassignment-pia-pakistan/"
+  },
   {
    "post_date": "2026-12-11",
    "institution": "Power generation",
