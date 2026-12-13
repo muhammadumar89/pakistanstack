@@ -1,11 +1,21 @@
 {
  "name": "Public asset incidents in Pakistan, a dated register",
  "url": "https://pakistanstack.com/pakistan-public-asset-incidents/",
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "source": "each row restates only what two published outlets reported, as linked in the row",
  "license": "CC BY 4.0",
  "publisher": "Pakistan Stack, a CodeNinja Atoms product",
  "incidents": [
+  {
+   "post_date": "2026-12-13",
+   "institution": "Fuel distribution (oil marketing companies, public reports)",
+   "what_happened": "On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift.",
+   "what_goes_wrong": "Days of stock cover at each depot are counted after the fact, so a shortfall against the twenty day rule is found when it has already happened",
+   "source_url": "https://tribune.com.pk/story/2628846/diesel-stocks-at-omcs-fall-below-20-day-cover",
+   "corroboration_url": "https://propakistani.pk/2026/09/12/diesel-stocks-drop-below-20-day-supply-as-companies-fear-price-cuts/",
+   "design_url": "https://codeatoms.ai/tank-gauge-integrity-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/fuel-stock-cover-pakistan/"
+  },
   {
    "post_date": "2026-12-12",
    "institution": "National airline",

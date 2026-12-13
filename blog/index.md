@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 12 December 2026 · National airline 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 13 December 2026 · Fuel distribution (oil marketing companies, public reports) 
+
+### Twenty days of diesel, known every shift: AI for fuel depot stock cover in Pakistan 
+
+On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift. → 12 December 2026 · National airline 
 
 ### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
 

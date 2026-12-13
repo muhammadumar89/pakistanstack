@@ -554,4 +554,4 @@ body.sub main>section.aineko:first-of-type{padding-top:40px}
 .steps h3{font-size:24px;font-weight:300;letter-spacing:-.02em}
 .steps p:last-child{font-size:16px;margin-top:10px;opacity:.8}
 @media (max-width:760px){.steps{grid-template-columns:1fr}.steps li{border-left:0;padding-left:0;border-top:1px solid rgba(0,0,0,.12)}.steps li:first-child{border-top:0}}
-@media print{nav,header .nav,.marquee,footer,.cta,canvas,video{display:none!important}body{background:#fff;color:#000}section{padding:18px 0!important;min-height:0!important}}
+@media print{nav,header .nav,.marquee,footer,.cta,canvas,video{display:none!important}body{background:#fff;color:#000}section{padding:18px 0!important;min-height:0!important}html.js [data-after],html.js [data-rise],html.js [data-after-solo],html.js [data-type] .tc{opacity:1!important;transform:none!important;transition:none!important}}

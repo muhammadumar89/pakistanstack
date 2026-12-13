@@ -296,7 +296,7 @@ GA = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}">
       f"gtag('js',new Date());gtag('config','{GA_ID}')</script>\n")
 ORG = {"@type": "Organization", "@id": "https://pakistanstack.com/#org", "name": "Pakistan Stack",
        "url": "https://pakistanstack.com/", "logo": "https://pakistanstack.com/brand/logo.png",
-       "description": "Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions with AI. It is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan.",
+       "description": "Pakistan Stack (pakistanstack.com) is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions with AI. It is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan.",
        "sameAs": ["https://www.linkedin.com/showcase/pakistanstack", "https://codeatoms.ai"],
        "parentOrganization": {"@type": "Organization", "name": "CodeNinja Atoms", "url": "https://codeatoms.ai"}}
 
@@ -621,7 +621,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               hero("Request a trial", "Start with one operation.",
                    "Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial. The trial runs inside your own walls.", cta=False),
               sec("Talk to us", "One short form. <em>A person reads it.</em>",
-                  "Our ambitious goal is to save $2 billion in automated decision making, one institution at a time.", extra=form + '<p class="mono">What happens next: <a href="/trial-plan/">the ninety day trial plan</a>, week by week.</p>', sid="form")])))
+                  "Our ambitious goal is to save $2 billion in automated decision making, one institution at a time.", extra=form + '<p class="mono">What happens next: <a href="/trial-plan/">the ninety day trial plan</a>, week by week, or <a href="/assets/pakistan-stack-ninety-day-trial-plan.pdf">as a PDF to forward</a>.</p>', sid="form")])))
 
     # ---- one owning page per locked search term
     FIN = "https://www.finance.gov.pk/publications/FY_2026_SOE_Biannual_Report%20_6%20Months.pdf"
@@ -952,6 +952,26 @@ def trial_plan(cta, goal):
             "The models and everything they learned, inside the institution and inside Pakistan",
             "The baseline and the measurement, in the institution's own numbers"]
     ph = '<ol class="steps" data-after>' + "".join(f"<li><p class=\"mono\">{e(w)}</p><h3>{e(t)}</h3><p>{e(d)}</p></li>" for w, t, d in phases) + "</ol>"
+    # Move 13 (13 Dec 2026): one worked example per sector the team offers trials in; no institution named
+    examples = [
+        ("A national shipping line", "Vessel turnaround in port",
+         "Weeks 1 to 3: the vessel, the berth window, the cargo plan and the turnaround steps are written down as an ontology.",
+         "Weeks 4 to 8: agents draft the next turnaround plan and flag the step that will run late; the operations manager approves each plan.",
+         "Weeks 9 to 13: hours alongside per call, against the baseline the line recorded in week one.", "https://codeatoms.ai/port-digital-twin/", "Port digital twin reference design"),
+        ("Gas transmission", "Pipeline integrity near a high voltage electrode station",
+         "Weeks 1 to 3: pipeline segments, test posts, readings and the mitigation rules are written down as an ontology.",
+         "Weeks 4 to 8: agents draft the segments to survey next and the mitigation for each reading out of range; the integrity engineer approves each draft.",
+         "Weeks 9 to 13: segments surveyed and readings out of range closed, against the week one baseline.", "https://codeatoms.ai/dc-interference-gas-pipelines-pakistan/", "Corridor Guard, a Pakistan reference design"),
+        ("Fuel distribution", "Depot stock and tank level integrity",
+         "Weeks 1 to 3: tanks, gauges, receipts and dispatches at one terminal are written down as an ontology.",
+         "Weeks 4 to 8: agents reconcile gauge levels with receipts and dispatches each shift and draft the follow up for every gap; the terminal manager approves each one.",
+         "Weeks 9 to 13: unexplained stock gaps per month, against the week one baseline.", "https://codeatoms.ai/tank-gauge-integrity-pakistan/", "Tank gauging integrity, a Pakistan reference design"),
+    ]
+    ex = '<div class="faq" data-after>' + "".join(
+        f'<h3>{e(sector)}: {e(op)}</h3><p>{e(a)}</p><p>{e(b)}</p><p>{e(c)}</p><p class="mono">Reference: <a href="{e(u)}">{e(lbl)}</a></p>'
+        for sector, op, a, b, c, u, lbl in examples) + '</div>'
+    pdf = '/assets/pakistan-stack-ninety-day-trial-plan.pdf'
+
     rl = '<ul class="checks" data-after>' + "".join(f"<li><b>{e(k)}</b><span>{e(v)}</span></li>" for k, v in roles) + "</ul>"
     ow = '<ul class="checks" data-after>' + "".join(f"<li><b>Owned</b><span>{e(x)}</span></li>" for x in owns) + "</ul>"
     start = urllib.parse.quote("Ninety day trial")
@@ -964,12 +984,19 @@ def trial_plan(cta, goal):
               hero("The trial plan", "A ninety day AI trial, week by week.",
                    "One operation at a state owned enterprise or government institution, run on rules the institution owns. This page is written to be printed and forwarded to the person who decides.", cta=False),
               sec("Three phases", "Thirteen weeks, <em>one operation.</em>", "Each phase ends with something the institution can see and keep.", extra=ph),
+              sec("Worked examples", "One operation <em>in three sectors.</em>", "The same thirteen weeks, written out for the sectors where trials are offered now. Each example is one operation, chosen by the institution.", extra=ex, sid="examples"),
               sec("Four roles", "The institution names <em>four people.</em>", "A sponsor, an approving officer and two engineers. Our team works beside them.", extra=rl, cls="tint"),
               sec("Day ninety", "What the institution <em>owns on day ninety.</em>", "Everything built in the trial stays with the institution, inside Pakistan.", extra=ow),
               sec("Start", "Forward this page, <em>or request the trial.</em>",
                   "Tell us the institution and the operation. A person reads every request and replies by email.",
-                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request a ninety day trial</a><a class="btn out" href="/pakistan-public-asset-incidents/">See the problems in the register</a></div>'),
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request a ninety day trial</a><a class="btn out" href="' + pdf + '">Download the plan as a PDF</a><a class="btn out" href="/pakistan-public-asset-incidents/">See the problems in the register</a></div>'),
               goal, cta])), head=howto)
+
+
+BRAND_MD = ("## What is Pakistan Stack?\n\n"  # ep12 (13 Dec 2026): answer the brand question on the home page copy itself
+            "Pakistan Stack (pakistanstack.com) is an AI platform built by CodeNinja Atoms to transform the state owned enterprises "
+            "and government institutions of Pakistan with AI. Each institution holds its own models, data, decisions and learning, inside Pakistan. "
+            "Our ambitious goal is to save $2 billion in automated decision making.\n\n")
 
 
 def lastmod(*files):
@@ -1062,7 +1089,7 @@ def llms():
         body = page_text(p)
         if not (p.startswith("/blog/") and p != "/blog/"):  # posts already carry a hand written Markdown copy
             with open(os.path.join(HERE, p.strip("/"), "index.md"), "w") as f:
-                f.write(f"Canonical: {ORIGIN}{p}\n\n{body}\n")
+                f.write(f"Canonical: {ORIGIN}{p}\n\n" + (BRAND_MD if p == "/" else "") + f"{body}\n")
         full += ["", "---", "", f"Source: {ORIGIN}{p}", "", body]
     lines += ["", "## Contact", "", "- [Talk to us](https://pakistanstack.com/contact/)", ""]
     with open(os.path.join(HERE, "llms.txt"), "w") as f:

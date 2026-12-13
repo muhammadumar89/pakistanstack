@@ -67,7 +67,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 12 December 2026 · National airline 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 13 December 2026 · Fuel distribution (oil marketing companies, public reports) 
+
+### Twenty days of diesel, known every shift: AI for fuel depot stock cover in Pakistan 
+
+On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift. → 12 December 2026 · National airline 
 
 ### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
 
@@ -75,11 +79,7 @@ On 25 November PIA lost two leased aircraft without notice and moved its 777s to
 
 ### Check every instruction: AI for power plant cyber defense in Pakistan 
 
-On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. → 10 December 2026 · National railway (public reports) 
-
-### Find the weak point first: AI for railway derailments in Pakistan 
-
-The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. → 
+On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. → 
 
 Meet Aineko 
 
@@ -773,7 +773,7 @@ Our ambitious goal is to save $2 billion in automated decision making, one insti
 
 A person reads every request and replies by email. Nothing is published. 
 
-What happens next: the ninety day trial plan , week by week.
+What happens next: the ninety day trial plan , week by week, or as a PDF to forward .
 
 ---
 
@@ -897,11 +897,11 @@ The register
 
 # Public asset incidents in Pakistan, in one table. 
 
-Every public incident our posts have covered: a derailment, a canal breach, a gas loss, a grounded fleet. Each row has two published sources and the design that would answer it. Post Institution What happened Two sources The design 12 December 2026 National airline On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. dawn.com arabnews.pk Cover a lost aircraft overnight 11 December 2026 Power generation On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. dawn.com itinsider.pk Check every instruction 10 December 2026 National railway (public reports) The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. dawn.com express.pk Find the weak point first 9 December 2026 National airline On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. brecorder.com propakistani.pk Bring the fleet back 9 December 2026 Urea plant Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. brecorder.com propakistani.pk Restart safely when gas returns 8 December 2026 Provincial labour inspection On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. dawn.com english.news.cn Inspect the riskiest factory first 7 December 2026 National airline On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. dawn.com tribune.com.pk Recover the day 7 December 2026 Tax administration On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. brecorder.com thestandard.com.pk Count every billet 6 December 2026 Canal irrigation The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. dawn.com brecorder.com Find the weak reach first 5 December 2026 Mining A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. thenews.pk nation.com.pk Read the hoist before the shift 4 December 2026 Gas distribution SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. dps.psx.com.pk pakera.pk Find the leak, not the street 3 December 2026 Power distribution Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. dawn.com 247news.pk Find the loss, not the village 
+Every public incident our posts have covered: a derailment, a canal breach, a gas loss, a grounded fleet. Each row has two published sources and the design that would answer it. Post Institution What happened Two sources The design 13 December 2026 Fuel distribution (oil marketing companies, public reports) On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift. tribune.com.pk propakistani.pk Twenty days of diesel, known every shift 12 December 2026 National airline On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. dawn.com arabnews.pk Cover a lost aircraft overnight 11 December 2026 Power generation On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. dawn.com itinsider.pk Check every instruction 10 December 2026 National railway (public reports) The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. dawn.com express.pk Find the weak point first 9 December 2026 National airline On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. brecorder.com propakistani.pk Bring the fleet back 9 December 2026 Urea plant Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. brecorder.com propakistani.pk Restart safely when gas returns 8 December 2026 Provincial labour inspection On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. dawn.com english.news.cn Inspect the riskiest factory first 7 December 2026 National airline On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. dawn.com tribune.com.pk Recover the day 7 December 2026 Tax administration On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. brecorder.com thestandard.com.pk Count every billet 6 December 2026 Canal irrigation The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. dawn.com brecorder.com Find the weak reach first 5 December 2026 Mining A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. thenews.pk nation.com.pk Read the hoist before the shift 4 December 2026 Gas distribution SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. dps.psx.com.pk pakera.pk Find the leak, not the street 3 December 2026 Power distribution Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. dawn.com 247news.pk Find the loss, not the village 
 
-As of 12 December 2026. Each row restates only what two published outlets reported, linked in the row. The date is when our post was published. 
+As of 13 December 2026. Each row restates only what two published outlets reported, linked in the row. The date is when our post was published. 
 
-Download the data: CSV · JSON . Free to reuse under CC BY 4.0. Cite as: Pakistan Stack, Public asset incidents in Pakistan, 12 December 2026, pakistanstack.com. §01 How to read it 
+Download the data: CSV · JSON . Free to reuse under CC BY 4.0. Cite as: Pakistan Stack, Public asset incidents in Pakistan, 13 December 2026, pakistanstack.com. §01 How to read it 
 
 ## One incident, one design that answers it. 
 
@@ -1115,7 +1115,41 @@ Weeks 9 to 13
 
 ### Measured against its own baseline. 
 
-The institution measures the operation against the baseline it recorded in week one, with its own numbers. The sponsor decides what comes next on that record. §02 Four roles 
+The institution measures the operation against the baseline it recorded in week one, with its own numbers. The sponsor decides what comes next on that record. §02 Worked examples 
+
+## One operation in three sectors. 
+
+The same thirteen weeks, written out for the sectors where trials are offered now. Each example is one operation, chosen by the institution. 
+
+### A national shipping line: Vessel turnaround in port 
+
+Weeks 1 to 3: the vessel, the berth window, the cargo plan and the turnaround steps are written down as an ontology. 
+
+Weeks 4 to 8: agents draft the next turnaround plan and flag the step that will run late; the operations manager approves each plan. 
+
+Weeks 9 to 13: hours alongside per call, against the baseline the line recorded in week one. 
+
+Reference: Port digital twin reference design 
+
+### Gas transmission: Pipeline integrity near a high voltage electrode station 
+
+Weeks 1 to 3: pipeline segments, test posts, readings and the mitigation rules are written down as an ontology. 
+
+Weeks 4 to 8: agents draft the segments to survey next and the mitigation for each reading out of range; the integrity engineer approves each draft. 
+
+Weeks 9 to 13: segments surveyed and readings out of range closed, against the week one baseline. 
+
+Reference: Corridor Guard, a Pakistan reference design 
+
+### Fuel distribution: Depot stock and tank level integrity 
+
+Weeks 1 to 3: tanks, gauges, receipts and dispatches at one terminal are written down as an ontology. 
+
+Weeks 4 to 8: agents reconcile gauge levels with receipts and dispatches each shift and draft the follow up for every gap; the terminal manager approves each one. 
+
+Weeks 9 to 13: unexplained stock gaps per month, against the week one baseline. 
+
+Reference: Tank gauging integrity, a Pakistan reference design §03 Four roles 
 
 ## The institution names four people. 
 
@@ -1125,7 +1159,7 @@ A sponsor, an approving officer and two engineers. Our team works beside them.
 
 - Approving officer The named officer who approves every consequential action the agents draft. 
 
-- Two engineers The institution's own engineers, who build with ours and own what is built. §03 Day ninety 
+- Two engineers The institution's own engineers, who build with ours and own what is built. §04 Day ninety 
 
 ## What the institution owns on day ninety. 
 
@@ -1139,11 +1173,11 @@ Everything built in the trial stays with the institution, inside Pakistan.
 
 - Owned The models and everything they learned, inside the institution and inside Pakistan 
 
-- Owned The baseline and the measurement, in the institution's own numbers §04 Start 
+- Owned The baseline and the measurement, in the institution's own numbers §05 Start 
 
 ## Forward this page, or request the trial. 
 
-Tell us the institution and the operation. A person reads every request and replies by email. Request a ninety day trial See the problems in the register §05 The goal 
+Tell us the institution and the operation. A person reads every request and replies by email. Request a ninety day trial Download the plan as a PDF See the problems in the register §06 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 
@@ -3619,7 +3653,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 12 December 2026 · National airline 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 13 December 2026 · Fuel distribution (oil marketing companies, public reports) 
+
+### Twenty days of diesel, known every shift: AI for fuel depot stock cover in Pakistan 
+
+On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift. → 12 December 2026 · National airline 
 
 ### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
 
@@ -4134,6 +4172,64 @@ This is one problem in one enterprise. Pakistan Stack exists to transform Pakist
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
 More from Pakistan Stack: AI for airlines in Pakistan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/blog/fuel-stock-cover-pakistan/
+
+Blog · Fuel distribution (oil marketing companies, public reports) 
+
+# Twenty days of diesel, known every shift: AI for fuel depot stock cover in Pakistan 
+
+Pakistan's rules ask every oil marketing company to hold twenty days of fuel. An AI the company owns reads its own tanks every shift, and the terminal manager decides what to uplift. 
+
+Photo: Muhammad Khawar Nazir, Lahore · Pexels 
+
+13 December 2026 · Muhammad Umar · Cofounder, Pakistan Stack 
+
+## The problem 
+
+On 12 September 2026, the Express Tribune reported industry stock data on high speed diesel. Twelve of Pakistan's twenty oil marketing companies held less than the twenty days of cover the rules require. 
+
+ProPakistani reported the same count the same day. Several companies held cover in single digits, and the lowest held one day. 
+
+Both reports give the same reason: pricing uncertainty, liquidity and claims held up, not a shortage of diesel in the supply chain. Every one of those is a decision a company makes about when and how much to uplift. 
+
+## How it runs today 
+
+Stock cover is a number reported up the chain from tank dips, gauge readings, receipts and dispatches. Each depot keeps its own records, and the company sees its days of cover after the numbers are compiled. 
+
+So the question a manager needs answered every shift, how many days do we hold here and what happens if we wait, is answered days later. 
+
+## What the AI does 
+
+The company writes its depots down as an ontology: every tank, gauge, receipt, dispatch and the twenty day rule itself, as code in its own repository. Aineko, our coding agent, builds it with the company's own engineers. 
+
+Each shift, agents reconcile the gauge levels with receipts and dispatches, flag every gap the books cannot explain, and compute the days of cover at each depot. When a depot is heading under the rule, an agent drafts the uplift, with the cost of waiting and the cost of buying now set side by side. 
+
+## How it is deployed 
+
+It runs on the company's own servers, on models it holds, inside Pakistan. The terminal manager approves, changes or rejects every draft, and each decision is on the record with the manager's reason. 
+
+The tank gauging integrity design for a fuel terminal in Pakistan shows the gauge layer this rests on. The ninety day trial plan shows how one depot goes from modelled to measured in thirteen weeks. 
+
+## Why the company owns it 
+
+The stock position of a fuel company is commercially sensitive and a matter of national supply. It stays on the company's own hardware, and what the system learns improves the company's own models. 
+
+## The value 
+
+A twenty day rule met by a decision every shift, not discovered in a monthly report. Gaps between gauges and books found the shift they happen. 
+
+Our ambitious goal is to save $2 billion in automated decision making. Every depot that decides its own cover on the record is one step toward it. Request a trial for this problem Read the reference design 
+
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
 Start here 
 

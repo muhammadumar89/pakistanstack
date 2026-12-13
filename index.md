@@ -1,5 +1,9 @@
 Canonical: https://pakistanstack.com/
 
+## What is Pakistan Stack?
+
+Pakistan Stack (pakistanstack.com) is an AI platform built by CodeNinja Atoms to transform the state owned enterprises and government institutions of Pakistan with AI. Each institution holds its own models, data, decisions and learning, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making.
+
 Pakistan Stack 
 
 # Transforming the state owned enterprises and government institutions of Pakistan. 
@@ -40,7 +44,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 12 December 2026 · National airline 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 13 December 2026 · Fuel distribution (oil marketing companies, public reports) 
+
+### Twenty days of diesel, known every shift: AI for fuel depot stock cover in Pakistan 
+
+On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift. → 12 December 2026 · National airline 
 
 ### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
 
@@ -48,11 +56,7 @@ On 25 November PIA lost two leased aircraft without notice and moved its 777s to
 
 ### Check every instruction: AI for power plant cyber defense in Pakistan 
 
-On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. → 10 December 2026 · National railway (public reports) 
-
-### Find the weak point first: AI for railway derailments in Pakistan 
-
-The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. → 
+On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. → 
 
 Meet Aineko 
 
