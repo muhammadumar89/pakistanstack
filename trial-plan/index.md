@@ -66,7 +66,9 @@ Weeks 4 to 8: agents reconcile gauge levels with receipts and dispatches each sh
 
 Weeks 9 to 13: unexplained stock gaps per month, against the week one baseline. 
 
-Reference: Tank gauging integrity, a Pakistan reference design §03 Four roles 
+Reference: Tank gauging integrity, a Pakistan reference design 
+
+For a national airline, the plan is written out in full: the airline disruption recovery trial . §03 Four roles 
 
 ## The institution names four people. 
 

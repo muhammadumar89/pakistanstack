@@ -44,7 +44,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 13 December 2026 · Fuel distribution (oil marketing companies, public reports) 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 14 December 2026 · Gas transmission and distribution (public reports) 
+
+### Dig without striking gas: AI for excavation near high pressure gas lines in Karachi 
+
+On 12 December digging in Karachi broke a 12 inch high pressure gas line near two hospitals. An AI the gas company owns checks every dig before it starts. → 13 December 2026 · Fuel distribution (oil marketing companies, public reports) 
 
 ### Twenty days of diesel, known every shift: AI for fuel depot stock cover in Pakistan 
 
@@ -52,11 +56,7 @@ On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below th
 
 ### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
 
-On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. → 11 December 2026 · Power generation 
-
-### Check every instruction: AI for power plant cyber defense in Pakistan 
-
-On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. → 
+On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. → 
 
 Meet Aineko 
 

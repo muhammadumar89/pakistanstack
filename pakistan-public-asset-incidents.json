@@ -1,11 +1,21 @@
 {
  "name": "Public asset incidents in Pakistan, a dated register",
  "url": "https://pakistanstack.com/pakistan-public-asset-incidents/",
- "as_of": "2026-12-13",
+ "as_of": "2026-12-14",
  "source": "each row restates only what two published outlets reported, as linked in the row",
  "license": "CC BY 4.0",
  "publisher": "Pakistan Stack, a CodeNinja Atoms product",
  "incidents": [
+  {
+   "post_date": "2026-12-14",
+   "institution": "Gas transmission and distribution (public reports)",
+   "what_happened": "On 12 December digging in Karachi broke a 12 inch high pressure gas line near two hospitals. An AI the gas company owns checks every dig before it starts.",
+   "what_goes_wrong": "Excavation crews and the gas company share the same ground without a shared live view of where high pressure lines run, so a line is found when a bucket strikes it",
+   "source_url": "https://arynews.tv/gas-supply-suspended-in-parts-of-karachi-after-brt-digging-damages-pipeline",
+   "corroboration_url": "https://www.pakistantimes.com/karachi-brt-gas-pipeline-damage-askari-park-19141/",
+   "design_url": "https://codeatoms.ai/dc-interference-gas-pipelines-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/excavation-gas-line-strikes-pakistan/"
+  },
   {
    "post_date": "2026-12-13",
    "institution": "Fuel distribution (oil marketing companies, public reports)",

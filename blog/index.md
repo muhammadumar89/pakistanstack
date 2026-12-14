@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 13 December 2026 · Fuel distribution (oil marketing companies, public reports) 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 14 December 2026 · Gas transmission and distribution (public reports) 
+
+### Dig without striking gas: AI for excavation near high pressure gas lines in Karachi 
+
+On 12 December digging in Karachi broke a 12 inch high pressure gas line near two hospitals. An AI the gas company owns checks every dig before it starts. → 13 December 2026 · Fuel distribution (oil marketing companies, public reports) 
 
 ### Twenty days of diesel, known every shift: AI for fuel depot stock cover in Pakistan 
 

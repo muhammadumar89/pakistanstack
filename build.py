@@ -774,6 +774,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
     ps = blog(cta)
     register(ps, cta, goal)
     trial_plan(cta, goal)
+    trial_airline(cta, goal)
     sitemap(ps)
     llms()
 
@@ -871,7 +872,7 @@ def blog(cta):
     <p class="mono by">{e(nice_date(m["date"]))} · Muhammad Umar · Cofounder, Pakistan Stack</p>
 {md(m["body"])}
     <div class="cta">{links}</div>
-    <p class="mono more">More from Pakistan Stack: {'<a href="/aviation/">AI for airlines in Pakistan</a> · ' if ("airline" in m["institution"].lower() or "pia" in m["title"].lower()) else ''}<a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a> · <a href="/pakistan-public-asset-incidents/">The incident register</a> · <a href="/trial-plan/">The ninety day trial plan</a></p>
+    <p class="mono more">More from Pakistan Stack: {'<a href="/aviation/">AI for airlines in Pakistan</a> · <a href="/trial-plan/airline/">The airline trial plan</a> · ' if ("airline" in m["institution"].lower() or "pia" in m["title"].lower()) else ''}<a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a> · <a href="/pakistan-public-asset-incidents/">The incident register</a> · <a href="/trial-plan/">The ninety day trial plan</a></p>
   </article>
 </section>""", cta])
         write(f'/blog/{m["slug"]}/', f'{m.get("seo_title") or m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)
@@ -984,12 +985,69 @@ def trial_plan(cta, goal):
               hero("The trial plan", "A ninety day AI trial, week by week.",
                    "One operation at a state owned enterprise or government institution, run on rules the institution owns. This page is written to be printed and forwarded to the person who decides.", cta=False),
               sec("Three phases", "Thirteen weeks, <em>one operation.</em>", "Each phase ends with something the institution can see and keep.", extra=ph),
-              sec("Worked examples", "One operation <em>in three sectors.</em>", "The same thirteen weeks, written out for the sectors where trials are offered now. Each example is one operation, chosen by the institution.", extra=ex, sid="examples"),
+              sec("Worked examples", "One operation <em>in three sectors.</em>", "The same thirteen weeks, written out for the sectors where trials are offered now. Each example is one operation, chosen by the institution.", extra=ex + '<p class="mono" data-after>For a national airline, the plan is written out in full: <a href="/trial-plan/airline/">the airline disruption recovery trial</a>.</p>', sid="examples"),
               sec("Four roles", "The institution names <em>four people.</em>", "A sponsor, an approving officer and two engineers. Our team works beside them.", extra=rl, cls="tint"),
               sec("Day ninety", "What the institution <em>owns on day ninety.</em>", "Everything built in the trial stays with the institution, inside Pakistan.", extra=ow),
               sec("Start", "Forward this page, <em>or request the trial.</em>",
                   "Tell us the institution and the operation. A person reads every request and replies by email.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request a ninety day trial</a><a class="btn out" href="' + pdf + '">Download the plan as a PDF</a><a class="btn out" href="/pakistan-public-asset-incidents/">See the problems in the register</a></div>'),
+              goal, cta])), head=howto)
+
+
+AIRLINE_FACTS = [  # move 16 (14 Dec 2026): dated facts from the three airline posts' cited sources; (date, fact, post slug, source)
+    ("2026-11-05", "The national airline told lawmakers that 17 to 18 aircraft were flying and 14 were waiting for engines and parts.",
+     "aircraft-availability-pia-pakistan", "https://www.brecorder.com/news/40447489"),
+    ("2026-11-25", "Two leased aircraft stopped flying without notice, and wide body aircraft were moved onto the UK routes overnight.",
+     "fleet-reassignment-pia-pakistan", "https://www.dawn.com/news/2047053"),
+    ("2026-12-05", "Fog disrupted flights at five airports at once and three flights were diverted into Islamabad.",
+     "flight-disruption-recovery-pia-pakistan", "https://www.dawn.com/news/2049141"),
+]
+AIRLINE_PDF = "/assets/pakistan-stack-airline-trial-plan.pdf"
+
+
+def trial_airline(cta, goal):
+    """Move 16 (14 Dec 2026): the ninety day trial worked through for a national airline, one operation: disruption recovery."""
+    phases = [
+        ("Weeks 1 to 3", "One rotation, modelled.",
+         "Our engineers sit with the airline's operations control team and write one rotation down as an ontology with Aineko: the aircraft, the crews and their duty limits, the slots, the maintenance windows and the rules for recovering a cancelled leg. "
+         "The airline records its week one baseline: the minutes from a disruption to a recovered schedule."),
+        ("Weeks 4 to 8", "Agents draft the recovery, the controller decides.",
+         "For each disruption on that rotation, agents draft the recovery: which aircraft and which crew cover the cancelled leg, and what moves with them. "
+         "The duty operations controller accepts, changes or rejects every draft, and every action is on the record."),
+        ("Weeks 9 to 13", "Minutes to a recovered schedule.",
+         "The airline measures the minutes from each disruption to a recovered schedule against its week one baseline, with its own numbers. The sponsor decides what comes next on that record."),
+    ]
+    roles = [("Sponsor", "The head of operations, who owns the rotation and decides at day ninety."),
+             ("Approving officer", "The duty operations controller, who approves every recovery the agents draft."),
+             ("Two engineers", "The airline's own engineers, who build with ours and own what is built.")]
+    owns = ["The ontology of the rotation, as code in the airline's own repository (Ontology as Code)",
+            "The recovery rules the agents follow, written by the airline",
+            "The record of every disruption, draft, approval and action in the trial",
+            "The models and everything they learned, inside the airline and inside Pakistan",
+            "The baseline and the measurement, in the airline's own numbers"]
+    ph = '<ol class="steps" data-after>' + "".join(f"<li><p class=\"mono\">{e(w)}</p><h3>{e(t)}</h3><p>{e(d)}</p></li>" for w, t, d in phases) + "</ol>"
+    facts = '<div class="faq" data-after>' + "".join(
+        f'<h3>{e(nice_date(d))}</h3><p>{e(f)}</p><p class="mono"><a href="/blog/{s}/">Read the piece</a> · <a href="{e(u)}">Source</a></p>'
+        for d, f, s, u in AIRLINE_FACTS) + '</div>'
+    rl = '<ul class="checks" data-after>' + "".join(f"<li><b>{e(k)}</b><span>{e(v)}</span></li>" for k, v in roles) + "</ul>"
+    ow = '<ul class="checks" data-after>' + "".join(f"<li><b>Owned</b><span>{e(x)}</span></li>" for x in owns) + "</ul>"
+    start = urllib.parse.quote("Ninety day trial: airline disruption recovery")
+    howto = ld({"@context": "https://schema.org", "@type": "HowTo", "name": "A ninety day AI trial for a national airline: disruption recovery",
+                "totalTime": "P13W", "url": ORIGIN + "/trial-plan/airline/",
+                "step": [{"@type": "HowToStep", "position": i + 1, "name": f"{w}: {t}", "text": d} for i, (w, t, d) in enumerate(phases)]})
+    write("/trial-plan/airline/", "A Ninety Day AI Trial for a National Airline | Pakistan Stack",
+          "A ninety day Pakistan Stack trial for a national airline: one rotation, disruption recovery drafted by agents, approved by the duty operations controller.",
+          ("", "\n\n".join([
+              hero("The airline trial plan", "Ninety days to recover a disrupted day faster.",
+                   "One operation at a national airline: when a leg is cancelled, which aircraft and which crew cover it. Written to be printed and forwarded to the person who decides.", cta=False),
+              sec("Why this operation", "Three disruptions <em>in five weeks.</em>",
+                  "Each was reported in the national press. Each piece below works through one of them, and the decision about which aircraft and crew fly next.", extra=facts, cls="tint"),
+              sec("Three phases", "Thirteen weeks, <em>one rotation.</em>", "Each phase ends with something the airline can see and keep.", extra=ph),
+              sec("Four roles", "The airline names <em>four people.</em>", "A sponsor, an approving officer and two engineers. Our team works beside them.", extra=rl, cls="tint"),
+              sec("Day ninety", "What the airline <em>owns on day ninety.</em>", "Everything built in the trial stays with the airline, inside Pakistan.", extra=ow),
+              sec("Start", "Forward this plan, <em>or request this trial.</em>",
+                  "The request arrives with the operation already named. A person reads every request and replies by email.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request this trial</a><a class="btn out" href="' + AIRLINE_PDF + '">Download the plan as a PDF</a><a class="btn out" href="/trial-plan/">The general trial plan</a><a class="btn out" href="/aviation/">AI for airlines in Pakistan</a></div>'),
               goal, cta])), head=howto)
 
 
