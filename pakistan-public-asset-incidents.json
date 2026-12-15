@@ -1,11 +1,21 @@
 {
  "name": "Public asset incidents in Pakistan, a dated register",
  "url": "https://pakistanstack.com/pakistan-public-asset-incidents/",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "source": "each row restates only what two published outlets reported, as linked in the row",
  "license": "CC BY 4.0",
  "publisher": "Pakistan Stack, a CodeNinja Atoms product",
  "incidents": [
+  {
+   "post_date": "2026-12-15",
+   "institution": "Port and shipping (public reports)",
+   "what_happened": "About fifteen ships waited off Karachi Port for a dry cargo berth in December. An AI the port holds plans berth and yard together, a planner decides.",
+   "what_goes_wrong": "Berths, yard space and the trucks at the gate are planned apart, so a ship can berth with nowhere to put its cargo while others wait off port",
+   "source_url": "https://www.brecorder.com/news/40452668/congestion-at-ports-is-a-nightmare-haleem",
+   "corroboration_url": "https://theazb.com/karachi-port-tariq-haleem-proposes-measures-to-reduce-business-costs/",
+   "design_url": "https://codeatoms.ai/port-digital-twin/",
+   "post_url": "https://pakistanstack.com/blog/karachi-port-berth-waits-pakistan/"
+  },
   {
    "post_date": "2026-12-14",
    "institution": "Gas transmission and distribution (public reports)",

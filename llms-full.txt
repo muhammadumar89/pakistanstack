@@ -67,7 +67,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 14 December 2026 · Gas transmission and distribution (public reports) 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 15 December 2026 · Port and shipping (public reports) 
+
+### Berth the ship the yard can take: AI for berth and yard planning at Karachi Port 
+
+About fifteen ships waited off Karachi Port for a dry cargo berth in December. An AI the port holds plans berth and yard together, a planner decides. → 14 December 2026 · Gas transmission and distribution (public reports) 
 
 ### Dig without striking gas: AI for excavation near high pressure gas lines in Karachi 
 
@@ -75,11 +79,7 @@ On 12 December digging in Karachi broke a 12 inch high pressure gas line near tw
 
 ### Twenty days of diesel, known every shift: AI for fuel depot stock cover in Pakistan 
 
-On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift. → 12 December 2026 · National airline 
-
-### Cover a lost aircraft overnight: AI for fleet reassignment at PIA 
-
-On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. → 
+On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift. → 
 
 Meet Aineko 
 
@@ -899,11 +899,11 @@ The register
 
 # Public asset incidents in Pakistan, in one table. 
 
-Every public incident our posts have covered: a derailment, a canal breach, a gas loss, a grounded fleet. Each row has two published sources and the design that would answer it. Post Institution What happened Two sources The design 14 December 2026 Gas transmission and distribution (public reports) On 12 December digging in Karachi broke a 12 inch high pressure gas line near two hospitals. An AI the gas company owns checks every dig before it starts. arynews.tv pakistantimes.com Dig without striking gas 13 December 2026 Fuel distribution (oil marketing companies, public reports) On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift. tribune.com.pk propakistani.pk Twenty days of diesel, known every shift 12 December 2026 National airline On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. dawn.com arabnews.pk Cover a lost aircraft overnight 11 December 2026 Power generation On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. dawn.com itinsider.pk Check every instruction 10 December 2026 National railway (public reports) The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. dawn.com express.pk Find the weak point first 9 December 2026 National airline On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. brecorder.com propakistani.pk Bring the fleet back 9 December 2026 Urea plant Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. brecorder.com propakistani.pk Restart safely when gas returns 8 December 2026 Provincial labour inspection On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. dawn.com english.news.cn Inspect the riskiest factory first 7 December 2026 National airline On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. dawn.com tribune.com.pk Recover the day 7 December 2026 Tax administration On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. brecorder.com thestandard.com.pk Count every billet 6 December 2026 Canal irrigation The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. dawn.com brecorder.com Find the weak reach first 5 December 2026 Mining A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. thenews.pk nation.com.pk Read the hoist before the shift 4 December 2026 Gas distribution SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. dps.psx.com.pk pakera.pk Find the leak, not the street 3 December 2026 Power distribution Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. dawn.com 247news.pk Find the loss, not the village 
+Every public incident our posts have covered: a derailment, a canal breach, a gas loss, a grounded fleet. Each row has two published sources and the design that would answer it. Post Institution What happened Two sources The design 15 December 2026 Port and shipping (public reports) About fifteen ships waited off Karachi Port for a dry cargo berth in December. An AI the port holds plans berth and yard together, a planner decides. brecorder.com theazb.com Berth the ship the yard can take 14 December 2026 Gas transmission and distribution (public reports) On 12 December digging in Karachi broke a 12 inch high pressure gas line near two hospitals. An AI the gas company owns checks every dig before it starts. arynews.tv pakistantimes.com Dig without striking gas 13 December 2026 Fuel distribution (oil marketing companies, public reports) On 12 September 12 of Pakistan's 20 oil marketing companies held diesel below the 20 day rule. An AI the company owns keeps cover known every shift. tribune.com.pk propakistani.pk Twenty days of diesel, known every shift 12 December 2026 National airline On 25 November PIA lost two leased aircraft without notice and moved its 777s to the UK overnight. An AI it owns shows which aircraft can cover which route. dawn.com arabnews.pk Cover a lost aircraft overnight 11 December 2026 Power generation On 9 December Pakistan's National CERT warned of an email flaw being exploited. A power plant that owns its AI checks every instruction against its machines. dawn.com itinsider.pk Check every instruction 10 December 2026 National railway (public reports) The Shalimar Express derailed three times in 11 days at Lahore, then at Kotri. A railway that owns its AI sees the weak point before the next train. dawn.com express.pk Find the weak point first 9 December 2026 National airline On 5 November PIA told lawmakers 17 to 18 aircraft fly and 14 wait for engines. An AI the airline owns ranks which aircraft can return first. brecorder.com propakistani.pk Bring the fleet back 9 December 2026 Urea plant Urea stock was expected to fall to 523,000 tons in November. An AI the plant owns drafts each restart after a gas cut, and a shift superintendent approves. brecorder.com propakistani.pk Restart safely when gas returns 8 December 2026 Provincial labour inspection On 30 November a fireworks factory exploded in Okara. An AI the labour department owns ranks every unit by risk so an inspector visits the riskiest first. dawn.com english.news.cn Inspect the riskiest factory first 7 December 2026 National airline On 5 December fog hit PIA flights at five airports and diverted three into Islamabad. An AI the airline owns drafts the recovery and a duty manager decides. dawn.com tribune.com.pk Recover the day 7 December 2026 Tax administration On 30 November the Federal Board of Revenue decided to build a Central Control Unit. An AI it owns counts every billet and builds each case for an officer. brecorder.com thestandard.com.pk Count every billet 6 December 2026 Canal irrigation The Chashma Right Bank Canal breached on 14 September and ran dry for ten weeks. An AI the department owns reads every reach for wear before it fails. dawn.com brecorder.com Find the weak reach first 5 December 2026 Mining A lift cable snapped in a Darra Adam Khel coal mine on 2 December. An AI a mine owns reads every hoist's load, hours and inspections each shift. thenews.pk nation.com.pk Read the hoist before the shift 4 December 2026 Gas distribution SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company owns finds the pipe or connection losing it, area by area, every day. dps.psx.com.pk pakera.pk Find the leak, not the street 3 December 2026 Power distribution Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. dawn.com 247news.pk Find the loss, not the village 
 
-As of 14 December 2026. Each row restates only what two published outlets reported, linked in the row. The date is when our post was published. 
+As of 15 December 2026. Each row restates only what two published outlets reported, linked in the row. The date is when our post was published. 
 
-Download the data: CSV · JSON . Free to reuse under CC BY 4.0. Cite as: Pakistan Stack, Public asset incidents in Pakistan, 14 December 2026, pakistanstack.com. §01 How to read it 
+Download the data: CSV · JSON . Free to reuse under CC BY 4.0. Cite as: Pakistan Stack, Public asset incidents in Pakistan, 15 December 2026, pakistanstack.com. §01 How to read it 
 
 ## One incident, one design that answers it. 
 
@@ -3905,7 +3905,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 14 December 2026 · Gas transmission and distribution (public reports) 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 15 December 2026 · Port and shipping (public reports) 
+
+### Berth the ship the yard can take: AI for berth and yard planning at Karachi Port 
+
+About fifteen ships waited off Karachi Port for a dry cargo berth in December. An AI the port holds plans berth and yard together, a planner decides. → 14 December 2026 · Gas transmission and distribution (public reports) 
 
 ### Dig without striking gas: AI for excavation near high pressure gas lines in Karachi 
 
@@ -4638,6 +4642,64 @@ The object model both draw on is the Pakistan Stack ontology for Oil and Gas . T
 This is one problem in one industry. Pakistan Stack exists to transform Pakistan's state owned enterprises and government institutions with AI, with autonomy for every institution and less bureaucracy in every decision. 
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
+
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/blog/karachi-port-berth-waits-pakistan/
+
+Blog · Port and shipping (public reports) 
+
+# Berth the ship the yard can take: AI for berth and yard planning at Karachi Port 
+
+About fifteen ships waited off Karachi Port for a dry cargo berth in early December. An AI the port holds plans the berth and the yard together, and the duty berth planner decides. 
+
+Photo: Elements Interactive, Karachi · Pexels 
+
+15 December 2026 · Muhammad Umar · Cofounder, Pakistan Stack 
+
+## The problem 
+
+On 9 December 2026, Business Recorder reported that about fifteen ships were waiting off Karachi Port to berth at the dry cargo berths. Most of them were costing an average of about $30,000 a day, the chairman of the FPCCI advisory council on ports said. 
+
+The AZB reported the same figures. It gave the cause on land: cargo storage inside the terminal is so short that trucks cannot gate in or out for days. 
+
+On 12 December two deepened berths, 17A and 17B, came into service, Business Recorder reported . Seven ships can now berth at once instead of five. More berths help only if the yard behind them can take the cargo. 
+
+## How it runs today 
+
+Which ship berths next is decided from the berth schedule. How much the yard can hold, and how many trucks will clear it, sits in separate records with separate teams. 
+
+So a ship can berth and then wait alongside for space to land its cargo, while the next ship waits off port. Every hour alongside without work is an hour another ship cannot use the berth. 
+
+## What the AI does 
+
+The port writes its operation down as an ontology: every berth, ship, cargo lot, yard block, gate lane and truck appointment, as code in its own repository. Aineko, our coding agent, builds it with the port's own engineers. 
+
+Each shift, agents read the ships waiting, the yard space free and the trucks booked, and draft the berthing order that keeps the yard able to take each cargo. Where the yard will fill first, an agent drafts the clearance that frees it, before the ship arrives. 
+
+## How it is deployed 
+
+It runs on the port's own servers, on models it holds, inside Pakistan. The duty berth planner approves, changes or rejects every berthing order, and each decision is on the record with the planner's reason. 
+
+The port digital twin design shows how berths, yard and gate become one governed model. The operation here is written for Karachi. The ninety day trial plan shows how one terminal goes from modelled to measured in thirteen weeks. 
+
+## Why the port owns it 
+
+The berth and yard plan of a national port is commercially sensitive and a matter of national trade. It stays on the port's own hardware, and what the system learns from every call improves the port's own models. 
+
+## The value 
+
+Hours alongside per call, measured against the port's own baseline. New berths used for working ships, not waiting ones. 
+
+Our ambitious goal is to save $2 billion in automated decision making. Every ship berthed on a decision the yard can keep is one step toward it. Request a trial for this problem Read the reference design 
 
 More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
 
