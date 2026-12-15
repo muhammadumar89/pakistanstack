@@ -32,7 +32,9 @@ Weeks 9 to 13
 
 ### Measured against its own baseline. 
 
-The institution measures the operation against the baseline it recorded in week one, with its own numbers. The sponsor decides what comes next on that record. §02 Worked examples 
+The institution measures the operation against the baseline it recorded in week one, with its own numbers. The sponsor decides what comes next on that record. 
+
+Choose your own institution and operation: build your trial plan . §02 Worked examples 
 
 ## One operation in three sectors. 
 

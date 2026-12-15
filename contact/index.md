@@ -12,4 +12,4 @@ Our ambitious goal is to save $2 billion in automated decision making, one insti
 
 A person reads every request and replies by email. Nothing is published. 
 
-What happens next: the ninety day trial plan , week by week, or as a PDF to forward .
+What happens next: the ninety day trial plan , week by week, or as a PDF to forward , or build the plan for your own operation .

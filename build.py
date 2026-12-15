@@ -621,7 +621,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               hero("Request a trial", "Start with one operation.",
                    "Tell us the institution and the decision you want to run on rules you own. We reply by email and set up a trial. The trial runs inside your own walls.", cta=False),
               sec("Talk to us", "One short form. <em>A person reads it.</em>",
-                  "Our ambitious goal is to save $2 billion in automated decision making, one institution at a time.", extra=form + '<p class="mono">What happens next: <a href="/trial-plan/">the ninety day trial plan</a>, week by week, or <a href="/assets/pakistan-stack-ninety-day-trial-plan.pdf">as a PDF to forward</a>.</p>', sid="form")])))
+                  "Our ambitious goal is to save $2 billion in automated decision making, one institution at a time.", extra=form + '<p class="mono">What happens next: <a href="/trial-plan/">the ninety day trial plan</a>, week by week, or <a href="/assets/pakistan-stack-ninety-day-trial-plan.pdf">as a PDF to forward</a>, or <a href="/trial-plan/build/">build the plan for your own operation</a>.</p>', sid="form")])))
 
     # ---- one owning page per locked search term
     FIN = "https://www.finance.gov.pk/publications/FY_2026_SOE_Biannual_Report%20_6%20Months.pdf"
@@ -663,6 +663,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
               cards([("/blog/power-distribution-loss-pakistan/", "Power distribution", "Find the loss, not the village"),
                      ("/blog/railway-derailments-pakistan/", "Railways", "Find the weak point first"),
                      ("/aviation/", "National airline", "AI for airlines in Pakistan"),
+                     ("/trial-plan/build/", "Trial plan", "Build your ninety day plan"),
                      ("/pakistan-public-asset-incidents/", "The data", "Public asset incidents, a dated register"),
                      ("/ontology/power-and-utilities/", "Ontology for", "Power and Utilities"),
                      ("/ontology/oil-and-gas/", "Ontology for", "Oil and Gas"),
@@ -775,6 +776,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
     register(ps, cta, goal)
     trial_plan(cta, goal)
     trial_airline(cta, goal)
+    trial_builder(cta, goal)
     sitemap(ps)
     llms()
 
@@ -984,7 +986,7 @@ def trial_plan(cta, goal):
           ("", "\n\n".join([
               hero("The trial plan", "A ninety day AI trial, week by week.",
                    "One operation at a state owned enterprise or government institution, run on rules the institution owns. This page is written to be printed and forwarded to the person who decides.", cta=False),
-              sec("Three phases", "Thirteen weeks, <em>one operation.</em>", "Each phase ends with something the institution can see and keep.", extra=ph),
+              sec("Three phases", "Thirteen weeks, <em>one operation.</em>", "Each phase ends with something the institution can see and keep.", extra=ph + '<p class="mono" data-after>Choose your own institution and operation: <a href="/trial-plan/build/">build your trial plan</a>.</p>'),
               sec("Worked examples", "One operation <em>in three sectors.</em>", "The same thirteen weeks, written out for the sectors where trials are offered now. Each example is one operation, chosen by the institution.", extra=ex + '<p class="mono" data-after>For a national airline, the plan is written out in full: <a href="/trial-plan/airline/">the airline disruption recovery trial</a>.</p>', sid="examples"),
               sec("Four roles", "The institution names <em>four people.</em>", "A sponsor, an approving officer and two engineers. Our team works beside them.", extra=rl, cls="tint"),
               sec("Day ninety", "What the institution <em>owns on day ninety.</em>", "Everything built in the trial stays with the institution, inside Pakistan.", extra=ow),
@@ -1049,6 +1051,73 @@ def trial_airline(cta, goal):
                   "The request arrives with the operation already named. A person reads every request and replies by email.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request this trial</a><a class="btn out" href="' + AIRLINE_PDF + '">Download the plan as a PDF</a><a class="btn out" href="/trial-plan/">The general trial plan</a><a class="btn out" href="/aviation/">AI for airlines in Pakistan</a></div>'),
               goal, cta])), head=howto)
+
+
+TRIAL_OPS = {  # move 19 (15 Dec 2026): operations already written on the site; (operation, approving officer, baseline measure, piece slug or None)
+    "A national airline": [
+        ("Disruption recovery", "the duty operations controller", "minutes from a disruption to a recovered schedule", "flight-disruption-recovery-pia-pakistan"),
+        ("Fleet reassignment when an aircraft is withdrawn", "the head of operations", "hours from a withdrawn aircraft to an approved fleet plan", "fleet-reassignment-pia-pakistan"),
+        ("Returning grounded aircraft to service", "the head of engineering", "days each grounded aircraft waits for its engine or parts", "aircraft-availability-pia-pakistan"),
+    ],
+    "Gas transmission and distribution": [
+        ("Excavation near high pressure lines", "the network engineer on duty", "digging permits checked against the line records before work starts", "excavation-gas-line-strikes-pakistan"),
+        ("Pipeline integrity near a high voltage electrode station", "the integrity engineer", "segments surveyed and readings out of range closed", None),
+        ("Gas distribution losses", "the distribution zone engineer", "the gap between gas bought and gas billed, by zone", "gas-distribution-loss-pakistan"),
+    ],
+    "Fuel distribution": [
+        ("Depot stock cover", "the terminal manager", "days of stock cover known at each shift, against the count by hand", "fuel-stock-cover-pakistan"),
+        ("Tank level integrity", "the terminal manager", "unexplained stock gaps per month", None),
+    ],
+    "Power": [
+        ("Power distribution losses", "the subdivision engineer", "the gap between energy sent into each feeder and energy billed", "power-distribution-loss-pakistan"),
+        ("Power plant cyber defense", "the named shift engineer", "instructions checked against the plant's own records before they run", "power-plant-cyber-defense-pakistan"),
+    ],
+    "Railway": [
+        ("Derailment prevention", "the divisional engineer", "weak points found and repaired before an inquiry, by section", "railway-derailments-pakistan"),
+    ],
+    "Port and shipping": [
+        ("Vessel turnaround in port", "the operations manager", "hours alongside per call", None),
+    ],
+}
+
+
+def trial_phases(op, officer, measure):
+    return [("Weeks 1 to 3", "One operation, modelled.",
+             f"{op}: the assets, the people, the rules and the decisions are written down as an ontology with Aineko, on the institution's own records, inside its walls. Week one records the baseline: {measure}."),
+            ("Weeks 4 to 8", "Agents draft, an officer approves.",
+             f"Agents draft each decision in {op[0].lower() + op[1:]}. {officer[0].upper() + officer[1:]} accepts, changes or rejects every draft, and every action is on the record."),
+            ("Weeks 9 to 13", "Measured against its own baseline.",
+             f"The institution measures {measure} against week one, with its own numbers. The sponsor decides what comes next on that record.")]
+
+
+def trial_builder(cta, goal):
+    """Move 19 (15 Dec 2026): a reader picks the kind of institution and one operation; the page writes the thirteen weeks and a prefilled request."""
+    data = {k: [{"op": o, "officer": a, "measure": m, "piece": ("/blog/" + p + "/") if p else "",
+                 "phases": trial_phases(o, a, m)} for o, a, m, p in v] for k, v in TRIAL_OPS.items()}
+    kinds = "".join(f'<option value="{e(k)}">{e(k)}</option>' for k in TRIAL_OPS)
+    form = ('<div class="builder" data-after><p><label for="tb-kind"><b>The institution</b></label><br><select id="tb-kind">' + kinds + '</select></p>'
+            '<p><label for="tb-op"><b>The operation</b></label><br><select id="tb-op"></select></p>'
+            '<div id="tb-out" aria-live="polite"></div>'
+            '<div class="cta"><a class="btn dark" id="tb-req" href="/contact/">Request this trial</a><a class="btn out" href="/trial-plan/">The general trial plan</a></div></div>')
+    noscript = "<noscript>" + "".join(
+        f'<h3>{e(k)}: {e(r["op"])}</h3><ol>' + "".join(f"<li><b>{e(w)}</b> {e(d)}</li>" for w, t, d in r["phases"]) + "</ol>"
+        f'<p><a href="/contact/?start={urllib.parse.quote(k + ": " + r["op"])}">Request this trial</a></p>'
+        for k, rows in data.items() for r in rows) + "</noscript>"
+    js = ("<script>(function(){var D=" + json.dumps(data) + ";var k=document.getElementById('tb-kind'),o=document.getElementById('tb-op'),out=document.getElementById('tb-out'),q=document.getElementById('tb-req');"
+          "function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}"
+          "function ops(){o.innerHTML='';D[k.value].forEach(function(r,i){var x=document.createElement('option');x.value=i;x.textContent=r.op;o.appendChild(x)});show()}"
+          "function show(){var r=D[k.value][+o.value||0];var h='<ol class=\"steps\">';r.phases.forEach(function(p){h+='<li><p class=\"mono\">'+esc(p[0])+'</p><h3>'+esc(p[1])+'</h3><p>'+esc(p[2])+'</p></li>'});h+='</ol>';"
+          "h+='<p class=\"mono\">Approving officer: '+esc(r.officer)+'. Week one baseline: '+esc(r.measure)+'.'+(r.piece?' <a href=\"'+r.piece+'\">Read the piece on this problem</a>':'')+'</p>';out.innerHTML=h;"
+          "q.href='/contact/?start='+encodeURIComponent(k.value+': '+r.op)}"
+          "k.addEventListener('change',ops);o.addEventListener('change',show);"
+          "q.addEventListener('click',function(){try{if(window.gtag)gtag('event','trial_builder_request',{institution:k.value,operation:D[k.value][+o.value||0].op})}catch(x){}});ops()})();</script>")
+    write("/trial-plan/build/", "Build Your Ninety Day AI Trial Plan | Pakistan Stack",
+          "Choose your kind of institution and one operation, and see the ninety day Pakistan Stack trial for it, with the approving officer and the week one baseline.",
+          ("", "\n\n".join([
+              hero("Build your trial plan", "Your institution, your operation, ninety days.",
+                   "Choose the kind of institution and one operation. The page writes out the thirteen weeks, the officer who approves, and the baseline you measure against.", cta=False),
+              sec("The builder", "Two choices, <em>one plan.</em>", "Every operation here is one the site already works through. The request arrives with your operation already named.", extra=form + noscript + js),
+              goal, cta])))
 
 
 BRAND_MD = ("## What is Pakistan Stack?\n\n"  # ep12 (13 Dec 2026): answer the brand question on the home page copy itself
