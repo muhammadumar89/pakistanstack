@@ -12,7 +12,7 @@ Every operation here is one the site already works through. The request arrives 
 
 The institution A national airline Gas transmission and distribution Fuel distribution Power Railway Port and shipping 
 
-The operation Request this trial The general trial plan 
+The operation Request this trial The general trial plan The cost of a waiting day 
 
 ### A national airline: Disruption recovery 
 

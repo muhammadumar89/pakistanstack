@@ -779,6 +779,46 @@ What happens next: the ninety day trial plan , week by week, or as a PDF to forw
 
 ---
 
+Source: https://pakistanstack.com/cost-of-waiting/
+
+The cost of a waiting day 
+
+# What waits in your operation costs you every day. 
+
+Ships off the port, aircraft on the ground, depots below cover, trains held. Enter your own two numbers and see what one day and thirty days of waiting cost your institution. §01 The calculator 
+
+## Your numbers, your cost. 
+
+Everything runs in your browser and nothing is sent. The figures are yours; the page claims no saving. When you ask for a trial, the request arrives with your operation and your daily figure already written. 
+
+What waits in your operation Ships waiting off port for a berth Aircraft on the ground waiting for engines or parts Fuel depots waiting on an uplift below their stock cover Trains held after a derailment 
+
+How many wait today 
+
+What one waiting day costs you, for each PKR USD Request a trial with this figure Build the trial plan 
+
+The calculator needs JavaScript. The public examples it uses: 
+
+- Ships waiting off port for a berth. About fifteen ships waited off Karachi Port for a dry cargo berth in early December 2026, most of them costing about $30,000 a day. Business Recorder . Read the piece . Request a trial 
+
+- Aircraft on the ground waiting for engines or parts. When the national airline was privatised, 15 aircraft were flying and 16 were grounded. Business Recorder . Read the piece . Request a trial 
+
+- Fuel depots waiting on an uplift below their stock cover. Diesel stocks at oil marketing companies fell below twenty days of cover. The Express Tribune . Read the piece . Request a trial 
+
+- Trains held after a derailment. The Shalimar Express left the track at Lahore station on 3 December 2026, its third derailment in 11 days. Dawn . Read the piece . Request a trial §02 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
 Source: https://pakistanstack.com/developers/
 
 Developers 
@@ -911,7 +951,7 @@ Each row links the two outlets that reported the facts and the post that shows h
 
 ## Every incident is a decision that can be made earlier. 
 
-When the records an institution already holds sit on one ontology, the warning shows before the next incident. A named officer approves every action, on the record. Request a trial for one of these problems The ninety day trial plan §03 The goal 
+When the records an institution already holds sit on one ontology, the warning shows before the next incident. A named officer approves every action, on the record. Request a trial for one of these problems The ninety day trial plan The cost of a waiting day §03 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 
@@ -1309,7 +1349,7 @@ Every operation here is one the site already works through. The request arrives 
 
 The institution A national airline Gas transmission and distribution Fuel distribution Power Railway Port and shipping 
 
-The operation Request this trial The general trial plan 
+The operation Request this trial The general trial plan The cost of a waiting day 
 
 ### A national airline: Disruption recovery 
 
@@ -3967,7 +4007,7 @@ SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company
 
 Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. → 
 
-Every incident in these posts, with its two sources, is in one table: the incident register (CSV and JSON). 
+Every incident in these posts, with its two sources, is in one table: the incident register (CSV and JSON). What one waiting day costs your own operation: the cost of a waiting day . 
 
 Start here 
 
@@ -4047,7 +4087,7 @@ This is one problem in one institution. Pakistan Stack exists to transform Pakis
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for airlines in Pakistan · The airline trial plan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for airlines in Pakistan · The airline trial plan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4159,7 +4199,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4217,7 +4257,7 @@ Every dig near a high pressure line checked before the ground opens. Supply to h
 
 Our ambitious goal is to save $2 billion in automated decision making. Every dig decided on the record before it starts is one step toward it. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4327,7 +4367,7 @@ This is one problem in one institution. Pakistan Stack exists to transform Pakis
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4407,7 +4447,7 @@ This is one problem in one institution. Pakistan Stack exists to transform Pakis
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for airlines in Pakistan · The airline trial plan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for airlines in Pakistan · The airline trial plan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4489,7 +4529,7 @@ This is one problem in one enterprise. Pakistan Stack exists to transform Pakist
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for airlines in Pakistan · The airline trial plan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for airlines in Pakistan · The airline trial plan · AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4547,7 +4587,7 @@ A twenty day rule met by a decision every shift, not discovered in a monthly rep
 
 Our ambitious goal is to save $2 billion in automated decision making. Every depot that decides its own cover on the record is one step toward it. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4643,7 +4683,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4701,7 +4741,7 @@ Hours alongside per call, measured against the port's own baseline. New berths u
 
 Our ambitious goal is to save $2 billion in automated decision making. Every ship berthed on a decision the yard can keep is one step toward it. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4805,7 +4845,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -4905,7 +4945,7 @@ This is one problem in one industry. Pakistan Stack exists to transform Pakistan
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -5009,7 +5049,7 @@ This is one problem in one kind of institution. Pakistan Stack exists to transfo
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -5119,7 +5159,7 @@ This is one problem in one kind of institution. Pakistan Stack exists to transfo
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -5237,7 +5277,7 @@ This is one problem in one institution. Pakistan Stack exists to transform Pakis
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 
@@ -5345,7 +5385,7 @@ This is one problem in one kind of plant. Pakistan Stack exists to transform Pak
 
 Our ambitious goal is to save $2 billion in automated decision making. Request a trial for this problem Read the reference design Open the ontology 
 
-More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The ninety day trial plan 
+More from Pakistan Stack: AI for government in Pakistan · AI for state owned enterprises in Pakistan · Sovereign AI for Pakistan · The incident register · The cost of a waiting day · The ninety day trial plan 
 
 Start here 
 

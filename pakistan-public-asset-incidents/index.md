@@ -16,7 +16,7 @@ Each row links the two outlets that reported the facts and the post that shows h
 
 ## Every incident is a decision that can be made earlier. 
 
-When the records an institution already holds sit on one ontology, the warning shows before the next incident. A named officer approves every action, on the record. Request a trial for one of these problems The ninety day trial plan §03 The goal 
+When the records an institution already holds sit on one ontology, the warning shows before the next incident. A named officer approves every action, on the record. Request a trial for one of these problems The ninety day trial plan The cost of a waiting day §03 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 

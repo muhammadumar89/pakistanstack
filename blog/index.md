@@ -66,7 +66,7 @@ SSGC lost 11.99 percent of the gas it bought in one quarter. An AI a gas company
 
 Pesco switched off 71 transformers in Lower Dir. An AI a distribution company owns finds the one connection losing power, so the village stays lit. → 
 
-Every incident in these posts, with its two sources, is in one table: the incident register (CSV and JSON). 
+Every incident in these posts, with its two sources, is in one table: the incident register (CSV and JSON). What one waiting day costs your own operation: the cost of a waiting day . 
 
 Start here 
 

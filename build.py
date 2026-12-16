@@ -777,6 +777,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
     trial_plan(cta, goal)
     trial_airline(cta, goal)
     trial_builder(cta, goal)
+    cost_of_waiting(cta, goal)
     sitemap(ps)
     llms()
 
@@ -874,7 +875,7 @@ def blog(cta):
     <p class="mono by">{e(nice_date(m["date"]))} · Muhammad Umar · Cofounder, Pakistan Stack</p>
 {md(m["body"])}
     <div class="cta">{links}</div>
-    <p class="mono more">More from Pakistan Stack: {'<a href="/aviation/">AI for airlines in Pakistan</a> · <a href="/trial-plan/airline/">The airline trial plan</a> · ' if ("airline" in m["institution"].lower() or "pia" in m["title"].lower()) else ''}<a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a> · <a href="/pakistan-public-asset-incidents/">The incident register</a> · <a href="/trial-plan/">The ninety day trial plan</a></p>
+    <p class="mono more">More from Pakistan Stack: {'<a href="/aviation/">AI for airlines in Pakistan</a> · <a href="/trial-plan/airline/">The airline trial plan</a> · ' if ("airline" in m["institution"].lower() or "pia" in m["title"].lower()) else ''}<a href="/ai-for-government/">AI for government in Pakistan</a> · <a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises in Pakistan</a> · <a href="/sovereign-ai/">Sovereign AI for Pakistan</a> · <a href="/pakistan-public-asset-incidents/">The incident register</a> · <a href="/cost-of-waiting/">The cost of a waiting day</a> · <a href="/trial-plan/">The ninety day trial plan</a></p>
   </article>
 </section>""", cta])
         write(f'/blog/{m["slug"]}/', f'{m.get("seo_title") or m["title"]} | Pakistan Stack', m["description"], ("", body), "blog", head=head)
@@ -885,7 +886,7 @@ def blog(cta):
         hero("Blog", "One problem at a time, solved in the open.",
              "Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own.", cta=False),
         post_cards(ps),
-        '<section class="wide"><p class="mono">Every incident in these posts, with its two sources, is in one table: <a href="/pakistan-public-asset-incidents/">the incident register</a> (CSV and JSON).</p></section>',
+        '<section class="wide"><p class="mono">Every incident in these posts, with its two sources, is in one table: <a href="/pakistan-public-asset-incidents/">the incident register</a> (CSV and JSON). What one waiting day costs your own operation: <a href="/cost-of-waiting/">the cost of a waiting day</a>.</p></section>',
         cta])
     write("/blog/", "Blog | AI for Pakistan's State Owned Enterprises | Pakistan Stack",
           "One public problem at a Pakistani institution in every post, and the AI design that solves it. "
@@ -935,7 +936,7 @@ def register(ps, cta, goal):
               sec("Why it matters", "Every incident is a decision <em>that can be made earlier.</em>",
                   "When the records an institution already holds sit on one ontology, the warning shows before the next incident. "
                   "A named officer approves every action, on the record.",
-                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("A problem from the incident register") + '">Request a trial for one of these problems</a><a class="btn out" href="/trial-plan/">The ninety day trial plan</a></div>'),
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("A problem from the incident register") + '">Request a trial for one of these problems</a><a class="btn out" href="/trial-plan/">The ninety day trial plan</a><a class="btn out" href="/cost-of-waiting/">The cost of a waiting day</a></div>'),
               goal, cta])), head=dataset)
 
 
@@ -1098,7 +1099,7 @@ def trial_builder(cta, goal):
     form = ('<div class="builder" data-after><p><label for="tb-kind"><b>The institution</b></label><br><select id="tb-kind">' + kinds + '</select></p>'
             '<p><label for="tb-op"><b>The operation</b></label><br><select id="tb-op"></select></p>'
             '<div id="tb-out" aria-live="polite"></div>'
-            '<div class="cta"><a class="btn dark" id="tb-req" href="/contact/">Request this trial</a><a class="btn out" href="/trial-plan/">The general trial plan</a></div></div>')
+            '<div class="cta"><a class="btn dark" id="tb-req" href="/contact/">Request this trial</a><a class="btn out" href="/trial-plan/">The general trial plan</a><a class="btn out" href="/cost-of-waiting/">The cost of a waiting day</a></div></div>')
     noscript = "<noscript>" + "".join(
         f'<h3>{e(k)}: {e(r["op"])}</h3><ol>' + "".join(f"<li><b>{e(w)}</b> {e(d)}</li>" for w, t, d in r["phases"]) + "</ol>"
         f'<p><a href="/contact/?start={urllib.parse.quote(k + ": " + r["op"])}">Request this trial</a></p>'
@@ -1224,6 +1225,49 @@ def llms():
     with open(os.path.join(HERE, "llms-full.txt"), "w") as f:
         f.write("\n".join(full) + "\n")
     print(f"llms: {len(order)} pages")
+
+
+WAITS = [  # move 22 (16 Dec 2026): what waits in an operation; only facts already published on the site. (kind, unit noun, public example, source label, source url, piece slug, trial start)
+    ("Ships waiting off port for a berth", "ships", "About fifteen ships waited off Karachi Port for a dry cargo berth in early December 2026, most of them costing about $30,000 a day.", "Business Recorder", "https://www.brecorder.com/news/40452668/congestion-at-ports-is-a-nightmare-haleem", "karachi-port-berth-waits-pakistan", "Port and shipping: Berth and yard planning"),
+    ("Aircraft on the ground waiting for engines or parts", "aircraft", "When the national airline was privatised, 15 aircraft were flying and 16 were grounded.", "Business Recorder", "https://www.brecorder.com/news/40447489", "aircraft-availability-pia-pakistan", "A national airline: Returning grounded aircraft to service"),
+    ("Fuel depots waiting on an uplift below their stock cover", "depots", "Diesel stocks at oil marketing companies fell below twenty days of cover.", "The Express Tribune", "https://tribune.com.pk/story/2628846/diesel-stocks-at-omcs-fall-below-20-day-cover", "fuel-stock-cover-pakistan", "Fuel distribution: Depot stock cover"),
+    ("Trains held after a derailment", "trains", "The Shalimar Express left the track at Lahore station on 3 December 2026, its third derailment in 11 days.", "Dawn", "https://www.dawn.com/news/2048865", "railway-derailments-pakistan", "Railway: Derailment prevention"),
+]
+
+
+def cost_of_waiting(cta, goal):
+    """Move 22 (16 Dec 2026): the reader's own count and daily cost of what waits, multiplied in the browser; nothing is sent until they ask."""
+    data = [{"kind": k, "unit": u, "example": x, "src": sl, "url": su, "piece": "/blog/" + p + "/", "start": st} for k, u, x, sl, su, p, st in WAITS]
+    kinds = "".join(f'<option value="{i}">{e(r["kind"])}</option>' for i, r in enumerate(data))
+    form = ('<div class="builder" data-after>'
+            '<p><label for="cw-kind"><b>What waits in your operation</b></label><br><select id="cw-kind">' + kinds + '</select></p>'
+            '<p><label for="cw-n"><b>How many wait today</b></label><br><input id="cw-n" type="number" min="0" step="1" inputmode="numeric" value="1"></p>'
+            '<p><label for="cw-c"><b>What one waiting day costs you, for each</b></label><br><input id="cw-c" type="number" min="0" step="1" inputmode="numeric" value="0"> '
+            '<select id="cw-cur" aria-label="Currency"><option>PKR</option><option>USD</option></select></p>'
+            '<div id="cw-out" aria-live="polite"></div>'
+            '<div class="cta"><a class="btn dark" id="cw-req" href="/contact/">Request a trial with this figure</a><a class="btn out" href="/trial-plan/build/">Build the trial plan</a></div></div>')
+    noscript = "<noscript><p>The calculator needs JavaScript. The public examples it uses:</p><ul>" + "".join(
+        f'<li><b>{e(r["kind"])}.</b> {e(r["example"])} <a href="{r["url"]}">{e(r["src"])}</a>. <a href="{r["piece"]}">Read the piece</a>. '
+        f'<a href="/contact/?start={urllib.parse.quote(r["start"])}">Request a trial</a></li>' for r in data) + "</ul></noscript>"
+    js = ("<script>(function(){var D=" + json.dumps(data) + ";var k=document.getElementById('cw-kind'),n=document.getElementById('cw-n'),c=document.getElementById('cw-c'),cur=document.getElementById('cw-cur'),out=document.getElementById('cw-out'),q=document.getElementById('cw-req');"
+          "function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}"
+          "function f(v){return Math.round(v).toLocaleString('en-US')}"
+          "function show(){var r=D[+k.value],a=Math.max(0,+n.value||0),b=Math.max(0,+c.value||0),day=a*b,u=cur.value;"
+          "var h='<p class=\"big\"><b>'+u+' '+f(day)+'</b> a day. <b>'+u+' '+f(day*30)+'</b> over thirty days.</p>'"
+          "+'<p class=\"mono\">'+f(a)+' '+esc(r.unit)+' waiting, at '+u+' '+f(b)+' a day each, in your own figures.</p>'"
+          "+'<p>The public record: '+esc(r.example)+' <a href=\"'+r.url+'\">'+esc(r.src)+'</a>. <a href=\"'+r.piece+'\">Read the piece on this problem</a>.</p>';out.innerHTML=h;"
+          "q.href='/contact/?start='+encodeURIComponent(r.start+'. '+f(a)+' '+r.unit+' waiting at '+u+' '+f(b)+' a day each')}"
+          "[k,n,c,cur].forEach(function(x){x.addEventListener('input',show);x.addEventListener('change',show)});"
+          "q.addEventListener('click',function(){try{if(window.gtag)gtag('event','waiting_cost_request',{kind:D[+k.value].kind,currency:cur.value})}catch(x){}});show()})();</script>")
+    write("/cost-of-waiting/", "Cost of a Waiting Day: AI for Pakistani Institutions | Pakistan Stack",
+          "Pick what waits in your operation, enter how many wait and what one day costs you, and see your daily and thirty day cost of waiting in your own figures.",
+          ("", "\n\n".join([
+              hero("The cost of a waiting day", "What waits in your operation costs you every day.",
+                   "Ships off the port, aircraft on the ground, depots below cover, trains held. Enter your own two numbers and see what one day and thirty days of waiting cost your institution.", cta=False),
+              sec("The calculator", "Your numbers, <em>your cost.</em>",
+                  "Everything runs in your browser and nothing is sent. The figures are yours; the page claims no saving. When you ask for a trial, the request arrives with your operation and your daily figure already written.",
+                  extra=form + noscript + js),
+              goal, cta])))
 
 
 def main():
