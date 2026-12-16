@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 15 December 2026 · Port and shipping (public reports) 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 16 December 2026 · City water and sewerage (public reports) 
+
+### Restart the pumps without bursting the lines: AI for water pumping at Karachi 
+
+A power breakdown at three Karachi pumping stations burst two main lines. An AI the water corporation holds drafts the safe restart; an engineer decides. → 15 December 2026 · Port and shipping (public reports) 
 
 ### Berth the ship the yard can take: AI for berth and yard planning at Karachi Port 
 

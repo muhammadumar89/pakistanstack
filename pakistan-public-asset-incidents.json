@@ -1,11 +1,21 @@
 {
  "name": "Public asset incidents in Pakistan, a dated register",
  "url": "https://pakistanstack.com/pakistan-public-asset-incidents/",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "source": "each row restates only what two published outlets reported, as linked in the row",
  "license": "CC BY 4.0",
  "publisher": "Pakistan Stack, a CodeNinja Atoms product",
  "incidents": [
+  {
+   "post_date": "2026-12-16",
+   "institution": "City water and sewerage (public reports)",
+   "what_happened": "A power breakdown at three Karachi pumping stations burst two main lines. An AI the water corporation holds drafts the safe restart; an engineer decides.",
+   "what_goes_wrong": "When power trips at the bulk pumping stations, pumps stop and restart without one view of the lines they feed, so a power fault can become a burst main and days of shortage",
+   "source_url": "https://tribune.com.pk/story/2644849/water-supply-to-city-yet-to-return-to-normal",
+   "corroboration_url": "https://citynews.com.pk/power-breakdown-at-dhabeji-gharo-and-pipri-pumping-stations-disrupts-karachis-water-supply/",
+   "design_url": "https://codeatoms.ai/water-utility-ontology-us/",
+   "post_url": "https://pakistanstack.com/blog/karachi-water-pumping-power-pakistan/"
+  },
   {
    "post_date": "2026-12-15",
    "institution": "Port and shipping (public reports)",
