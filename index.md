@@ -62,21 +62,33 @@ What the system learns stays with the institution and improves its own models. I
 
 ## Why we are building Pakistan Stack. 
 
-Muhammad Umar · Cofounder, Pakistan Stack §02 The platform 
+Muhammad Umar · Cofounder, Pakistan Stack 
 
-## One agent, one ontology, and everything built on it. 
+Hyper Anthologies · The platform Pakistan's institutions hold 
 
-Each part has its own page. Start with Aineko to watch an ontology being built. Each part serves one end: an institution that owns its AI. The coding agent 
+- 
 
-### Aineko → The ontology 
+### Hyper Pragma 
 
-### Hyper Ontology → Agents and memory 
+Run open weight models as governed agents, inside the institution, inside Pakistan /0.1 
 
-### Pragma and Engram → For your engineers 
+- 
 
-### Developers → The four layers 
+### Hyper Ontology 
 
-### The Stack → 
+Write the state owned enterprise down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep every decision inside Pakistan, and distill it into weights the institution owns /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Inspect the model the institution holds, and watch its concepts for drift /0.4 
 
 Start here 
 
