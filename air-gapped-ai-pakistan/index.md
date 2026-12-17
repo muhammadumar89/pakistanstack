@@ -36,7 +36,7 @@ Urea plants restarting after a gas cut, power distribution companies tracing los
 
 ### Power and Utilities → Ontology for 
 
-### Oil and Gas → From CodeNinja Atoms 
+### Oil and Gas → Reference 
 
 ### Air gapped AI, in depth → §03 Sovereign by design 
 

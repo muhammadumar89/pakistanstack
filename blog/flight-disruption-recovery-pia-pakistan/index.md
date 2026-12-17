@@ -75,7 +75,7 @@ That is what [sovereign AI for Pakistan](/sovereign-ai/) means on a foggy mornin
 
 ## The reference design
 
-CodeNinja Atoms has not yet published an airline design for Pakistan.
+An airline design for Pakistan is not yet published.
 The nearest open design is [Sovereign AI Reference Architectures for Passenger Rail Fleet Maintenance in Saudi Arabia](https://codeatoms.ai/passenger-rail-fleet-saudi-arabia/): one fleet ontology, agents that draft, named people who approve, open weights in country.
 
 The recovery system described here applies that pattern to an airline's rotations, crews and checks.

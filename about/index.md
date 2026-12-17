@@ -8,7 +8,7 @@ Our ambitious goal is to save $2 billion in automated decision making across Pak
 
 ## What is Pakistan Stack? 
 
-Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making. 
+Pakistan Stack is an AI platform that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making. 
 
 ### What does sovereign AI mean for Pakistan? 
 
@@ -16,7 +16,7 @@ It means Pakistan's institutions hold every part of the AI that decides for them
 
 ### Who is building Pakistan Stack? 
 
-Pakistan Stack is a CodeNinja Atoms product. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is pakistanstack.com. 
+Pakistan Stack is a fully owned subsidiary of CodeNinja. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is pakistanstack.com. 
 
 ### How does Pakistan Stack use AI in state owned enterprises? 
 
@@ -56,7 +56,7 @@ Leads the engineering behind the Hyper platform and its sovereign deployments.
 
 Leads product across the Hyper platform. 
 
-Pakistan Stack is a CodeNinja Atoms product. 
+Pakistan Stack is a fully owned subsidiary of CodeNinja. 
 
 Start here 
 

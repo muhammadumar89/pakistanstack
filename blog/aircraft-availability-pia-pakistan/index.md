@@ -69,7 +69,7 @@ That is what [sovereign AI for Pakistan](/sovereign-ai/) means in practice.
 
 ## The reference design
 
-CodeNinja Atoms has not yet published an airline design for Pakistan.
+An airline design for Pakistan is not yet published.
 The nearest open design is the [Industrial AI Reference Architecture for an Engine MRO Shop Floor](https://codeatoms.ai/engine-mro-shop-us/): engines, tasks, parts and approvals as one governed model.
 
 The availability system described here applies that pattern to an airline's grounded aircraft.

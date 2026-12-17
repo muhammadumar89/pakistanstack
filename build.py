@@ -51,7 +51,7 @@ def cap(s):
 
 
 NAV = [("aineko", "Aineko"), ("hyper-ontology", "Hyper Ontology"), ("agents", "Agents"), None,
-       ("developers", "Developers"), ("stack", "The Stack"), ("blog", "Blog"), ("about", "About")]
+       ("developers", "Developers"), ("stack", "The Stack"), ("deploy", "Deploy"), ("blog", "Blog"), ("about", "About")]
 
 
 def nav(active=""):
@@ -67,7 +67,7 @@ def nav(active=""):
             on = ' class="on" aria-current="page"' if it[0] == active else ""
             links += f'    <a href="/{it[0]}/"{on}>{it[1]}</a>\n'
     return f'''<header class="nav" id="nav">
-  <a class="logo" href="/" aria-label="Pakistan Stack">{MARK}<span>PAKISTAN <b>Stack</b></span></a>
+  <a class="logo" href="/" aria-label="Pakistan Stack">{MARK}<span>PAKISTAN <b>Stack</b></span><small>(a project of CodeNinja)</small></a>
   <nav class="links" id="links">
 {links}    <a class="m-only" href="/contact/">Talk to us</a>
   </nav>
@@ -86,10 +86,10 @@ def footer(active=""):
     </div>
     <div><p class="mono">Platform</p><a href="/aineko/">Aineko</a><a href="/hyper-ontology/">Hyper Ontology</a><a href="/agents/#pragma">Hyper Pragma</a><a href="/agents/#engram">Hyper Engram</a><a href="/developers/">Developers</a><a href="/stack/#sovereign">Sovereign by design</a></div>
     <div><p class="mono">Ontology for</p>{inds}</div>
-    <div><p class="mono">The Stack</p><a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a><a href="/ai-for-government/">AI for government</a><a href="/sovereign-ai/">Sovereign AI in Pakistan</a><a href="/aviation/">AI for airlines</a><a href="/air-gapped-ai-pakistan/">Air gapped AI</a><a href="/#idea">The idea</a><a href="/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
-    <div><p class="mono">Company</p><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a><a href="{SITE}">CodeNinja Atoms</a></div>
+    <div><p class="mono">The Stack</p><a href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a><a href="/ai-for-government/">AI for government</a><a href="/sovereign-ai/">Sovereign AI in Pakistan</a><a href="/aviation/">AI for airlines</a><a href="/air-gapped-ai-pakistan/">Air gapped AI</a><a href="/thesis/#idea">The idea</a><a href="/thesis/#pov">Point of view</a><a href="/stack/">The four layers</a></div>
+    <div><p class="mono">Company</p><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></div>
   </div>
-  <p class="mono legal">Pakistan Stack is a CodeNinja Atoms product</p>
+  <p class="mono legal">© 2026 Pakistan Stack</p>
 </footer>'''
 
 
@@ -296,9 +296,9 @@ GA = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}">
       f"gtag('js',new Date());gtag('config','{GA_ID}')</script>\n")
 ORG = {"@type": "Organization", "@id": "https://pakistanstack.com/#org", "name": "Pakistan Stack",
        "url": "https://pakistanstack.com/", "logo": "https://pakistanstack.com/brand/logo.png",
-       "description": "Pakistan Stack (pakistanstack.com) is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions with AI. It is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan.",
+       "description": "Pakistan Stack (pakistanstack.com) is an AI platform that transforms Pakistan's state owned enterprises and government institutions with AI. It is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan.",
        "sameAs": ["https://www.linkedin.com/showcase/pakistanstack", "https://codeatoms.ai"],
-       "parentOrganization": {"@type": "Organization", "name": "CodeNinja Atoms", "url": "https://codeatoms.ai"}}
+       "parentOrganization": {"@type": "Organization", "name": "CodeNinja"}}
 
 
 def ld(obj):
@@ -308,7 +308,7 @@ def ld(obj):
 # Plain answers to the questions people and AI engines ask about the name (5 Dec 2026). State what we are.
 FAQ = [
     ("What is Pakistan Stack?",
-     "Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. "
+     "Pakistan Stack is an AI platform that transforms Pakistan's state owned enterprises and government institutions. "
      "It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. "
      "By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. "
      "Our ambitious goal is to save $2 billion in automated decision making."),
@@ -317,7 +317,7 @@ FAQ = [
      "The system is built so that records stay in Pakistan, under Pakistani law. Agents act on an ontology and rules the institution wrote, and a named officer approves each consequential action. "
      "What the system learns improves the institution's own models. It is built with the institution's own engineers, and there is no license to renew."),
     ("Who is building Pakistan Stack?",
-     "Pakistan Stack is a CodeNinja Atoms product. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. "
+     "Pakistan Stack is a fully owned subsidiary of CodeNinja. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. "
      "Its home is pakistanstack.com."),
     ("How does Pakistan Stack use AI in state owned enterprises?",
      "It builds one governed model of the enterprise: every asset, account, contract and approval. Agents on that model draft routine decisions, "
@@ -340,7 +340,7 @@ FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
 
 
 # Plain answers on the page that owns the country's sovereign AI term (6 Dec 2026). Additions only; nothing above is rewritten.
-SOV_QA = [('What is sovereign AI in Pakistan?', 'Sovereign AI in Pakistan is AI that a Pakistani institution owns end to end. The models are open weight models hosted on hardware inside the country, the data stays inside the institution, and what the system learns stays with it.'), ('Why does Pakistan need sovereign AI?', "State owned enterprises and government institutions hold records about citizens, networks and public money. With sovereign AI those records stay inside Pakistan, the institution depends on no foreign model service, and every decision is on the institution's own record."), ('How does an institution in Pakistan build sovereign AI?', "It starts with one operation and one team. Aineko, our coding agent, builds the ontology of that operation with the institution's own engineers. Agents run on it with a named officer approving each action, and the whole system runs on open weight models inside the institution's walls."), ("Who builds sovereign AI for Pakistan's institutions?", "Pakistan Stack, built by CodeNinja Atoms, brings sovereign AI to Pakistan's state owned enterprises and government institutions. Our ambitious goal is to save $2 billion in automated decision making.")]
+SOV_QA = [('What is sovereign AI in Pakistan?', 'Sovereign AI in Pakistan is AI that a Pakistani institution owns end to end. The models are open weight models hosted on hardware inside the country, the data stays inside the institution, and what the system learns stays with it.'), ('Why does Pakistan need sovereign AI?', "State owned enterprises and government institutions hold records about citizens, networks and public money. With sovereign AI those records stay inside Pakistan, the institution depends on no foreign model service, and every decision is on the institution's own record."), ('How does an institution in Pakistan build sovereign AI?', "It starts with one operation and one team. Aineko, our coding agent, builds the ontology of that operation with the institution's own engineers. Agents run on it with a named officer approving each action, and the whole system runs on open weight models inside the institution's walls."), ("Who builds sovereign AI for Pakistan's institutions?", "Pakistan Stack brings sovereign AI to Pakistan's state owned enterprises and government institutions. Our ambitious goal is to save $2 billion in automated decision making.")]
 
 
 def sov_qa():
@@ -499,7 +499,7 @@ def write(path, title, desc, body, active="", cls="sub", graph=False, head=""):
 def site():
     B = blocks()
     cta = B["CTA FILM"]
-    announce = ('<a class="announce" href="/#industries">Eleven open reference designs for Pakistani industry. '
+    announce = ('<a class="announce" href="/industries/">Eleven open reference designs for Pakistani industry. '
                 '<u>Explore the ontologies</u> <span>→</span></a>\n')
     products = sec("The platform", "One agent, one ontology, <em>and everything built on it.</em>",
                    "Each part has its own page. Start with Aineko to watch an ontology being built. Each part serves one end: an institution that owns its AI.") + cards([
@@ -523,9 +523,25 @@ def site():
                   "Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/blog/">Read the blog</a></div>', sid="blog")
               + post_cards(newest)) if newest else ""
-    home = "\n\n".join([B["HERO"], marquee(), B["SOVEREIGNTY"], founder, latest, B["AINEKO"], B["STATEMENT"], B["FOUNDATION"], products,
-                        B["PUBLIC SECTOR"], B["POINT OF VIEW"], B["BUILD NOT BUY"], marquee(True),
-                        B["INDUSTRIES"], cta])
+
+    def ptile(href, kick, title, img=""):
+        st = f' style="background-image:url({img})"' if img else ""
+        return f'<a class="pt" href="{href}"{st}><p class="mono">{kick}</p><h3>{title}</h3><span class="go mono">Open →</span></a>'
+    platform = ('<section class="ptiles" id="platform"><div class="pt-h"><h2>The platform</h2><a class="mono" href="/deploy/">Every model we deploy →</a></div><div class="pt-row">'
+                + ptile("/deploy/", "Deploy", "Open weight models, deployed inside your walls", "/assets/home-tile.jpg")
+                + ptile("/deploy/amazon-ergo/", "Frontier model", "Amazon Ergo, on hardware you hold", "/assets/home.jpg")
+                + ptile("/deploy/ternary-bonsai-2-5-27b/", "Local AI", "A 27B model in 5.93 GB, on one machine")
+                + ptile("/sovereign-ai/", "Sovereign AI", "Sovereign AI in Pakistan")
+                + ptile("/hyper-ontology/", "Hyper Ontology", "The institution, written down as code")
+                + ptile("/industries/", "Industries", "Reference designs for Pakistani industry")
+                + "</div></section>")
+    def moved(h):  # 17 Dec 2026: sections moved off the home page keep working links
+        return h.replace('href="#aineko"', 'href="/aineko/"').replace('href="#industries"', 'href="/industries/"').replace('href="#idea"', 'href="/thesis/#idea"').replace('href="#pov"', 'href="/thesis/#pov"')
+    home = moved("\n\n".join([B["HERO"], platform, B["SOVEREIGNTY"], founder, products, cta]))
+    write("/industries/", "Industries: AI Reference Designs for Pakistan | Pakistan Stack", "Open reference designs for Pakistani industry and the public sector: each one an ontology, agents and a named approver, on models the institution holds.",
+          ("", "\n\n".join([hero("Industries", "Reference designs for Pakistani industry.", "Each design starts from one public problem and shows the ontology, the agents and the named approver that solve it.", cta=False), B["PUBLIC SECTOR"], B["INDUSTRIES"], cta])))
+    write("/thesis/", "The Idea Behind Pakistan Stack | Pakistan Stack", "Why Pakistan's institutions should own the AI that runs them: the idea, the foundation, the point of view and the case for building over buying.",
+          ("", "\n\n".join([hero("The idea", "Own the AI that runs you.", "The idea behind Pakistan Stack, the foundation it stands on, and the case for building over buying.", cta=False), B["STATEMENT"], B["FOUNDATION"], B["POINT OF VIEW"], B["BUILD NOT BUY"], cta])))
     write("/", "Pakistan Stack | Transforming State Owned Enterprises with AI",
           "Pakistan Stack transforms Pakistan's state owned enterprises and government with AI. "
           "Our ambitious goal is to save $2 billion in automated decision making.", (announce, home), cls="", graph=True)
@@ -584,7 +600,7 @@ def site():
                   ("/aineko/", "Built by", "Aineko"), ("/developers/", "Built with", "Your engineers")]), cta])), "stack")
 
     write("/about/", "About Pakistan Stack | AI for Pakistan's Institutions",
-          "About Pakistan Stack, built by CodeNinja Atoms to transform Pakistan's state owned enterprises and government institutions with AI, inside Pakistan.",
+          "About Pakistan Stack, built to transform Pakistan's state owned enterprises and government institutions with AI, inside Pakistan.",
           ("", "\n\n".join([
               hero("About", "Transforming Pakistan with AI.",
                    "Our ambitious goal is to save $2 billion in automated decision making across Pakistan's state owned enterprises and government institutions.", cta=False),
@@ -777,7 +793,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                      ("/ontology/steel-and-fertilizer/", "Ontology for", "Steel and Fertilizer"),
                      ("/ontology/power-and-utilities/", "Ontology for", "Power and Utilities"),
                      ("/ontology/oil-and-gas/", "Ontology for", "Oil and Gas"),
-                     ("https://codeatoms.ai/air-gapped-ai/", "From CodeNinja Atoms", "Air gapped AI, in depth")]),
+                     ("https://codeatoms.ai/air-gapped-ai/", "Reference", "Air gapped AI, in depth")]),
               sec("Sovereign by design", "Air gapped is <em>sovereignty you can test.</em>",
                   "The models, the records and what the system learns stay with the institution, inside Pakistan.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("Air gapped AI for a plant") + '">Request a trial for a plant</a><a class="btn out" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>'),
@@ -790,6 +806,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
     trial_builder(cta, goal)
     cost_of_waiting(cta, goal)
     tender_clauses(cta, goal)
+    deploy_pages(cta, goal)
     sitemap(ps)
     llms()
 
@@ -919,7 +936,7 @@ def register(ps, cta, goal):
     with open(os.path.join(HERE, "pakistan-public-asset-incidents.json"), "w") as fh:
         json.dump({"name": "Public asset incidents in Pakistan, a dated register", "url": ORIGIN + "/pakistan-public-asset-incidents/",
                    "as_of": newest, "source": "each row restates only what two published outlets reported, as linked in the row",
-                   "license": "CC BY 4.0", "publisher": "Pakistan Stack, a CodeNinja Atoms product", "incidents": recs}, fh, indent=1, ensure_ascii=False)
+                   "license": "CC BY 4.0", "publisher": "Pakistan Stack", "incidents": recs}, fh, indent=1, ensure_ascii=False)
     host = lambda u: urllib.parse.urlparse(u).netloc.replace("www.", "")
     rows = "".join(f'<tr><td class="mono">{e(nice_date(m["date"]))}</td><td>{e(m["institution"])}</td><td>{e(m["description"])}</td>'
                    f'<td><a href="{e(m["source_url"])}">{e(host(m["source_url"]))}</a><br><a href="{e(m["corroboration_url"])}">{e(host(m["corroboration_url"]))}</a></td>'
@@ -1134,7 +1151,7 @@ def trial_builder(cta, goal):
 
 
 BRAND_MD = ("## What is Pakistan Stack?\n\n"  # ep12 (13 Dec 2026): answer the brand question on the home page copy itself
-            "Pakistan Stack (pakistanstack.com) is an AI platform built by CodeNinja Atoms to transform the state owned enterprises "
+            "Pakistan Stack (pakistanstack.com) is an AI platform built to transform the state owned enterprises "
             "and government institutions of Pakistan with AI. Each institution holds its own models, data, decisions and learning, inside Pakistan. "
             "Our ambitious goal is to save $2 billion in automated decision making.\n\n")
 
@@ -1215,7 +1232,7 @@ def llms():
     lines = ["# Pakistan Stack", "",
              "> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. "
              "The system is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan. "
-             "Our ambitious goal is to save $2 billion in automated decision making. Pakistan Stack is a CodeNinja Atoms product.",
+             "Our ambitious goal is to save $2 billion in automated decision making.",
              ""]
     for q, a in FAQ:
         lines += [f"## {q}", "", a, ""]
@@ -1309,7 +1326,7 @@ def tender_clauses(cta, goal):
     js = ("<script>(function(){var T=" + json.dumps(txt) + ";var b=document.getElementById('tc-copy'),m=document.getElementById('tc-msg');"
           "b.addEventListener('click',function(){var done=function(){m.textContent='All eight clauses copied. Paste them into your request for proposal.';try{if(window.gtag)gtag('event','tender_clauses_copied',{})}catch(x){}};"
           "if(navigator.clipboard){navigator.clipboard.writeText(T).then(done,function(){m.textContent='Copy blocked by the browser. Use the plain text download.'})}else{m.textContent='Use the plain text download.'}})})();</script>")
-    write("/ai-tender-clauses/", "AI Tender Clauses for State Owned Enterprises in Pakistan | Pakistan Stack",
+    write("/ai-tender-clauses/", "AI Tender Clauses for State Owned Enterprises | Pakistan Stack",
           "Eight clauses a procurement officer can paste into an AI request for proposal in Pakistan, each with the one line a bidder must answer.",
           ("", "\n\n".join([
               hero("AI tender clauses", "Eight clauses for your AI request for proposal.",
@@ -1321,6 +1338,108 @@ def tender_clauses(cta, goal):
                   "A ninety day trial on one operation shows what each clause looks like in practice, measured against your own baseline.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/trial-plan/">The ninety day trial plan</a><a class="btn out" href="/cost-of-waiting/">The cost of a waiting day</a><a class="btn out" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>', cls="tint"),
               goal, cta])))
+
+
+# ------------------------------------------------------------------ goal two (Umar, 17 Dec 2026): the deployment platform. One dict per model; every fact read on the maker's page and linked.
+DEPLOY_DAY = "17 December 2026"
+DEPLOY_SITE = {'stack': 'Pakistan Stack', 'who': 'institution', 'place': 'Pakistan', 'approver': 'officer of the institution', 'hub_title': 'Deploy Open Weight Models in Pakistan | Pakistan Stack', 'hub_desc': 'Pakistan Stack deploys open weight models on hardware a Pakistani institution holds: the model, where it runs, the stack above it and what it costs.', 'h1': "We deploy open weight models inside Pakistan's institutions.", 'lead': 'Pakistan Stack deploys frontier and local open weight models on hardware a state owned enterprise or government institution holds inside Pakistan, with the ontology, the agents, the memory and the inspection above them. The origin of every model is stated.', 'rule': 'American models come first, and others are listed where they fit. Each page states where the model and its base model come from, so the institution chooses with the facts in front of it.', 'page_tail': 'in Pakistan', 'req': 'Request this deployment'}
+DEPLOY = [
+    {'slug': 'amazon-ergo', 'name': 'Amazon Ergo', 'maker': 'Amazon Frontier Model Research', 'origin': 'United States', 'tier': 'Frontier', 'released': '1 December 2026', 'what': 'Amazon Ergo is a frontier open weight model for software engineering and agentic work, released by Amazon Frontier Model Research on 1 December 2026.', 'size': '1.1 trillion parameters in total, 55 billion active for each token, and a context window of 1 million tokens.', 'licence': "Amazon Ergo Open Weights License. It is free of charge to run, fine tune, modify, redistribute and build into commercial products, under the maker's acceptable use policy.", 'hardware': 'The MXFP4 checkpoint is a 626 GB download, so Ergo runs on a server node with several data centre GPUs. The maker supports SGLang and vLLM on your own hardware.', 'hw_short': 'A server node with several data centre GPUs', 'src': 'https://huggingface.co/Amazon-FMR/Ergo', 'src_label': "Amazon's model card", 'cost': [("The weights are free of charge under the maker's licence.", 'https://huggingface.co/Amazon-FMR/Ergo', 'The licence'), ("The maker's own hosted price is $1 for a million input tokens and $3 for a million output tokens. On your own hardware you pay for servers and power in place of tokens.", 'https://www.aboutamazon.com/amazon-ergo', "Amazon's announcement")], 'local': 'Ergo is a data centre model. For a laptop, a desktop or a small site server, a small model from the local track runs beside it on the same ontology.', 'kindi': ''},
+    {'slug': 'glm-5-3', 'name': 'GLM 5.3', 'maker': 'Z.AI', 'origin': 'China', 'tier': 'Frontier', 'released': '2026', 'what': 'GLM 5.3 is the flagship open weight model from Z.AI, a lab in China, built for complex software engineering and long agentic tasks.', 'size': '753 billion parameters in total, about 40 billion active for each token, and a context window of 1 million tokens.', 'licence': "A custom licence published in the maker's repository. Read it in the repository you download.", 'hardware': 'A model of this size runs on a server node with several data centre GPUs. The maker lists SGLang, vLLM and Transformers for serving it on your own hardware.', 'hw_short': 'A server node with several data centre GPUs', 'src': 'https://huggingface.co/zai-org/GLM-5.3', 'src_label': "The maker's model card", 'cost': [("The weights are free to download under the maker's licence.", 'https://huggingface.co/zai-org/GLM-5.3', 'The weights')], 'local': 'GLM 5.3 is a data centre model. For a laptop, a desktop or a small site server, a small model from the local track runs beside it on the same ontology.', 'kindi': ''},
+    {'slug': 'ternary-bonsai-2-5-27b', 'name': 'Ternary Bonsai 2.5 27B', 'maker': 'PrismML', 'origin': 'United States, from a base model made in China', 'tier': 'Local', 'released': '24 November 2026', 'what': 'Ternary Bonsai 2.5 27B is a small open weight model from PrismML, a United States company, released on 24 November 2026 and built for agents on everyday hardware. It is derived from the Qwen3.8 27B base model, which comes from China.', 'size': '27.36 billion parameters stored as ternary weights in 5.93 GB, with a context window of 262,144 tokens. It takes text and images and writes text.', 'licence': 'Apache 2.0.', 'hardware': 'The maker says it runs on NVIDIA and Intel GPUs through llama.cpp and on Apple devices through MLX. A laptop or a single GPU is enough.', 'hw_short': 'A laptop or a single GPU', 'src': 'https://docs.prismml.com/models/bonsai-2-5-27b', 'src_label': "The maker's documentation", 'cost': [('The weights are free of charge under Apache 2.0.', 'https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF', 'The weights')], 'local': 'Bonsai is the local track: a laptop or one GPU, no cloud, no network path out.', 'kindi': 'Kindi runs the Bonsai family on graphics cards from a 1 GB Quadro K420 to current RTX cards, its documentation says.'},
+]
+KINDI = ("Kindi is an inference engine by Amir Husain for running open models on low cost graphics cards and on the CPU, with no data sent to the cloud. "
+         "Its own page says it is free for personal and non commercial use under AGPL 3.0, and that a company needs a commercial licence, from $50 a year for each system.")
+KINDI_URL = "https://amirhusain.com/software/kindi/"
+
+
+def deploy_pages(cta, goal):
+    """Goal two: /deploy/ hub, one page per model in a fixed format, and the release record."""
+    S = DEPLOY_SITE
+    who, place = S["who"], S["place"]
+    envs = ('<div class="faq" data-after><h3>On premises</h3><p>In your own server room, on servers you own.</p>'
+            '<h3>Air gapped</h3><p>No network path out. Updates are carried in and checked by you.</p>'
+            f'<h3>In country data centre</h3><p>A hall in {e(place)}, under a contract in your own name.</p></div>')
+
+    def layers(n):
+        return ('<div class="faq" data-after>'
+                f'<h3>Hyper Ontology for {e(n)}</h3><p>Before {e(n)} reads a single record, Hyper Ontology gives it the meaning of your operation: every object, field and link, and the actions that are legal right now under the rules you set.</p>'
+                f'<h3>Hyper Pragma on {e(n)}</h3><p>Hyper Pragma runs {e(n)} as the reasoning model behind governed agents, inside your boundary, on weights you hold. The model is a component: when a better one ships it goes in underneath, and your context, memory and configuration stay.</p>'
+                f'<h3>Hyper Engram with {e(n)}</h3><p>Hyper Engram keeps every decision and correction made while {e(n)} works, as memory that stays inside your boundary. When there is enough of it, that judgment is distilled into weights you own.</p>'
+                f'<h3>Hyper Noesis and {e(n)}</h3><p>Because you hold the weights, Hyper Noesis can open them. It surfaces the concepts the model judges with and watches them for drift.</p></div>'
+                '<div class="cta" data-after><a class="btn out" href="/hyper-ontology/">Hyper Ontology</a><a class="btn out" href="/agents/">Agents and memory</a><a class="btn out" href="/stack/">The whole stack</a></div>')
+
+    def steps(n):
+        rows = [("Weeks 1 to 2", "Simulate", "We model one operation in Hyper Praxis and agree the measure with you before anything is installed."),
+                ("Weeks 2 to 4", "Install", f"We load {n} on hardware you hold and prove that no call leaves your boundary."),
+                ("Weeks 3 to 6", "Write the ontology", "Our engineers sit with yours and write the operation down in Hyper Ontology."),
+                ("Weeks 6 to 12", "Run the agents", f"Hyper Pragma agents draft on {n}. A named {S['approver']} approves every action that matters."),
+                ("Day 90", "Measure and hand over", "The operation is measured against its own baseline, and you hold everything that was built.")]
+        return '<ol class="steps" data-after>' + "".join(f'<li><p class="mono">{e(w)}</p><h3>{e(t)}</h3><p>{e(d)}</p></li>' for w, t, d in rows) + "</ol>"
+
+    for m in DEPLOY:
+        n = m["name"]
+        start = urllib.parse.quote("Deploy: " + n)
+        facts = ('<div class="faq" data-after>'
+                 f'<h3>Maker and origin</h3><p>{e(m["maker"])}. Origin: {e(m["origin"])}.</p>'
+                 f'<h3>Size</h3><p>{e(m["size"])}</p>'
+                 f'<h3>Licence</h3><p>{e(m["licence"])}</p>'
+                 f'<p class="mono">Read on {DEPLOY_DAY}: <a href="{e(m["src"])}">{e(m["src_label"])}</a></p></div>')
+        cost = ('<div class="faq" data-after>' + "".join(f'<p>{e(t)} <a href="{e(u)}">{e(l)}</a></p>' for t, u, l in m["cost"])
+                + '<p>Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time.</p></div>')
+        local = f'<div class="faq" data-after><p>{e(m["local"])}</p>' + (f'<h3>Kindi</h3><p>{e(m["kindi"])} {e(KINDI)} <a href="{KINDI_URL}">Kindi</a></p>' if m["kindi"] else "") + "</div>"
+        holds = ('<div class="faq" data-after>' + "".join(f"<p>{e(x)}.</p>" for x in [
+            f"The weights of {n}, on your own hardware", "The ontology of the operation, as code in your own repository",
+            "The agents, their rules and the record of every action", "The memory, and any weights distilled from it",
+            "The means to inspect and correct what the model has learned"]) + "</div>"
+            f'<div class="cta" data-after><a class="btn dark" href="/contact/?start={start}" onclick="try{{if(window.gtag)gtag(\'event\',\'deploy_request\',{{model:\'{m["slug"]}\'}})}}catch(x){{}}">{e(S["req"])}</a><a class="btn out" href="/deploy/">Every model we deploy</a></div>')
+        write(f'/deploy/{m["slug"]}/', f'Deploy {n} {S["page_tail"]} | {S["stack"]}',
+              f'How {S["stack"]} deploys {n} on hardware you hold in {place}: the hardware, the environments, the stack above it, the steps and the cost.'[:158],
+              ("", "\n\n".join([
+                  hero(f'Deploy · {m["tier"]} model', f"{n}, deployed inside your walls.", m["what"], cta=False),
+                  sec("The model", f"What {e(n)} is, <em>from its maker.</em>", "Every fact below is read from the maker's own page and linked.", extra=facts),
+                  sec("Hardware", "What it <em>runs on.</em>", e(m["hardware"]), cls="tint"),
+                  sec("Environments", "Where we <em>deploy it.</em>", f"Three environments, all of them yours. The {e(who)} chooses, and the weights never leave it.", extra=envs),
+                  sec("The deployment design", f"The stack above <em>{e(n)}.</em>", f"A model alone runs nothing. This is how the four layers of Hyper Anthologies sit on {e(n)} inside your {e(who)}.", extra=layers(n), cls="tint"),
+                  sec("Steps and timeline", "Ninety days, <em>one operation.</em>", "We deploy as a managed engagement. Our engineers work inside your environment with yours.", extra=steps(n)),
+                  sec("Indicative cost", "What you pay for, <em>in public figures.</em>", "Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers.", extra=cost, cls="tint"),
+                  sec("Run it locally", "The same stack, <em>on one machine.</em>", "Local AI runs with no cloud and no network path out.", extra=local),
+                  sec("What you hold", "On the last day, <em>it is all yours.</em>", f"Nothing built from your operation belongs to a vendor.", extra=holds, cls="tint"),
+                  goal, cta])), active="deploy")
+
+    rows = "".join(f'<tr><td><b><a href="/deploy/{m["slug"]}/">{e(m["name"])}</a></b></td><td>{e(m["maker"])}</td><td>{e(m["origin"])}</td><td>{e(m["tier"])}</td><td>{e(m["hw_short"])}</td><td class="mono">{e(m["released"])}</td></tr>' for m in DEPLOY)
+    table = ('<section class="wide"><div class="reg" data-after><table><thead><tr><th>Model</th><th>Maker</th><th>Origin</th><th>Track</th><th>Runs on</th><th>Released</th></tr></thead><tbody>'
+             + rows + f'</tbody></table><p class="mono">{e(S["rule"])} Facts read on {DEPLOY_DAY}. <a href="/deploy/releases/">The release record</a></p></div></section>')
+    stack4 = ('<div class="faq" data-after><h3>Hyper Ontology</h3><p>The foundation: what your operation means and which actions are legal right now.</p>'
+              '<h3>Hyper Pragma</h3><p>The agents: governed action on weights you hold, with the model as a component you can swap.</p>'
+              '<h3>Hyper Engram</h3><p>The memory: decisions kept inside your boundary and distilled into weights you own.</p>'
+              '<h3>Hyper Noesis</h3><p>The inspection: the concepts your model judges with, opened and watched for drift.</p>'
+              '<h3>Hyper Praxis</h3><p>The simulation: the operation is modelled and measured before anything is installed.</p></div>'
+              '<div class="cta" data-after><a class="btn out" href="/hyper-ontology/">Hyper Ontology</a><a class="btn out" href="/agents/">Agents and memory</a><a class="btn out" href="/stack/">The whole stack</a></div>')
+    localsec = f'<div class="faq" data-after><h3>Small models</h3><p>The local track above runs on a laptop, a desktop or one GPU.</p><h3>Kindi</h3><p>{e(KINDI)} <a href="{KINDI_URL}">Kindi</a></p></div>'
+    items = ld({"@context": "https://schema.org", "@type": "ItemList", "name": f"Open weight models deployed by {S['stack']}",
+                "itemListElement": [{"@type": "ListItem", "position": i, "name": m["name"], "url": f'{ORIGIN}/deploy/{m["slug"]}/'} for i, m in enumerate(DEPLOY, 1)]})
+    write("/deploy/", S["hub_title"], S["hub_desc"],
+          ("", "\n\n".join([
+              hero("Deploy", S["h1"], S["lead"], cta=False),
+              sec("Models we deploy", "Pick the model. <em>We deploy it where you are.</em>", "Each model has its own page: the hardware, the environments, the stack above it, the steps and the cost."),
+              table,
+              sec("The stack above the model", "Swap the model. <em>Keep the context.</em>", "Hyper Anthologies is a sovereign stack. The model is the part that changes; the meaning, the memory and the record stay with you.", extra=stack4, cls="tint"),
+              sec("Where it runs", "Three environments, <em>all of them yours.</em>", "", extra=envs),
+              sec("Local AI", "Frontier models in the hall. <em>Small models on one machine.</em>", "Not every decision needs a data centre. A small open weight model on local hardware reads the same ontology.", extra=localsec, cls="tint"),
+              sec("How we work", "A managed deployment, <em>inside your environment.</em>", "Our engineers work beside yours for ninety days on one operation. At the end you hold the weights, the ontology, the agents, the memory and the means to inspect them.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("Deploy: help us choose a model") + '">Request a deployment</a><a class="btn out" href="/deploy/releases/">The release record</a></div>'),
+              goal, cta])), active="deploy", head=items)
+
+    rrows = "".join(f'<tr><td class="mono">{DEPLOY_DAY}</td><td><b><a href="/deploy/{m["slug"]}/">{e(m["name"])}</a></b></td><td>{e(m["maker"])}</td><td class="mono">{e(m["released"])}</td><td><a href="{e(m["src"])}">{e(m["src_label"])}</a></td></tr>' for m in DEPLOY)
+    write("/deploy/releases/", f'Model Release Record | {S["stack"]}',
+          f'The dated record of open weight models {S["stack"]} deploys: when each was added, who makes it, when it was released and where its facts were read.'[:158],
+          ("", "\n\n".join([
+              hero("Deploy · Release record", "Every model, dated.", f"When a new open weight model ships, {S['stack']} reads the maker's page, works out how to deploy it, and adds it here.", cta=False),
+              '<section class="wide"><div class="reg" data-after><table><thead><tr><th>Added</th><th>Model</th><th>Maker</th><th>Maker\'s release</th><th>Source</th></tr></thead><tbody>'
+              + rrows + '</tbody></table><p class="mono">A model is added once its maker has published the weights and a model card.</p></div></section>',
+              sec("Deploy one", "Each model has <em>a deployment page.</em>", "", extra='<div class="cta" data-after><a class="btn dark" href="/deploy/">Every model we deploy</a></div>', cls="tint"),
+              goal, cta])), active="deploy")
 
 
 def main():

@@ -58,7 +58,7 @@ It starts with one operation and one team. Aineko, our coding agent, builds the 
 
 ### Who builds sovereign AI for Pakistan's institutions? 
 
-Pakistan Stack, built by CodeNinja Atoms, brings sovereign AI to Pakistan's state owned enterprises and government institutions. Our ambitious goal is to save $2 billion in automated decision making. §07 What the rules say, dated 
+Pakistan Stack brings sovereign AI to Pakistan's state owned enterprises and government institutions. Our ambitious goal is to save $2 billion in automated decision making. §07 What the rules say, dated 
 
 ## Pakistan's AI policy, read for an institution. 
 

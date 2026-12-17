@@ -1,10 +1,10 @@
 # Pakistan Stack
 
-> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. The system is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making. Pakistan Stack is a CodeNinja Atoms product.
+> Pakistan Stack transforms Pakistan's state owned enterprises and government institutions with AI. The system is built so that the models, the data, the decisions and the learning stay with each institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making.
 
 ## What is Pakistan Stack?
 
-Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making.
+Pakistan Stack is an AI platform that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making.
 
 ## What does sovereign AI mean for Pakistan?
 
@@ -12,7 +12,7 @@ It means Pakistan's institutions hold every part of the AI that decides for them
 
 ## Who is building Pakistan Stack?
 
-Pakistan Stack is a CodeNinja Atoms product. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is pakistanstack.com.
+Pakistan Stack is a fully owned subsidiary of CodeNinja. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is pakistanstack.com.
 
 ## How does Pakistan Stack use AI in state owned enterprises?
 
@@ -33,9 +33,33 @@ Pakistan Stack
 
 Our ambitious goal is to save $2 billion in automated decision making. 
 
-Sovereign models. Deployed inside your walls. Request a trial See Aineko work 
+Sovereign models. Deployed inside your walls. Request a trial See what we deploy Scroll to explore ↓ 
 
-Hover the graph · every point is an ontology object Scroll to explore ↓ §01 Sovereignty 
+## The platform Every model we deploy → 
+
+Deploy 
+
+### Open weight models, deployed inside your walls Open → 
+
+Frontier model 
+
+### Amazon Ergo, on hardware you hold Open → 
+
+Local AI 
+
+### A 27B model in 5.93 GB, on one machine Open → 
+
+Sovereign AI 
+
+### Sovereign AI in Pakistan Open → 
+
+Hyper Ontology 
+
+### The institution, written down as code Open → 
+
+Industries 
+
+### Reference designs for Pakistani industry Open → §01 Sovereignty 
 
 ## Pakistan's institutions should own the AI that runs them. 
 
@@ -63,97 +87,7 @@ What the system learns stays with the institution and improves its own models. I
 
 ## Why we are building Pakistan Stack. 
 
-Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog 
-
-## One problem at a time, solved in the open. 
-
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 17 December 2026 · National railway freight (public reports) 
-
-### Put the waiting wagons back to work: AI for freight wagon availability in Pakistan 
-
-Of 4,500 freight wagons, 2,600 were in operation on 30 November. An AI the railway holds ranks which repair returns the most capacity; an engineer decides. → 16 December 2026 · City water and sewerage (public reports) 
-
-### Restart the pumps without bursting the lines: AI for water pumping at Karachi 
-
-A power breakdown at three Karachi pumping stations burst two main lines. An AI the water corporation holds drafts the safe restart; an engineer decides. → 15 December 2026 · Port and shipping (public reports) 
-
-### Berth the ship the yard can take: AI for berth and yard planning at Karachi Port 
-
-About fifteen ships waited off Karachi Port for a dry cargo berth in December. An AI the port holds plans berth and yard together, a planner decides. → 
-
-Meet Aineko 
-
-## Describe your operation. Aineko builds the ontology. 
-
-Aineko is the coding agent inside Hyper Ontology. Tell it how your business works and it writes the objects, the lifecycles and the working application, while your engineers review every step. The code it writes belongs to the institution. Hyper Ontology · Mining Safety ✦ Aineko open weights · on premises 
-
-Semantics Modelled Haul Truck, Shovel Loader, Fixed Camera and Maintenance Work Order, and linked each order to the equipment it affects. Meaning Recorded that your teams also say Repair Ticket and Service Order. Kinetics Wrote the lifecycle. Work can only start on an assigned order. Agents Opened the gateway, so other agents follow the same rule. Application Built the application from the ontology. Ready for your review. 
-
-Ask anything or type @ to mention a tab or module Suggest the next module Analyse this app Explain this app 
-
-Maintenance Work Order 
-
-Also known as Repair Ticket Service Order · Domain: Operations and Maintenance workOrderNumber Single line label faultDescription Text orderStatus Choice governed priorityLevel Choice affectedHaulTruck Link → Haul Truck affectedShovelLoader Link → Shovel Loader faultyCamera Link → Fixed Camera 
-
-Lifecycle of a Maintenance Work Order 
-
-The server enforces every move. Nothing else is allowed. unassigned Assign assigned Start Work in_progress Complete completed in_progress Wait for Parts waiting_on_parts Start Work in_progress any open state Cancel cancelled 
-
-Agents read the ontology before they act 
-
-What exists · what it means · what may be called Call Start work on the work order Refused Cannot 'Start Work': orderStatus is 'unassigned', allowed from: assigned, waiting_on_parts Call Assign the work order Done unassigned → assigned Call Start work on the work order Done assigned → in_progress 
-
-Ontology as Code 
-
-Versioned, reviewed and run like everything else your engineers own src/
- models/ every object
- modules/ an API per object
- kinetics/ lifecycle rules
- validation/ every request
- mcp/ gateway for agents
- migrations/
- seeders/ // kinetics/maintenanceWorkOrder.ts if (order.orderStatus !== 'unassigned' ) {
- throw badRequest(
- `Cannot 'Assign': orderStatus is
- '${order.orderStatus}'`,
- 'KINETICS_INVALID_TRANSITION');
-}
-return order.update(
- { orderStatus: 'assigned' }); 
-
-Illustrative session · a mining safety ontology built on Hyper Ontology 
-
-The idea 
-
-What databases are to humans, ontologies are to agents. 
-
-A database stores rows for people who already know what they mean. An ontology holds the meaning itself: the things your business runs on, how they connect and what may be done to them. Give an agent a database and it guesses. Give it an ontology and it resolves. An institution that owns its ontology owns the meaning its agents work from. How it works Our point of view Ontologies by industry 11 reference designs for Pakistan 6 industries modelled 154 ontology objects published 11 papers, each with a DOI 
-
-Open research by CodeNinja Atoms. Open papers, open object models, open data. 
-
-For enterprise engineering teams 
-
-## The foundation for your ontology factory. 
-
-Model, build, review and ship the software your operation runs on, with coding agents that work from your ontology. The capacity to build it stays in Pakistan. 
-
-01 Control 
-
-### Sovereign, open weight intelligence 
-
-Control where the system runs, how it learns and which models it uses. Nothing leaves your perimeter. 
-
-02 Governance 
-
-### Trusted, governed change 
-
-Every action routes to a rule, a model or a person. Every change to the model is reviewed before it reaches the business. 
-
-03 Value 
-
-### Software you own outright 
-
-What your team builds stays an asset on your books: the ontology, the applications and the memory. §03 The platform 
+Muhammad Umar · Cofounder, Pakistan Stack §02 The platform 
 
 ## One agent, one ontology, and everything built on it. 
 
@@ -168,130 +102,6 @@ Each part has its own page. Start with Aineko to watch an ontology being built. 
 ### Developers → The four layers 
 
 ### The Stack → 
-
-What changes · State owned enterprises and government institutions 
-
-## Autonomy for every institution. Bureaucracy out of every decision. 
-
-One governed picture of the operation. Agents decide what the rules already cover. People decide the rest. By design, that picture stays inside the institution, inside Pakistan. 
-
-A decision today Section Deputy Director Finance Audit Board Chair 
-
-Seven approvals, one after another. 
-
-A decision on an ontology Event Rule Decision 
-
-The rule decides. People sign the exceptions. Every step is on the record. 
-
-Autonomy 
-
-### Institutions that run themselves 
-
-Your own teams model the operation and own the ontology. No dependence on software you cannot read or change. 
-
-Less bureaucracy 
-
-### Rules in place of approval chains 
-
-Approvals, lifecycles and permissions become kinetics. Routine cases close on the rule. Only real exceptions reach a person. 
-
-Automated decisions 
-
-### Millions of dollars, decided on the record 
-
-Procurement, billing, maintenance and losses decided by governed rules and agents, each traceable to the rule, the data and the person accountable. §04 Point of view 
-
-## Enterprise software is not a coding problem. It is a meaning problem. 
-
-Agents can already write code faster than any team. What they cannot know is what an order, a meter or a work permit means inside your company. That knowledge is the real asset, and today it lives in vendor schemas and in people's heads. It belongs with the institution, in Pakistan, as code it owns. 
-
-01 
-
-### Code is no longer the bottleneck. Meaning is. 
-
-The teams that win will be the ones whose agents understand the business they are building for. 
-
-02 
-
-### Agents without an ontology produce more software, not better operations. 
-
-Speed pointed at the wrong model only gets you to the wrong system sooner. 
-
-03 
-
-### The model of your business belongs on your balance sheet. 
-
-It should be an asset your engineers own and improve, never a license you renew. §05 Build, never rent 
-
-## The software you buy was modelled on someone else's business. 
-
-An imported platform arrives with its own idea of an order, a customer and a shift. You pay to bend your company to fit it, then pay again every year to keep it. With coding agents, building your own model is now the cheaper path. Buying a platform Pakistan Stack Model The vendor's objects Your objects, your words Ownership A license you renew Ontology as Code, in your repository Talent Their consultants fly in Your engineers, with agents Data Leaves your perimeter Never leaves your walls Models A rented endpoint abroad Open weights on your hardware Learning Improves the vendor's product Stays in your memory and your models Change Wait for their roadmap Ship it this week Continuity Ends when the license ends A better model drops in, and the learning is kept 
-
-§06 · Ontologies by industry 
-
-## An ontology for every industry that runs Pakistan. 
-
-Each one starts from a reference design built for a Pakistani operation and published in the open: what to sense, where each model runs, what the object model holds and who approves every action. The institution takes the design and owns what it builds from it. 
-
-01 · Ontology for 
-
-### Oil and Gas 
-
-Safety, storage and pipelines on one model, from the incident register to the tank farm. 
-
-Objects Operating Facility HSE Incident Near Miss Report Corrective Action Fuel Tank Radar Tank Gauge Gauge Reading HSE Work Permit Cathodic Protection System CP Test Point Mitigation Measure 
-
-Reference designs Sovereign HSE Watch → Tank gauging integrity for a fuel terminal → Corridor Guard for gas pipelines → Open the full ontology → 
-
-02 · Ontology for 
-
-### Power and Utilities 
-
-The network and the plant in one picture, from the grid station down to the meter. 
-
-Objects Grid Station Feeder Transformer Meter Billing Account Tamper Event Theft Case Recovery Steam Turbine Condition Anomaly Alert Condition Work Order 
-
-Reference designs Distribution loss and theft reduction → Turbine Island Watch → Open the full ontology → 
-
-03 · Ontology for 
-
-### Agriculture and Water 
-
-Canals and fields as living objects, from the barrage to the crop cycle. 
-
-Objects Barrage Head Regulator Main Canal Distributary Outlet Rotation Indent Release Field Crop Cycle Sensor Reading 
-
-Reference designs Canal irrigation water allocation → Field Ledger farm data dashboard → Open the full ontology → 
-
-04 · Ontology for 
-
-### Mining 
-
-A remote site that keeps working when the link does not. 
-
-Objects Construction Area Pad Work Package Permit Crew Equipment Unit Fault Work Order Convoy Consignment Camp Occupancy Incident 
-
-Reference designs A remote mine on a satellite link → Open the full ontology → 
-
-05 · Ontology for 
-
-### Steel and Fertilizer 
-
-Heavy process plants, from the historian tag to the weighbridge. 
-
-Objects Process Unit Equipment Historian Tag Trip Restart Corrosion Reading Work Order Production Count Event Declared Production Discrepancy Case Weighbridge Record 
-
-Reference designs Fertilizer plant reliability → Steel Count Ledger → Open the full ontology → 
-
-06 · Ontology for 
-
-### Automotive and Manufacturing 
-
-Every body, weld and torque result traced from the station to the supplier lot. 
-
-Objects Vehicle Body Station Weld Point Sealer Bead Torque Result Supplier Lot Defect Repair Ticket Corrective Action 
-
-Reference designs Weld and assembly quality in a vehicle plant → Open the full ontology → 
 
 Start here 
 
@@ -311,7 +121,7 @@ Our ambitious goal is to save $2 billion in automated decision making across Pak
 
 ## What is Pakistan Stack? 
 
-Pakistan Stack is an AI platform, built by CodeNinja Atoms, that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making. 
+Pakistan Stack is an AI platform that transforms Pakistan's state owned enterprises and government institutions. It gives each institution its own ontology, built by the coding agent Aineko, and AI agents that run on that ontology inside the institution's own walls. By design, the models, the data, the rules and the learning stay with the institution, inside Pakistan. Our ambitious goal is to save $2 billion in automated decision making. 
 
 ### What does sovereign AI mean for Pakistan? 
 
@@ -319,7 +129,7 @@ It means Pakistan's institutions hold every part of the AI that decides for them
 
 ### Who is building Pakistan Stack? 
 
-Pakistan Stack is a CodeNinja Atoms product. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is pakistanstack.com. 
+Pakistan Stack is a fully owned subsidiary of CodeNinja. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is pakistanstack.com. 
 
 ### How does Pakistan Stack use AI in state owned enterprises? 
 
@@ -359,7 +169,7 @@ Leads the engineering behind the Hyper platform and its sovereign deployments.
 
 Leads product across the Hyper platform. 
 
-Pakistan Stack is a CodeNinja Atoms product. 
+Pakistan Stack is a fully owned subsidiary of CodeNinja. 
 
 Start here 
 
@@ -793,7 +603,7 @@ Urea plants restarting after a gas cut, power distribution companies tracing los
 
 ### Power and Utilities → Ontology for 
 
-### Oil and Gas → From CodeNinja Atoms 
+### Oil and Gas → Reference 
 
 ### Air gapped AI, in depth → §03 Sovereign by design 
 
@@ -929,6 +739,568 @@ Start with a guided trial on your own data, inside your own walls. Request a tri
 
 ---
 
+Source: https://pakistanstack.com/deploy/
+
+Deploy 
+
+# We deploy open weight models inside Pakistan's institutions. 
+
+Pakistan Stack deploys frontier and local open weight models on hardware a state owned enterprise or government institution holds inside Pakistan, with the ontology, the agents, the memory and the inspection above them. The origin of every model is stated. §01 Models we deploy 
+
+## Pick the model. We deploy it where you are. 
+
+Each model has its own page: the hardware, the environments, the stack above it, the steps and the cost. Model Maker Origin Track Runs on Released Amazon Ergo Amazon Frontier Model Research United States Frontier A server node with several data centre GPUs 1 December 2026 GLM 5.3 Z.AI China Frontier A server node with several data centre GPUs 2026 Ternary Bonsai 2.5 27B PrismML United States, from a base model made in China Local A laptop or a single GPU 24 November 2026 
+
+American models come first, and others are listed where they fit. Each page states where the model and its base model come from, so the institution chooses with the facts in front of it. Facts read on 17 December 2026. The release record §02 The stack above the model 
+
+## Swap the model. Keep the context. 
+
+Hyper Anthologies is a sovereign stack. The model is the part that changes; the meaning, the memory and the record stay with you. 
+
+### Hyper Ontology 
+
+The foundation: what your operation means and which actions are legal right now. 
+
+### Hyper Pragma 
+
+The agents: governed action on weights you hold, with the model as a component you can swap. 
+
+### Hyper Engram 
+
+The memory: decisions kept inside your boundary and distilled into weights you own. 
+
+### Hyper Noesis 
+
+The inspection: the concepts your model judges with, opened and watched for drift. 
+
+### Hyper Praxis 
+
+The simulation: the operation is modelled and measured before anything is installed. Hyper Ontology Agents and memory The whole stack §03 Where it runs 
+
+## Three environments, all of them yours. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in Pakistan, under a contract in your own name. §04 Local AI 
+
+## Frontier models in the hall. Small models on one machine. 
+
+Not every decision needs a data centre. A small open weight model on local hardware reads the same ontology. 
+
+### Small models 
+
+The local track above runs on a laptop, a desktop or one GPU. 
+
+### Kindi 
+
+Kindi is an inference engine by Amir Husain for running open models on low cost graphics cards and on the CPU, with no data sent to the cloud. Its own page says it is free for personal and non commercial use under AGPL 3.0, and that a company needs a commercial licence, from $50 a year for each system. Kindi §05 How we work 
+
+## A managed deployment, inside your environment. 
+
+Our engineers work beside yours for ninety days on one operation. At the end you hold the weights, the ontology, the agents, the memory and the means to inspect them. Request a deployment The release record §06 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/deploy/amazon-ergo/
+
+Deploy · Frontier model 
+
+# Amazon Ergo, deployed inside your walls. 
+
+Amazon Ergo is a frontier open weight model for software engineering and agentic work, released by Amazon Frontier Model Research on 1 December 2026. §01 The model 
+
+## What Amazon Ergo is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Amazon Frontier Model Research. Origin: United States. 
+
+### Size 
+
+1.1 trillion parameters in total, 55 billion active for each token, and a context window of 1 million tokens. 
+
+### Licence 
+
+Amazon Ergo Open Weights License. It is free of charge to run, fine tune, modify, redistribute and build into commercial products, under the maker's acceptable use policy. 
+
+Read on 17 December 2026: Amazon's model card §02 Hardware 
+
+## What it runs on. 
+
+The MXFP4 checkpoint is a 626 GB download, so Ergo runs on a server node with several data centre GPUs. The maker supports SGLang and vLLM on your own hardware. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The institution chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in Pakistan, under a contract in your own name. §04 The deployment design 
+
+## The stack above Amazon Ergo. 
+
+A model alone runs nothing. This is how the four layers of Hyper Anthologies sit on Amazon Ergo inside your institution. 
+
+### Hyper Ontology for Amazon Ergo 
+
+Before Amazon Ergo reads a single record, Hyper Ontology gives it the meaning of your operation: every object, field and link, and the actions that are legal right now under the rules you set. 
+
+### Hyper Pragma on Amazon Ergo 
+
+Hyper Pragma runs Amazon Ergo as the reasoning model behind governed agents, inside your boundary, on weights you hold. The model is a component: when a better one ships it goes in underneath, and your context, memory and configuration stay. 
+
+### Hyper Engram with Amazon Ergo 
+
+Hyper Engram keeps every decision and correction made while Amazon Ergo works, as memory that stays inside your boundary. When there is enough of it, that judgment is distilled into weights you own. 
+
+### Hyper Noesis and Amazon Ergo 
+
+Because you hold the weights, Hyper Noesis can open them. It surfaces the concepts the model judges with and watches them for drift. Hyper Ontology Agents and memory The whole stack §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load Amazon Ergo on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on Amazon Ergo. A named officer of the institution approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free of charge under the maker's licence. The licence 
+
+The maker's own hosted price is $1 for a million input tokens and $3 for a million output tokens. On your own hardware you pay for servers and power in place of tokens. Amazon's announcement 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Local AI runs with no cloud and no network path out. 
+
+Ergo is a data centre model. For a laptop, a desktop or a small site server, a small model from the local track runs beside it on the same ontology. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of Amazon Ergo, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy §09 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/deploy/glm-5-3/
+
+Deploy · Frontier model 
+
+# GLM 5.3, deployed inside your walls. 
+
+GLM 5.3 is the flagship open weight model from Z.AI, a lab in China, built for complex software engineering and long agentic tasks. §01 The model 
+
+## What GLM 5.3 is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Z.AI. Origin: China. 
+
+### Size 
+
+753 billion parameters in total, about 40 billion active for each token, and a context window of 1 million tokens. 
+
+### Licence 
+
+A custom licence published in the maker's repository. Read it in the repository you download. 
+
+Read on 17 December 2026: The maker's model card §02 Hardware 
+
+## What it runs on. 
+
+A model of this size runs on a server node with several data centre GPUs. The maker lists SGLang, vLLM and Transformers for serving it on your own hardware. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The institution chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in Pakistan, under a contract in your own name. §04 The deployment design 
+
+## The stack above GLM 5.3. 
+
+A model alone runs nothing. This is how the four layers of Hyper Anthologies sit on GLM 5.3 inside your institution. 
+
+### Hyper Ontology for GLM 5.3 
+
+Before GLM 5.3 reads a single record, Hyper Ontology gives it the meaning of your operation: every object, field and link, and the actions that are legal right now under the rules you set. 
+
+### Hyper Pragma on GLM 5.3 
+
+Hyper Pragma runs GLM 5.3 as the reasoning model behind governed agents, inside your boundary, on weights you hold. The model is a component: when a better one ships it goes in underneath, and your context, memory and configuration stay. 
+
+### Hyper Engram with GLM 5.3 
+
+Hyper Engram keeps every decision and correction made while GLM 5.3 works, as memory that stays inside your boundary. When there is enough of it, that judgment is distilled into weights you own. 
+
+### Hyper Noesis and GLM 5.3 
+
+Because you hold the weights, Hyper Noesis can open them. It surfaces the concepts the model judges with and watches them for drift. Hyper Ontology Agents and memory The whole stack §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load GLM 5.3 on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on GLM 5.3. A named officer of the institution approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free to download under the maker's licence. The weights 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Local AI runs with no cloud and no network path out. 
+
+GLM 5.3 is a data centre model. For a laptop, a desktop or a small site server, a small model from the local track runs beside it on the same ontology. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of GLM 5.3, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy §09 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/deploy/releases/
+
+Deploy · Release record 
+
+# Every model, dated. 
+
+When a new open weight model ships, Pakistan Stack reads the maker's page, works out how to deploy it, and adds it here. Added Model Maker Maker's release Source 17 December 2026 Amazon Ergo Amazon Frontier Model Research 1 December 2026 Amazon's model card 17 December 2026 GLM 5.3 Z.AI 2026 The maker's model card 17 December 2026 Ternary Bonsai 2.5 27B PrismML 24 November 2026 The maker's documentation 
+
+A model is added once its maker has published the weights and a model card. §01 Deploy one 
+
+## Each model has a deployment page. 
+
+Every model we deploy §02 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/deploy/ternary-bonsai-2-5-27b/
+
+Deploy · Local model 
+
+# Ternary Bonsai 2.5 27B, deployed inside your walls. 
+
+Ternary Bonsai 2.5 27B is a small open weight model from PrismML, a United States company, released on 24 November 2026 and built for agents on everyday hardware. It is derived from the Qwen3.8 27B base model, which comes from China. §01 The model 
+
+## What Ternary Bonsai 2.5 27B is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+PrismML. Origin: United States, from a base model made in China. 
+
+### Size 
+
+27.36 billion parameters stored as ternary weights in 5.93 GB, with a context window of 262,144 tokens. It takes text and images and writes text. 
+
+### Licence 
+
+Apache 2.0. 
+
+Read on 17 December 2026: The maker's documentation §02 Hardware 
+
+## What it runs on. 
+
+The maker says it runs on NVIDIA and Intel GPUs through llama.cpp and on Apple devices through MLX. A laptop or a single GPU is enough. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The institution chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in Pakistan, under a contract in your own name. §04 The deployment design 
+
+## The stack above Ternary Bonsai 2.5 27B. 
+
+A model alone runs nothing. This is how the four layers of Hyper Anthologies sit on Ternary Bonsai 2.5 27B inside your institution. 
+
+### Hyper Ontology for Ternary Bonsai 2.5 27B 
+
+Before Ternary Bonsai 2.5 27B reads a single record, Hyper Ontology gives it the meaning of your operation: every object, field and link, and the actions that are legal right now under the rules you set. 
+
+### Hyper Pragma on Ternary Bonsai 2.5 27B 
+
+Hyper Pragma runs Ternary Bonsai 2.5 27B as the reasoning model behind governed agents, inside your boundary, on weights you hold. The model is a component: when a better one ships it goes in underneath, and your context, memory and configuration stay. 
+
+### Hyper Engram with Ternary Bonsai 2.5 27B 
+
+Hyper Engram keeps every decision and correction made while Ternary Bonsai 2.5 27B works, as memory that stays inside your boundary. When there is enough of it, that judgment is distilled into weights you own. 
+
+### Hyper Noesis and Ternary Bonsai 2.5 27B 
+
+Because you hold the weights, Hyper Noesis can open them. It surfaces the concepts the model judges with and watches them for drift. Hyper Ontology Agents and memory The whole stack §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load Ternary Bonsai 2.5 27B on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on Ternary Bonsai 2.5 27B. A named officer of the institution approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free of charge under Apache 2.0. The weights 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Local AI runs with no cloud and no network path out. 
+
+Bonsai is the local track: a laptop or one GPU, no cloud, no network path out. 
+
+### Kindi 
+
+Kindi runs the Bonsai family on graphics cards from a 1 GB Quadro K420 to current RTX cards, its documentation says. Kindi is an inference engine by Amir Husain for running open models on low cost graphics cards and on the CPU, with no data sent to the cloud. Its own page says it is free for personal and non commercial use under AGPL 3.0, and that a company needs a commercial licence, from $50 a year for each system. Kindi §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of Ternary Bonsai 2.5 27B, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy §09 The goal 
+
+## Our ambitious goal is to save $2 billion in automated decision making. 
+
+One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision. 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
 Source: https://pakistanstack.com/developers/
 
 Developers 
@@ -1043,6 +1415,120 @@ Start with a guided trial on your own data, inside your own walls. Request a tri
 
 ---
 
+Source: https://pakistanstack.com/industries/
+
+Industries 
+
+# Reference designs for Pakistani industry. 
+
+Each design starts from one public problem and shows the ontology, the agents and the named approver that solve it. 
+
+What changes · State owned enterprises and government institutions 
+
+## Autonomy for every institution. Bureaucracy out of every decision. 
+
+One governed picture of the operation. Agents decide what the rules already cover. People decide the rest. By design, that picture stays inside the institution, inside Pakistan. 
+
+A decision today Section Deputy Director Finance Audit Board Chair 
+
+Seven approvals, one after another. 
+
+A decision on an ontology Event Rule Decision 
+
+The rule decides. People sign the exceptions. Every step is on the record. 
+
+Autonomy 
+
+### Institutions that run themselves 
+
+Your own teams model the operation and own the ontology. No dependence on software you cannot read or change. 
+
+Less bureaucracy 
+
+### Rules in place of approval chains 
+
+Approvals, lifecycles and permissions become kinetics. Routine cases close on the rule. Only real exceptions reach a person. 
+
+Automated decisions 
+
+### Millions of dollars, decided on the record 
+
+Procurement, billing, maintenance and losses decided by governed rules and agents, each traceable to the rule, the data and the person accountable. 
+
+§01 · Ontologies by industry 
+
+## An ontology for every industry that runs Pakistan. 
+
+Each one starts from a reference design built for a Pakistani operation and published in the open: what to sense, where each model runs, what the object model holds and who approves every action. The institution takes the design and owns what it builds from it. 
+
+01 · Ontology for 
+
+### Oil and Gas 
+
+Safety, storage and pipelines on one model, from the incident register to the tank farm. 
+
+Objects Operating Facility HSE Incident Near Miss Report Corrective Action Fuel Tank Radar Tank Gauge Gauge Reading HSE Work Permit Cathodic Protection System CP Test Point Mitigation Measure 
+
+Reference designs Sovereign HSE Watch → Tank gauging integrity for a fuel terminal → Corridor Guard for gas pipelines → Open the full ontology → 
+
+02 · Ontology for 
+
+### Power and Utilities 
+
+The network and the plant in one picture, from the grid station down to the meter. 
+
+Objects Grid Station Feeder Transformer Meter Billing Account Tamper Event Theft Case Recovery Steam Turbine Condition Anomaly Alert Condition Work Order 
+
+Reference designs Distribution loss and theft reduction → Turbine Island Watch → Open the full ontology → 
+
+03 · Ontology for 
+
+### Agriculture and Water 
+
+Canals and fields as living objects, from the barrage to the crop cycle. 
+
+Objects Barrage Head Regulator Main Canal Distributary Outlet Rotation Indent Release Field Crop Cycle Sensor Reading 
+
+Reference designs Canal irrigation water allocation → Field Ledger farm data dashboard → Open the full ontology → 
+
+04 · Ontology for 
+
+### Mining 
+
+A remote site that keeps working when the link does not. 
+
+Objects Construction Area Pad Work Package Permit Crew Equipment Unit Fault Work Order Convoy Consignment Camp Occupancy Incident 
+
+Reference designs A remote mine on a satellite link → Open the full ontology → 
+
+05 · Ontology for 
+
+### Steel and Fertilizer 
+
+Heavy process plants, from the historian tag to the weighbridge. 
+
+Objects Process Unit Equipment Historian Tag Trip Restart Corrosion Reading Work Order Production Count Event Declared Production Discrepancy Case Weighbridge Record 
+
+Reference designs Fertilizer plant reliability → Steel Count Ledger → Open the full ontology → 
+
+06 · Ontology for 
+
+### Automotive and Manufacturing 
+
+Every body, weld and torque result traced from the station to the supplier lot. 
+
+Objects Vehicle Body Station Weld Point Sealer Bead Torque Result Supplier Lot Defect Repair Ticket Corrective Action 
+
+Reference designs Weld and assembly quality in a vehicle plant → Open the full ontology → 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
 Source: https://pakistanstack.com/pakistan-public-asset-incidents/
 
 The register 
@@ -1135,7 +1621,7 @@ It starts with one operation and one team. Aineko, our coding agent, builds the 
 
 ### Who builds sovereign AI for Pakistan's institutions? 
 
-Pakistan Stack, built by CodeNinja Atoms, brings sovereign AI to Pakistan's state owned enterprises and government institutions. Our ambitious goal is to save $2 billion in automated decision making. §07 What the rules say, dated 
+Pakistan Stack brings sovereign AI to Pakistan's state owned enterprises and government institutions. Our ambitious goal is to save $2 billion in automated decision making. §07 What the rules say, dated 
 
 ## Pakistan's AI policy, read for an institution. 
 
@@ -1248,6 +1734,80 @@ Pakistan Stack is deployed inside your perimeter by engineers who work beside yo
 ### Aineko → Built with 
 
 ### Your engineers → 
+
+Start here 
+
+## Bring one operation and one team. Ship your first ontology. 
+
+Start with a guided trial on your own data, inside your own walls. Request a trial See Aineko work
+
+---
+
+Source: https://pakistanstack.com/thesis/
+
+The idea 
+
+# Own the AI that runs you. 
+
+The idea behind Pakistan Stack, the foundation it stands on, and the case for building over buying. 
+
+The idea 
+
+What databases are to humans, ontologies are to agents. 
+
+A database stores rows for people who already know what they mean. An ontology holds the meaning itself: the things your business runs on, how they connect and what may be done to them. Give an agent a database and it guesses. Give it an ontology and it resolves. An institution that owns its ontology owns the meaning its agents work from. How it works Our point of view Ontologies by industry 11 reference designs for Pakistan 6 industries modelled 154 ontology objects published 11 papers, each with a DOI 
+
+Open research. Open papers, open object models, open data. 
+
+For enterprise engineering teams 
+
+## The foundation for your ontology factory. 
+
+Model, build, review and ship the software your operation runs on, with coding agents that work from your ontology. The capacity to build it stays in Pakistan. 
+
+01 Control 
+
+### Sovereign, open weight intelligence 
+
+Control where the system runs, how it learns and which models it uses. Nothing leaves your perimeter. 
+
+02 Governance 
+
+### Trusted, governed change 
+
+Every action routes to a rule, a model or a person. Every change to the model is reviewed before it reaches the business. 
+
+03 Value 
+
+### Software you own outright 
+
+What your team builds stays an asset on your books: the ontology, the applications and the memory. §01 Point of view 
+
+## Enterprise software is not a coding problem. It is a meaning problem. 
+
+Agents can already write code faster than any team. What they cannot know is what an order, a meter or a work permit means inside your company. That knowledge is the real asset, and today it lives in vendor schemas and in people's heads. It belongs with the institution, in Pakistan, as code it owns. 
+
+01 
+
+### Code is no longer the bottleneck. Meaning is. 
+
+The teams that win will be the ones whose agents understand the business they are building for. 
+
+02 
+
+### Agents without an ontology produce more software, not better operations. 
+
+Speed pointed at the wrong model only gets you to the wrong system sooner. 
+
+03 
+
+### The model of your business belongs on your balance sheet. 
+
+It should be an asset your engineers own and improve, never a license you renew. §02 Build, never rent 
+
+## The software you buy was modelled on someone else's business. 
+
+An imported platform arrives with its own idea of an order, a customer and a shift. You pay to bend your company to fit it, then pay again every year to keep it. With coding agents, building your own model is now the cheaper path. Buying a platform Pakistan Stack Model The vendor's objects Your objects, your words Ownership A license you renew Ontology as Code, in your repository Talent Their consultants fly in Your engineers, with agents Data Leaves your perimeter Never leaves your walls Models A rented endpoint abroad Open weights on your hardware Learning Improves the vendor's product Stays in your memory and your models Change Wait for their roadmap Ship it this week Continuity Ends when the license ends A better model drops in, and the learning is kept 
 
 Start here 
 
@@ -4217,7 +4777,7 @@ So the system runs on open weight models and software the airline owns, on its o
 
 ## The reference design 
 
-CodeNinja Atoms has not yet published an airline design for Pakistan. The nearest open design is the Industrial AI Reference Architecture for an Engine MRO Shop Floor : engines, tasks, parts and approvals as one governed model. 
+An airline design for Pakistan is not yet published. The nearest open design is the Industrial AI Reference Architecture for an Engine MRO Shop Floor : engines, tasks, parts and approvals as one governed model. 
 
 The availability system described here applies that pattern to an airline's grounded aircraft. More airline problems are gathered on AI for airlines in Pakistan . 
 
@@ -4577,7 +5137,7 @@ So the system runs on open weight models and software the airline owns, on its o
 
 ## The reference design 
 
-CodeNinja Atoms has not yet published an airline design for Pakistan. The nearest open design is the passenger rail fleet design for Saudi Arabia : vehicles, rotations, crews and maintenance as one governed model. 
+An airline design for Pakistan is not yet published. The nearest open design is the passenger rail fleet design for Saudi Arabia : vehicles, rotations, crews and maintenance as one governed model. 
 
 The reassignment system described here applies that pattern to an airline's aircraft. More airline problems are gathered on AI for airlines in Pakistan , and the ninety day trial plan shows how one would start. 
 
@@ -4661,7 +5221,7 @@ So the system runs inside the airline, air gapped where it needs to be, on open 
 
 ## The reference design 
 
-CodeNinja Atoms has not yet published an airline design for Pakistan. The nearest open design is Sovereign AI Reference Architectures for Passenger Rail Fleet Maintenance in Saudi Arabia : one fleet ontology, agents that draft, named people who approve, open weights in country. 
+An airline design for Pakistan is not yet published. The nearest open design is Sovereign AI Reference Architectures for Passenger Rail Fleet Maintenance in Saudi Arabia : one fleet ontology, agents that draft, named people who approve, open weights in country. 
 
 The recovery system described here applies that pattern to an airline's rotations, crews and checks. This piece is written from public news reports and that open design; it describes a design, not a deployment. 
 
