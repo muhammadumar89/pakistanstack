@@ -58,7 +58,31 @@ It starts with one operation and one team. Aineko, our coding agent, builds the 
 
 ### Who builds sovereign AI for Pakistan's institutions? 
 
-Pakistan Stack, built by CodeNinja Atoms, brings sovereign AI to Pakistan's state owned enterprises and government institutions. Our ambitious goal is to save $2 billion in automated decision making. For 
+Pakistan Stack, built by CodeNinja Atoms, brings sovereign AI to Pakistan's state owned enterprises and government institutions. Our ambitious goal is to save $2 billion in automated decision making. §07 What the rules say, dated 
+
+## Pakistan's AI policy, read for an institution. 
+
+The federal cabinet approved the National Artificial Intelligence Policy 2025 on 30 July 2025, Dawn reported , and The Express Tribune covered the same meeting. The policy text is published by the Ministry of IT and Telecommunication. 
+
+### National compute and data 
+
+The policy plans a national AI compute grid of high performance computing centres, and a national and provincial AI data repository built by upgrading existing public sector data centres. 
+
+### National data security 
+
+It calls for a national data security policy with security standards, auditing and monitoring, and a defence in depth strategy for national data assets. 
+
+### Sandboxes 
+
+It sets up AI regulatory sandboxes, with a target of at least 50 enterprises benefiting by 2027. 
+
+### Data governance, in draft 
+
+The ministry lists a Data Governance Policy 2026 as a draft dated 26 June 2026 on its policies page . 
+
+### What it means for an institution 
+
+An institution that keeps its models, records and learning on its own hardware inside Pakistan is building the same national compute, data and security the policy describes, one operation at a time. Read on 17 December 2026. AI tender clauses for your request for proposal For 
 
 ### State owned enterprises → For 
 
@@ -70,7 +94,7 @@ Pakistan Stack, built by CodeNinja Atoms, brings sovereign AI to Pakistan's stat
 
 ### Air gapped, inside the plant → One problem at a time 
 
-### The blog → §07 The goal 
+### The blog → §08 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 

@@ -717,6 +717,17 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                   "Sovereign models at the base, Hyper Ontology above them, Hyper Pragma agents on the ontology and Hyper Engram memory that learns from every run. Each layer is held by the institution.",
                   extra='<div class="cta" data-after><a class="btn dark" href="/stack/">See the four layers</a></div>'),
               sov_qa(),
+              sec("What the rules say, dated", "Pakistan's AI policy, <em>read for an institution.</em>",
+                  'The federal cabinet approved the National Artificial Intelligence Policy 2025 on 30 July 2025, '
+                  '<a href="https://www.dawn.com/news/1927634">Dawn reported</a>, and <a href="https://tribune.com.pk/story/2558712/cabinet-approves-hajj-2026-national-ai-policies">The Express Tribune</a> covered the same meeting. '
+                  'The <a href="https://www.moitt.gov.pk/SiteImage/Policies/National%20AI%20Policy.pdf">policy text</a> is published by the Ministry of IT and Telecommunication.',
+                  extra='<div class="faq" data-after>'
+                        '<h3>National compute and data</h3><p>The policy plans a national AI compute grid of high performance computing centres, and a national and provincial AI data repository built by upgrading existing public sector data centres.</p>'
+                        '<h3>National data security</h3><p>It calls for a national data security policy with security standards, auditing and monitoring, and a defence in depth strategy for national data assets.</p>'
+                        '<h3>Sandboxes</h3><p>It sets up AI regulatory sandboxes, with a target of at least 50 enterprises benefiting by 2027.</p>'
+                        '<h3>Data governance, in draft</h3><p>The ministry lists a Data Governance Policy 2026 as a draft dated 26 June 2026 on its <a href="https://moitt.gov.pk/Policies">policies page</a>.</p>'
+                        '<h3>What it means for an institution</h3><p>An institution that keeps its models, records and learning on its own hardware inside Pakistan is building the same national compute, data and security the policy describes, one operation at a time. Read on 17 December 2026.</p></div>'
+                        '<div class="cta" data-after><a class="btn dark" href="/ai-tender-clauses/">AI tender clauses for your request for proposal</a></div>'),
               cards([("/ai-for-state-owned-enterprises/", "For", "State owned enterprises"), ("/ai-for-government/", "For", "Government institutions"),
                      ("/hyper-ontology/", "The ontology", "Hyper Ontology"), ("/agents/", "Agents and memory", "Pragma and Engram"),
                      ("/air-gapped-ai-pakistan/", "Deployed", "Air gapped, inside the plant"),
