@@ -1,11 +1,21 @@
 {
  "name": "Public asset incidents in Pakistan, a dated register",
  "url": "https://pakistanstack.com/pakistan-public-asset-incidents/",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "source": "each row restates only what two published outlets reported, as linked in the row",
  "license": "CC BY 4.0",
  "publisher": "Pakistan Stack, a CodeNinja Atoms product",
  "incidents": [
+  {
+   "post_date": "2026-12-17",
+   "institution": "National railway freight (public reports)",
+   "what_happened": "Of 4,500 freight wagons, 2,600 were in operation on 30 November. An AI the railway holds ranks which repair returns the most capacity; an engineer decides.",
+   "what_goes_wrong": "A freight fleet where many wagons wait for repair, with each wagon's history spread across workshop registers, so nobody can rank which repair puts the most capacity back on the line first",
+   "source_url": "https://www.dawn.com/news/2047952",
+   "corroboration_url": "https://tribune.com.pk/story/2643051/railways-eyes-rs160b-via-wagon-overhaul",
+   "design_url": "https://codeatoms.ai/blog/industrial-data-ontology-freight-wagon-records-pakistan/",
+   "post_url": "https://pakistanstack.com/blog/freight-wagon-availability-pakistan/"
+  },
   {
    "post_date": "2026-12-16",
    "institution": "City water and sewerage (public reports)",

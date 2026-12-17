@@ -44,7 +44,11 @@ Muhammad Umar · Cofounder, Pakistan Stack §02 From the blog
 
 ## One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 16 December 2026 · City water and sewerage (public reports) 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. Read the blog 17 December 2026 · National railway freight (public reports) 
+
+### Put the waiting wagons back to work: AI for freight wagon availability in Pakistan 
+
+Of 4,500 freight wagons, 2,600 were in operation on 30 November. An AI the railway holds ranks which repair returns the most capacity; an engineer decides. → 16 December 2026 · City water and sewerage (public reports) 
 
 ### Restart the pumps without bursting the lines: AI for water pumping at Karachi 
 
@@ -52,11 +56,7 @@ A power breakdown at three Karachi pumping stations burst two main lines. An AI 
 
 ### Berth the ship the yard can take: AI for berth and yard planning at Karachi Port 
 
-About fifteen ships waited off Karachi Port for a dry cargo berth in December. An AI the port holds plans berth and yard together, a planner decides. → 14 December 2026 · Gas transmission and distribution (public reports) 
-
-### Dig without striking gas: AI for excavation near high pressure gas lines in Karachi 
-
-On 12 December digging in Karachi broke a 12 inch high pressure gas line near two hospitals. An AI the gas company owns checks every dig before it starts. → 
+About fifteen ships waited off Karachi Port for a dry cargo berth in December. An AI the port holds plans berth and yard together, a planner decides. → 
 
 Meet Aineko 
 

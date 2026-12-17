@@ -4,7 +4,11 @@ Blog
 
 # One problem at a time, solved in the open. 
 
-Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 16 December 2026 · City water and sewerage (public reports) 
+Each post takes one public problem at a Pakistani institution and shows the design that solves it. Each design is one the institution can build and own. 17 December 2026 · National railway freight (public reports) 
+
+### Put the waiting wagons back to work: AI for freight wagon availability in Pakistan 
+
+Of 4,500 freight wagons, 2,600 were in operation on 30 November. An AI the railway holds ranks which repair returns the most capacity; an engineer decides. → 16 December 2026 · City water and sewerage (public reports) 
 
 ### Restart the pumps without bursting the lines: AI for water pumping at Karachi 
 
