@@ -582,3 +582,5 @@ body.sub main>section.aineko:first-of-type{padding-top:40px}
 /* national palette on the new home: black, green, white */
 section.film.hero::before{content:"";position:absolute;inset:0;z-index:1;background:#0E7A43;mix-blend-mode:multiply;opacity:.42;pointer-events:none}
 .pt{border-top:2px solid #2FBF71}.pt .mono{color:#2FBF71;opacity:1}.pt:hover{border-color:#2FBF71}.ptiles .pt-h a{color:#2FBF71;opacity:1}
+/* 17 Dec 2026: standalone register tables have no typed heading to trigger their reveal, so show them */
+section.wide>.reg[data-after],section.wide>[data-after]{opacity:1!important;transform:none!important}
