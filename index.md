@@ -10,33 +10,31 @@ Pakistan Stack
 
 Our ambitious goal is to save $2 billion in automated decision making. 
 
-Sovereign models. Deployed inside your walls. Request a trial See what we deploy Scroll to explore ↓ 
-
-## The platform Every model we deploy → 
+Sovereign models. Deployed inside your walls. Request a trial See what we deploy Scroll to explore ↓ Deploy Amazon Ergo Sovereign AI Local AI Hyper Ontology Industries 
 
 Deploy 
 
-### Open weight models, deployed inside your walls Open → 
+### Open weight models, deployed inside Pakistan's institutions 
 
 Frontier model 
 
-### Amazon Ergo, on hardware you hold Open → 
-
-Local AI 
-
-### A 27B model in 5.93 GB, on one machine Open → 
+### Amazon Ergo, on hardware the institution holds 
 
 Sovereign AI 
 
-### Sovereign AI in Pakistan Open → 
+### Sovereign AI in Pakistan, owned end to end 
+
+Local AI 
+
+### A 27B model in 5.93 GB, running on one machine 
 
 Hyper Ontology 
 
-### The institution, written down as code Open → 
+### The institution, written down as code it owns 
 
 Industries 
 
-### Reference designs for Pakistani industry Open → §01 Sovereignty 
+### Reference designs for Pakistani industry §01 Sovereignty 
 
 ## Pakistan's institutions should own the AI that runs them. 
 
