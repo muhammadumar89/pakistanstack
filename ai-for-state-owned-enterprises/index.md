@@ -42,7 +42,7 @@ The enterprises that carry the fiscal burden decide faster, and on the record. E
 
 ## It runs inside the institution, inside Pakistan. 
 
-Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. It is built with the institution's own engineers, and there is no license to renew. What sovereign AI means for Pakistan §06 The goal 
+Open weight models on hardware the institution owns, air gapped where it needs to be. The records never leave, and what the system learns stays with the institution. It is built with the institution's own engineers, and there is no license to renew. What sovereign AI means for Pakistan AI tender clauses for your request for proposal §06 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 

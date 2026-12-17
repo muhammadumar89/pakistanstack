@@ -98,7 +98,7 @@ Everything built in the trial stays with the institution, inside Pakistan.
 
 ## Forward this page, or request the trial. 
 
-Tell us the institution and the operation. A person reads every request and replies by email. Request a ninety day trial Download the plan as a PDF See the problems in the register §06 The goal 
+Tell us the institution and the operation. A person reads every request and replies by email. Request a ninety day trial Download the plan as a PDF See the problems in the register AI tender clauses §06 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 

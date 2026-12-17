@@ -641,7 +641,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                     "Open weight models on hardware the institution owns, air gapped where it needs to be. "
                     "The records never leave, and what the system learns stays with the institution. "
                     "It is built with the institution's own engineers, and there is no license to renew.",
-                    extra='<div class="cta" data-after><a class="btn dark" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>')
+                    extra='<div class="cta" data-after><a class="btn dark" href="/sovereign-ai/">What sovereign AI means for Pakistan</a><a class="btn out" href="/ai-tender-clauses/">AI tender clauses for your request for proposal</a></div>')
     goal = sec("The goal", "Our ambitious goal is to save <em>$2 billion</em> in automated decision making.",
                "One institution at a time, one problem at a time. Autonomy for every institution and less bureaucracy in every decision.",
                cls="tint")
@@ -778,6 +778,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
     trial_airline(cta, goal)
     trial_builder(cta, goal)
     cost_of_waiting(cta, goal)
+    tender_clauses(cta, goal)
     sitemap(ps)
     llms()
 
@@ -993,7 +994,7 @@ def trial_plan(cta, goal):
               sec("Day ninety", "What the institution <em>owns on day ninety.</em>", "Everything built in the trial stays with the institution, inside Pakistan.", extra=ow),
               sec("Start", "Forward this page, <em>or request the trial.</em>",
                   "Tell us the institution and the operation. A person reads every request and replies by email.",
-                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request a ninety day trial</a><a class="btn out" href="' + pdf + '">Download the plan as a PDF</a><a class="btn out" href="/pakistan-public-asset-incidents/">See the problems in the register</a></div>'),
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request a ninety day trial</a><a class="btn out" href="' + pdf + '">Download the plan as a PDF</a><a class="btn out" href="/pakistan-public-asset-incidents/">See the problems in the register</a><a class="btn out" href="/ai-tender-clauses/">AI tender clauses</a></div>'),
               goal, cta])), head=howto)
 
 
@@ -1245,7 +1246,7 @@ def cost_of_waiting(cta, goal):
             '<p><label for="cw-c"><b>What one waiting day costs you, for each</b></label><br><input id="cw-c" type="number" min="0" step="1" inputmode="numeric" value="0"> '
             '<select id="cw-cur" aria-label="Currency"><option>PKR</option><option>USD</option></select></p>'
             '<div id="cw-out" aria-live="polite"></div>'
-            '<div class="cta"><a class="btn dark" id="cw-req" href="/contact/">Request a trial with this figure</a><a class="btn out" href="/trial-plan/build/">Build the trial plan</a></div></div>')
+            '<div class="cta"><a class="btn dark" id="cw-req" href="/contact/">Request a trial with this figure</a><a class="btn out" href="/trial-plan/build/">Build the trial plan</a><a class="btn out" href="/ai-tender-clauses/">AI tender clauses</a></div></div>')
     noscript = "<noscript><p>The calculator needs JavaScript. The public examples it uses:</p><ul>" + "".join(
         f'<li><b>{e(r["kind"])}.</b> {e(r["example"])} <a href="{r["url"]}">{e(r["src"])}</a>. <a href="{r["piece"]}">Read the piece</a>. '
         f'<a href="/contact/?start={urllib.parse.quote(r["start"])}">Request a trial</a></li>' for r in data) + "</ul></noscript>"
@@ -1267,6 +1268,47 @@ def cost_of_waiting(cta, goal):
               sec("The calculator", "Your numbers, <em>your cost.</em>",
                   "Everything runs in your browser and nothing is sent. The figures are yours; the page claims no saving. When you ask for a trial, the request arrives with your operation and your daily figure already written.",
                   extra=form + noscript + js),
+              goal, cta])))
+
+
+TENDER = [  # move 25 (17 Dec 2026): clauses worded only from what the site already says about ownership (SOV_QA, the trial plan). (title, clause, what the bidder answers)
+    ("Open weight models held by the institution", "The models used in the system are open weight models, hosted on hardware the institution controls. The institution holds the weights and may run them without the bidder.", "Name each model, its licence, and where its weights will sit on the last day of the contract."),
+    ("Data and processing inside Pakistan", "Every record the system reads and every computation it runs stays inside Pakistan, inside the institution's own walls or a facility it names. No record leaves for a foreign model service.", "Show where each record is stored and processed, and confirm no call leaves the country."),
+    ("The ontology in the institution's own repository", "The ontology of the operation (assets, people, rules and decisions) is delivered as code in a repository the institution owns, Ontology as Code, readable and changeable by its own engineers.", "Give the repository, its format, and how the institution's engineers change it without the bidder."),
+    ("A named officer approves every action", "Agents draft. Every consequential action routes to a named approving officer of the institution, and every draft, approval and rejection is on the record.", "Describe the approval path and show the record of one approved and one rejected draft."),
+    ("Memory kept by the institution", "What the system learns in operation (its memory, its feedback, its records of decisions) stays with the institution and is not reused by the bidder elsewhere.", "State where the memory is kept and confirm it is not reused outside the institution."),
+    ("Engineers in Pakistan, building with the institution's own", "The system is built with the institution's own engineers, by a team working in Pakistan, so the institution can run and extend it after handover.", "Name the roles on the build team, where they work, and which institution engineers build alongside them."),
+    ("Handover at contract end", "At contract end the institution holds the models, the ontology, the rules, the records and the memory, and the system keeps running without the bidder. There is no licence to renew.", "List what the institution holds on the last day and how it proves the system runs without the bidder."),
+    ("A ninety day trial against the institution's own baseline", "Before any larger contract, one operation runs a ninety day trial measured against the baseline the institution records in week one, in its own numbers.", "Describe the trial operation, the baseline measure and who decides at day ninety."),
+]
+
+
+def tender_clauses(cta, goal):
+    """Move 25 (17 Dec 2026): clauses a procurement officer pastes into an AI request for proposal, with a Copy all button and a plain text file."""
+    txt = "AI tender clauses for state owned enterprises in Pakistan\nSource: https://pakistanstack.com/ai-tender-clauses/\n\n" + "\n\n".join(
+        f"{i}. {t}\nClause: {c}\nThe bidder answers: {a}" for i, (t, c, a) in enumerate(TENDER, 1)) + "\n"
+    with open(os.path.join(HERE, "ai-tender-clauses.txt"), "w") as f:
+        f.write(txt)
+    items = '<ol class="steps" data-after>' + "".join(
+        f'<li><p class="mono">Clause {i}</p><h3>{e(t)}</h3><p>{e(c)}</p><p class="mono">The bidder answers: {e(a)}</p></li>' for i, (t, c, a) in enumerate(TENDER, 1)) + "</ol>"
+    start = urllib.parse.quote("Tender clauses: ")
+    tools = ('<div class="cta" data-after><button class="btn dark" id="tc-copy" type="button">Copy all clauses</button>'
+             '<a class="btn out" href="/ai-tender-clauses.txt" download>Download as plain text</a>'
+             f'<a class="btn out" href="/contact/?start={start}">Request a trial before the tender</a></div><p class="mono" id="tc-msg" aria-live="polite"></p>')
+    js = ("<script>(function(){var T=" + json.dumps(txt) + ";var b=document.getElementById('tc-copy'),m=document.getElementById('tc-msg');"
+          "b.addEventListener('click',function(){var done=function(){m.textContent='All eight clauses copied. Paste them into your request for proposal.';try{if(window.gtag)gtag('event','tender_clauses_copied',{})}catch(x){}};"
+          "if(navigator.clipboard){navigator.clipboard.writeText(T).then(done,function(){m.textContent='Copy blocked by the browser. Use the plain text download.'})}else{m.textContent='Use the plain text download.'}})})();</script>")
+    write("/ai-tender-clauses/", "AI Tender Clauses for State Owned Enterprises in Pakistan | Pakistan Stack",
+          "Eight clauses a procurement officer can paste into an AI request for proposal in Pakistan, each with the one line a bidder must answer.",
+          ("", "\n\n".join([
+              hero("AI tender clauses", "Eight clauses for your AI request for proposal.",
+                   "Written for the officer who drafts an AI tender at a state owned enterprise or government institution in Pakistan. Paste them in, and every bid answers the same questions about who owns the system.", cta=False),
+              sec("The clauses", "What every bidder <em>must answer.</em>",
+                  "Each clause states what the institution holds. Each answer line is what the bidder writes back, so bids can be compared on ownership, not on slides.",
+                  extra=items + tools + js),
+              sec("Before the tender", "Test the clauses on <em>one operation first.</em>",
+                  "A ninety day trial on one operation shows what each clause looks like in practice, measured against your own baseline.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/trial-plan/">The ninety day trial plan</a><a class="btn out" href="/cost-of-waiting/">The cost of a waiting day</a><a class="btn out" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>', cls="tint"),
               goal, cta])))
 
 

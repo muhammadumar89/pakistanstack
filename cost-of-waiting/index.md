@@ -14,7 +14,7 @@ What waits in your operation Ships waiting off port for a berth Aircraft on the 
 
 How many wait today 
 
-What one waiting day costs you, for each PKR USD Request a trial with this figure Build the trial plan 
+What one waiting day costs you, for each PKR USD Request a trial with this figure Build the trial plan AI tender clauses 
 
 The calculator needs JavaScript. The public examples it uses: 
 
