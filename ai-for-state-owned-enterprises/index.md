@@ -24,7 +24,9 @@ Agents on the ontology match what was sent with what was billed, rank the cases 
 
 ### AI for airlines in Pakistan → Trial plan 
 
-### Build your ninety day plan → The data 
+### Build your ninety day plan → For the board 
+
+### The AI board paper → The data 
 
 ### Public asset incidents, a dated register → Ontology for 
 

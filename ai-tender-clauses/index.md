@@ -94,7 +94,7 @@ The bidder answers: Describe the trial operation, the baseline measure and who d
 
 ## Test the clauses on one operation first. 
 
-A ninety day trial on one operation shows what each clause looks like in practice, measured against your own baseline. The ninety day trial plan The cost of a waiting day What sovereign AI means for Pakistan §03 The goal 
+A ninety day trial on one operation shows what each clause looks like in practice, measured against your own baseline. The ninety day trial plan The cost of a waiting day The AI board paper What sovereign AI means for Pakistan §03 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 

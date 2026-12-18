@@ -677,6 +677,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                      ("/blog/railway-derailments-pakistan/", "Railways", "Find the weak point first"),
                      ("/aviation/", "National airline", "AI for airlines in Pakistan"),
                      ("/trial-plan/build/", "Trial plan", "Build your ninety day plan"),
+                     ("/ai-board-paper/", "For the board", "The AI board paper"),
                      ("/pakistan-public-asset-incidents/", "The data", "Public asset incidents, a dated register"),
                      ("/ontology/power-and-utilities/", "Ontology for", "Power and Utilities"),
                      ("/ontology/oil-and-gas/", "Ontology for", "Oil and Gas"),
@@ -803,6 +804,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
     trial_builder(cta, goal)
     cost_of_waiting(cta, goal)
     tender_clauses(cta, goal)
+    board_paper(cta, goal)
     deploy_pages(cta, goal)
     platform_pages(cta, goal)
     sitemap(ps)
@@ -1020,7 +1022,7 @@ def trial_plan(cta, goal):
               sec("Day ninety", "What the institution <em>owns on day ninety.</em>", "Everything built in the trial stays with the institution, inside Pakistan.", extra=ow),
               sec("Start", "Forward this page, <em>or request the trial.</em>",
                   "Tell us the institution and the operation. A person reads every request and replies by email.",
-                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request a ninety day trial</a><a class="btn out" href="' + pdf + '">Download the plan as a PDF</a><a class="btn out" href="/pakistan-public-asset-incidents/">See the problems in the register</a><a class="btn out" href="/ai-tender-clauses/">AI tender clauses</a></div>'),
+                  extra='<div class="cta" data-after><a class="btn dark" href="/contact/?start=' + start + '">Request a ninety day trial</a><a class="btn out" href="' + pdf + '">Download the plan as a PDF</a><a class="btn out" href="/pakistan-public-asset-incidents/">See the problems in the register</a><a class="btn out" href="/ai-tender-clauses/">AI tender clauses</a><a class="btn out" href="/ai-board-paper/">The AI board paper</a></div>'),
               goal, cta])), head=howto)
 
 
@@ -1334,7 +1336,7 @@ def tender_clauses(cta, goal):
                   extra=items + tools + js),
               sec("Before the tender", "Test the clauses on <em>one operation first.</em>",
                   "A ninety day trial on one operation shows what each clause looks like in practice, measured against your own baseline.",
-                  extra='<div class="cta" data-after><a class="btn dark" href="/trial-plan/">The ninety day trial plan</a><a class="btn out" href="/cost-of-waiting/">The cost of a waiting day</a><a class="btn out" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>', cls="tint"),
+                  extra='<div class="cta" data-after><a class="btn dark" href="/trial-plan/">The ninety day trial plan</a><a class="btn out" href="/cost-of-waiting/">The cost of a waiting day</a><a class="btn out" href="/ai-board-paper/">The AI board paper</a><a class="btn out" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>', cls="tint"),
               goal, cta])))
 
 
@@ -1630,6 +1632,57 @@ def deploy_pages(cta, goal):
               + rrows + '</tbody></table><p class="mono">A model is added once its maker has published the weights and a model card.</p></div></section>',
               sec("Deploy one", "Each model has <em>a deployment page.</em>", "", extra='<div class="cta" data-after><a class="btn dark" href="/deploy/">Every model we deploy</a></div>', cls="tint"),
               goal, cta])), active="deploy")
+
+
+def board_paper(cta, goal):
+    """Move 28 (18 Dec 2026): a one page paper a director or ministry officer tables, asking the board to approve a ninety day trial on one operation. Runs in the browser; nothing is sent until they ask."""
+    data = {k: [{"op": o, "officer": a, "measure": m} for o, a, m, p in v] for k, v in TRIAL_OPS.items()}
+    kinds = "".join(f'<option value="{e(k)}">{e(k)}</option>' for k in TRIAL_OPS)
+    form = ('<div class="builder bp-in" data-after>'
+            '<p><label for="bp-kind"><b>The institution</b></label><br><select id="bp-kind">' + kinds + '</select></p>'
+            '<p><label for="bp-op"><b>The operation</b></label><br><select id="bp-op"></select></p>'
+            '<p><label for="bp-c"><b>What one waiting day costs the operation today</b></label><br><input id="bp-c" type="number" min="0" step="1" inputmode="numeric" value="0"> '
+            '<select id="bp-cur" aria-label="Currency"><option>PKR</option><option>USD</option></select> <a href="/cost-of-waiting/">Work it out first</a></p>'
+            '<p><label for="bp-sp"><b>The sponsor, by role</b></label><br><input id="bp-sp" type="text" value="Managing Director"></p>'
+            '<p><label for="bp-ap"><b>The approving officer, by role</b></label><br><input id="bp-ap" type="text" placeholder="Filled from the operation"></p>'
+            '</div><div id="bp-out" class="bp-paper" aria-live="polite"></div>'
+            '<div class="cta"><button class="btn dark" id="bp-print" type="button">Print the board paper</button><a class="btn out" id="bp-req" href="/contact/">Request a trial for this paper</a><a class="btn out" href="/ai-tender-clauses/">AI tender clauses</a></div>')
+    noscript = ("<noscript><p>The paper needs JavaScript to fill in. Its six sections: the decision asked of the board; the operation and its public problem; "
+                "the cost of a waiting day in the institution's own figures; what the institution holds; the sponsor and the approving officer; the decision at day ninety.</p></noscript>")
+    js = ("<script>(function(){var D=" + json.dumps(data) + ";function g(i){return document.getElementById(i)}"
+          "var k=g('bp-kind'),o=g('bp-op'),c=g('bp-c'),cur=g('bp-cur'),sp=g('bp-sp'),ap=g('bp-ap'),out=g('bp-out'),q=g('bp-req'),pr=g('bp-print'),touched=false;"
+          "function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}"
+          "function f(v){return Math.round(v).toLocaleString('en-US')}"
+          "function ops(){o.innerHTML='';D[k.value].forEach(function(r,i){var x=document.createElement('option');x.value=i;x.textContent=r.op;o.appendChild(x)});pick()}"
+          "function pick(){if(!touched)ap.value=D[k.value][+o.value||0].officer;show()}"
+          "function show(){var r=D[k.value][+o.value||0],day=Math.max(0,+c.value||0),u=cur.value;"
+          "var cost=day>0?u+' '+f(day)+' a day, '+u+' '+f(day*30)+' over thirty days, in the institution\\'s own figures.':'To be entered from the institution\\'s own figures before the paper is tabled.';"
+          "var S=[['1. The decision asked','The board is asked to approve a ninety day AI trial on one operation: '+r.op+'. No larger contract is approved by this paper.'],"
+          "['2. The operation and its problem',r.op+' at '+k.value.toLowerCase()+'. Week one records the baseline: '+r.measure+'.'],"
+          "['3. The cost of a waiting day',cost],"
+          "['4. What the institution holds','Open weight models on its own hardware inside Pakistan, the ontology of the operation as code in its own repository, every record, the memory and the decisions. There is no licence to renew.'],"
+          "['5. Sponsor and approving officer','Sponsor: '+(sp.value||'to be named')+'. Approving officer: '+(ap.value||'to be named')+'. Agents draft; the approving officer accepts, changes or rejects every draft, on the record.'],"
+          "['6. The decision at day ninety','The sponsor brings the measured result against the week one baseline back to the board, which decides whether to extend, widen or stop.']];"
+          "var h='<p class=\"mono\">Board paper. For approval.</p><h3>A ninety day AI trial on '+esc(r.op.charAt(0).toLowerCase()+r.op.slice(1))+'</h3>';"
+          "S.forEach(function(x){h+='<h4>'+esc(x[0])+'</h4><p>'+esc(x[1])+'</p>'});"
+          "h+='<p class=\"mono\">Prepared with pakistanstack.com/ai-board-paper/</p>';out.innerHTML=h;"
+          "q.href='/contact/?start='+encodeURIComponent('Board paper: '+r.op)}"
+          "k.addEventListener('change',function(){touched=false;ops()});o.addEventListener('change',function(){touched=false;pick()});"
+          "ap.addEventListener('input',function(){touched=true;show()});[c,cur,sp].forEach(function(x){x.addEventListener('input',show);x.addEventListener('change',show)});"
+          "pr.addEventListener('click',function(){try{if(window.gtag)gtag('event','board_paper_printed',{institution:k.value,operation:D[k.value][+o.value||0].op})}catch(x){}window.print()});"
+          "q.addEventListener('click',function(){try{if(window.gtag)gtag('event','board_paper_request',{institution:k.value})}catch(x){}});ops()})();</script>")
+    write("/ai-board-paper/", "AI Board Paper for State Owned Enterprises Pakistan | Pakistan Stack",
+          "A one page paper a director or ministry officer can table at a state owned enterprise board in Pakistan, asking it to approve a ninety day AI trial.",
+          ("", "\n\n".join([
+              hero("The AI board paper", "A paper your board can approve in one sitting.",
+                   "Written for the director or ministry officer who tables the decision at a state owned enterprise in Pakistan. Choose one operation, add your own figure, and print a one page paper asking the board for a ninety day trial.", cta=False),
+              sec("The paper", "Six sections, <em>one decision.</em>",
+                  "Everything runs in your browser and nothing is sent. The paper names roles, never people, and claims no saving: the figure is yours. When you ask for a trial, the request arrives with the operation already named.",
+                  extra=form + noscript + js),
+              sec("After the board", "From approval to <em>week one.</em>",
+                  "The approved paper becomes the trial: the operation modelled in weeks one to three, agents drafting from week four, the result measured against your own baseline at week thirteen.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/trial-plan/">The ninety day trial plan</a><a class="btn out" href="/trial-plan/build/">Build the trial plan</a><a class="btn out" href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a></div>', cls="tint"),
+              goal, cta])))
 
 
 def main():

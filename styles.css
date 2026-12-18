@@ -699,3 +699,5 @@ section.plat li a:hover h3{color:#0E7A43;transform:translateX(10px)}section.plat
 .pp-mission p:not(.mono){font:300 clamp(16px,1.4vw,20px)/1.5 var(--sans);color:#D9DADE;max-width:52ch;margin:24px 0 30px}.pp-mission .cta{display:flex;gap:10px;flex-wrap:wrap}
 @media (max-width:900px){.pp-hero{padding-top:96px}.pp-stage{position:relative;right:auto;top:auto;width:100%;transform:none;margin:0 0 36px;animation:none}.pp-foot{flex-direction:column;align-items:flex-start}.pp-idx{min-width:0;width:100%}
 .pp-two,.pp-demo,.pp-fgrid,.pp-mrows li{grid-template-columns:1fr}.pp-f.alt .pp-fgrid>div:first-child{order:0}.pp-blk{padding:64px 0}.pp-state{min-height:0;padding:96px var(--gutter) 40px}.w-body{grid-template-columns:1fr}.w-side{display:none}.pp-mission{padding:80px 0}}
+.bp-paper{border:1px solid #d9d9d9;padding:28px 32px;margin:18px 0;max-width:760px;background:#fff}.bp-paper h3{margin:6px 0 14px}.bp-paper h4{margin:16px 0 4px;font-weight:600}.bp-paper p{margin:0 0 6px}
+@media print{.bp-in,.hero,section:not(:has(.bp-paper)){display:none!important}.bp-paper{border:0;padding:0}}
