@@ -26,7 +26,9 @@ Agents on the ontology match what was sent with what was billed, rank the cases 
 
 ### Build your ninety day plan → For the board 
 
-### The AI board paper → The data 
+### The AI board paper → Self assessment 
+
+### Score your AI readiness → The data 
 
 ### Public asset incidents, a dated register → Ontology for 
 

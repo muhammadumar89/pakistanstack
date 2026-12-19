@@ -24,7 +24,7 @@ The paper needs JavaScript to fill in. Its six sections: the decision asked of t
 
 ## From approval to week one. 
 
-The approved paper becomes the trial: the operation modelled in weeks one to three, agents drafting from week four, the result measured against your own baseline at week thirteen. The ninety day trial plan Build the trial plan AI for state owned enterprises §03 The goal 
+The approved paper becomes the trial: the operation modelled in weeks one to three, agents drafting from week four, the result measured against your own baseline at week thirteen. The ninety day trial plan Build the trial plan AI for state owned enterprises Score your AI readiness §03 The goal 
 
 ## Our ambitious goal is to save $2 billion in automated decision making. 
 

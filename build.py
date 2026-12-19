@@ -678,6 +678,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
                      ("/aviation/", "National airline", "AI for airlines in Pakistan"),
                      ("/trial-plan/build/", "Trial plan", "Build your ninety day plan"),
                      ("/ai-board-paper/", "For the board", "The AI board paper"),
+                     ("/ai-readiness-state-owned-enterprises/", "Self assessment", "Score your AI readiness"),
                      ("/pakistan-public-asset-incidents/", "The data", "Public asset incidents, a dated register"),
                      ("/ontology/power-and-utilities/", "Ontology for", "Power and Utilities"),
                      ("/ontology/oil-and-gas/", "Ontology for", "Oil and Gas"),
@@ -805,6 +806,7 @@ s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=fals
     cost_of_waiting(cta, goal)
     tender_clauses(cta, goal)
     board_paper(cta, goal)
+    readiness(cta, goal)
     deploy_pages(cta, goal)
     platform_pages(cta, goal)
     sitemap(ps)
@@ -1681,7 +1683,59 @@ def board_paper(cta, goal):
                   extra=form + noscript + js),
               sec("After the board", "From approval to <em>week one.</em>",
                   "The approved paper becomes the trial: the operation modelled in weeks one to three, agents drafting from week four, the result measured against your own baseline at week thirteen.",
-                  extra='<div class="cta" data-after><a class="btn dark" href="/trial-plan/">The ninety day trial plan</a><a class="btn out" href="/trial-plan/build/">Build the trial plan</a><a class="btn out" href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a></div>', cls="tint"),
+                  extra='<div class="cta" data-after><a class="btn dark" href="/trial-plan/">The ninety day trial plan</a><a class="btn out" href="/trial-plan/build/">Build the trial plan</a><a class="btn out" href="/ai-for-state-owned-enterprises/">AI for state owned enterprises</a><a class="btn out" href="/ai-readiness-state-owned-enterprises/">Score your AI readiness</a></div>', cls="tint"),
+              goal, cta])))
+
+
+READY_PK = [  # move 31 (19 Dec 2026): twelve questions worded only from TENDER and SOV_QA. (layer, question)
+    ("Models", "Are the models open weight models whose weights the enterprise holds and can run without any vendor?"),
+    ("Compute", "Does every record and every computation stay inside Pakistan, on hardware the enterprise controls or a facility it names?"),
+    ("Meaning", "Is the ontology of the operation (assets, people, rules, decisions) kept as code in a repository the enterprise owns?"),
+    ("Decisions", "Does every consequential action an agent drafts route to a named approving officer, with every approval and rejection on the record?"),
+    ("Memory", "Does what the system learns in operation stay with the enterprise, never reused by a vendor elsewhere?"),
+    ("Talent", "Is the system built with the enterprise's own engineers, by a team working in Pakistan?"),
+    ("Continuity", "On the last day of a contract, does the enterprise hold the models, ontology, rules, records and memory, with no licence to renew?"),
+    ("Baseline", "Is the operation measured against a baseline the enterprise recorded itself, in its own numbers?"),
+    ("Agents", "Do agents read the ontology before they act, so no agent guesses what a record means?"),
+    ("Learning", "Can the enterprise distill its own decisions into model weights it owns?"),
+    ("Understanding", "Can the enterprise inspect the weights it holds and see what the model judges with?"),
+    ("Sponsor", "Is one operation, one sponsor and one approving officer named for a first trial?"),
+]
+
+
+def readiness(cta, goal):
+    """Move 31 (19 Dec 2026): a twelve question AI readiness self assessment for a state owned enterprise, scored in the browser; nothing is sent until they ask."""
+    qs = "".join(f'<li><p class="mono">{i:02d} · {e(l)}</p><h3>{e(q)}</h3><p class="rd-a" role="radiogroup" aria-label="{e(l)}">'
+                 + "".join(f'<label><input type="radio" name="rd{i}" value="{v}"{" checked" if v == "u" else ""}> {t}</label>'
+                           for v, t in (("h", "Held by us in Pakistan"), ("v", "Held by a vendor"), ("u", "Not known"))) + '</p></li>'
+                 for i, (l, q) in enumerate(READY_PK, 1))
+    form = ('<ol class="steps rd-in" data-after>' + qs + '</ol><div id="rd-out" class="bp-paper" aria-live="polite"></div>'
+            '<div class="cta"><button class="btn dark" id="rd-print" type="button">Print the gap sheet</button><a class="btn out" id="rd-req" href="/contact/">Request a trial on the weakest layer</a><a class="btn out" href="/ai-board-paper/">The AI board paper</a></div>')
+    noscript = "<noscript><p>The score needs JavaScript. Count the questions your enterprise answers with held by us in Pakistan: that is your score out of twelve.</p></noscript>"
+    js = ("<script>(function(){var L=" + json.dumps([l for l, q in READY_PK]) + ",Q=" + json.dumps([q for l, q in READY_PK]) + ";"
+          "function g(i){return document.getElementById(i)}var out=g('rd-out'),req=g('rd-req'),pr=g('rd-print');"
+          "function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}"
+          "function show(){var n=0,gap=[];L.forEach(function(l,i){var x=document.querySelector('input[name=rd'+(i+1)+']:checked');var v=x?x.value:'u';if(v==='h')n++;else gap.push([l,Q[i],v])});"
+          "var w=gap.length?gap[0][0]:'none';"
+          "var h='<p class=\"mono\">AI readiness gap sheet</p><h3>'+n+' of 12 layers held in Pakistan</h3>';"
+          "if(gap.length){h+='<p>Weakest layer: <b>'+esc(w)+'</b>. The gaps, in order:</p><ul>';gap.forEach(function(r){h+='<li><b>'+esc(r[0])+'</b> ('+(r[2]==='v'?'held by a vendor':'not known')+'): '+esc(r[1])+'</li>'});h+='</ul>'}"
+          "else{h+='<p>Every layer is held. The next step is a trial on one operation, measured against your own baseline.</p>'}"
+          "h+='<p class=\"mono\">Prepared with pakistanstack.com/ai-readiness-state-owned-enterprises/</p>';out.innerHTML=h;"
+          "req.href='/contact/?start='+encodeURIComponent('Readiness: '+n+' of 12, weakest layer '+w);req.dataset.score=n}"
+          "document.querySelectorAll('.rd-a input').forEach(function(x){x.addEventListener('change',show)});"
+          "pr.addEventListener('click',function(){try{if(window.gtag)gtag('event','readiness_printed',{score:req.dataset.score})}catch(x){}window.print()});"
+          "req.addEventListener('click',function(){try{if(window.gtag)gtag('event','readiness_request',{score:req.dataset.score})}catch(x){}});show()})();</script>")
+    write("/ai-readiness-state-owned-enterprises/", "AI Readiness for State Owned Enterprises in Pakistan | Pakistan Stack",
+          "Twelve questions a state owned enterprise in Pakistan answers to score its own AI readiness, layer by layer, ending in a printable gap sheet.",
+          ("", "\n\n".join([
+              hero("AI readiness", "Score your enterprise in twelve questions.",
+                   "Written for the officer at a state owned enterprise or government institution in Pakistan who must say where the enterprise stands on AI. Answer each layer, see what the enterprise holds and what it does not, and print the gap sheet.", cta=False),
+              sec("The assessment", "Twelve layers, <em>one score.</em>",
+                  "Everything runs in your browser and nothing is sent. Each question asks who holds one layer of the system. When you ask for a trial, the request arrives with your score and your weakest layer already named.",
+                  extra=form + noscript + js),
+              sec("After the score", "Close the weakest layer <em>on one operation.</em>",
+                  "A ninety day trial on one operation closes the gaps in order, measured against your own baseline, and the board paper asks for it in one sitting.",
+                  extra='<div class="cta" data-after><a class="btn dark" href="/trial-plan/">The ninety day trial plan</a><a class="btn out" href="/ai-tender-clauses/">AI tender clauses</a><a class="btn out" href="/sovereign-ai/">What sovereign AI means for Pakistan</a></div>', cls="tint"),
               goal, cta])))
 
 
